@@ -116,3 +116,7 @@ Run `node experiments/test.mjs` (Node.js 20+). [D01](experiments/D01/README.md) 
 
 [Active observation and collective solver experiments S009–S010](experiments/S009-S010-method.md).
 
+
+
+[S011 — Model expansion and uncertainty](experiments/S011-method.md).
+

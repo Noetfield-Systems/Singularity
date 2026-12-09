@@ -28,3 +28,6 @@ const {nextHorizons}=await import('./S009-S010.mjs');assert.deepEqual(nextHorizo
 
 const corrected=nextHorizons();assert(corrected.access.every(r=>r.truth>=0&&r.truth<256&&r.predicted>=0&&r.predicted<256));assert(corrected.collective.every(r=>r.truth>=0&&r.truth<256));
 
+
+const {run:runS011}=await import('./S011-model-expansion.mjs');const s011=runS011(),s011ref=JSON.parse(await readFile(new URL('./S011-results.json',import.meta.url),'utf8'));function s011cmp(a,b,p='root'){if(typeof a==='number'&&typeof b==='number'){assert.ok(Math.abs(a-b)<=1e-10*Math.max(1,Math.abs(b)),p);return}if(a&&b&&typeof a==='object'&&typeof b==='object'){assert.deepEqual(Object.keys(a),Object.keys(b),p);for(const k of Object.keys(a))s011cmp(a[k],b[k],p+'.'+k);return}assert.equal(a,b,p)}s011cmp(s011,s011ref);assert(s011.rows.every(r=>r.obs.length===r.budget&&r.held===16-r.budget&&r.target>=0&&r.target<65536));console.log('PASS S011 raw replay and query budgets');
+

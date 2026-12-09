@@ -20,3 +20,6 @@ for(const route of ['lab/collective/','lab/synergy/','lab/ecology/'])await acces
 for(const route of ['studio/','experiments/','datasets/'])await access('dist/'+route+'index.html');for(const f of ['workspace.css','workspace.js','workspace-search.json','assets/research-wave.svg'])await access('dist/'+f);for(const p of new Set(index.experiments.flatMap(e=>[e.data,e.source]).filter(Boolean)))await access('dist/artifacts/'+p.split('/').pop());const ws=JSON.parse(await readFile('dist/workspace-search.json','utf8'));assert(ws.some(r=>r.path==='/cognitive-table/#element-Ob'));assert((await readFile('dist/cognitive-table/index.html','utf8')).includes('Singularity Lab'));console.log('PASS workspace routes and actual artifact registry');
 
 await access('dist/lab/active-ecology/index.html');await access('dist/S009-S010-results.json');
+
+await access('dist/lab/model-expansion/index.html');await access('dist/S011-results.json');
+

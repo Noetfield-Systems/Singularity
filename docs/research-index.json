@@ -206,6 +206,13 @@
       "source": "experiments/S009-S010.mjs",
       "data": "experiments/S009-S010-results.json",
       "protocol": "experiments/S009-S010-method.md"
+    },
+    {
+      "id": "S011",
+      "status": "executed-exploratory",
+      "source": "experiments/S011-model-expansion.mjs",
+      "data": "experiments/S011-results.json",
+      "protocol": "experiments/S011-method.md"
     }
   ],
   "dimensions": [
