@@ -34,7 +34,7 @@ These are different axes, not a compulsory sequence. Planetary integration does 
 
 ![Beyond the Singularity research horizon](assets/horizon.svg)
 
-[Visit the research portal](https://beyond-the-singularity.vercel.app/) · [Research portal source](site/) · [How to cite](CITATION.cff) · [Versioned release v0.2.0](https://github.com/Noetfield-Systems/Singularity/releases/tag/v0.2.0) · [Registry plan](docs/registration.md) · [Public discussions](https://github.com/Noetfield-Systems/Singularity/issues)
+[Visit the research portal](https://beyond-the-singularity.vercel.app/) · [Research portal source](site/) · [How to cite](CITATION.cff) · [Versioned releases](https://github.com/Noetfield-Systems/Singularity/releases) · [Registry plan](docs/registration.md) · [Public discussions](https://github.com/Noetfield-Systems/Singularity/issues)
 
 ## Research map
 
@@ -79,9 +79,14 @@ This is not a declaration that a technological singularity has occurred, a count
 
 Philosophical exploration is welcome. Empirical findings, mathematical deductions, analogies and hypotheses retain distinct meanings. Negative results belong in the research record.
 
-**Status:** founding research corpus, December 2026. One exact finite-world demonstration is implemented and executed; the wider experimental program remains proposed. No technological singularity, cosmic intelligence, or ontological theory is claimed to have been established.
+**Status:** founding research corpus, December 2026. Exact finite-world demonstrations S001 and S007 are implemented and executed; the wider experimental program remains proposed. No technological singularity, cosmic intelligence, or ontological theory is claimed to have been established.
 
 
 ## Founder-originated research and related projects
 [Provenance](PROVENANCE.md) · [P002: the Ocean of Information and epistemic access](publications/P002-ocean-and-access.md). [LOGOS](https://github.com/Noetfield-Systems/LOGOS) develops mathematical law discovery, frequency, recurrence, generative signatures and algorithms; Singularity studies intelligence transitions and their wider horizons. Existing studies and conjectures are preserved, with shared methods referenced rather than duplicated.
+
+
+
+## Cite, examine and contribute
+[Article citation guide](CITATION.md) · [Claim provenance](docs/claim-provenance.json) · [International research dialogue](docs/international-dialogue.md). The record distinguishes founder-originated conjectures, established methods, AI-assisted formulations and measured results. Researchers are invited to propose mathematical refinements, competing explanations and replications.
 

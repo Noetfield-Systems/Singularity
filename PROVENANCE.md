@@ -7,3 +7,12 @@ Founder DNA is a related founder-originated research concept concerning the comp
 Public attribution is to the project founder and Noetfield Systems; no private legal identity is disclosed. Research collaborators and AI-assisted editorial development contribute formulations, terminology, protocols and code. These additions are not retroactively treated as founder quotations. Established literature retains its original attribution; this record claims neither exclusive priority over related ideas nor scientific validation.
 
 See the [dated founding paper](publications/P001-beyond-the-singularity.md), [second position paper](publications/P002-ocean-and-access.md), [citation metadata](CITATION.cff) and commit history. Preserve original ideas and changes through versioned revisions.
+
+
+## Dated public anchors
+These public commit references record the founding formulations in this repository, not exclusive global priority. Private conversations remain private.
+
+- **OOI-01 — Ocean of Information:** [public formulation](https://github.com/Noetfield-Systems/Singularity/blob/fe0600513db6816d84efdeb913544b05ee34e78b/README.md); [development](publications/P002-ocean-and-access.md).
+- **ST-01 — Singularity as an epistemic transition:** [public formulation](https://github.com/Noetfield-Systems/Singularity/blob/fe0600513db6816d84efdeb913544b05ee34e78b/README.md); [development](publications/P001-beyond-the-singularity.md).
+
+[Machine-readable register](docs/claim-provenance.json) · [Citing individual papers](CITATION.md).

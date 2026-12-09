@@ -32,8 +32,9 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          if gh release view v0.2.0 --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
-            echo "v0.2.0 already exists; preserve immutable tag"
+          if gh release view v0.3.0 --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+            echo "v0.3.0 already exists; preserve immutable tag"
           else
-            gh release create v0.2.0 --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --title "Beyond the Singularity — Open Research v0.2.0" --notes "Founding corpus, open research governance, citation metadata, original diagrams, research portal and S001 reproducibility. External DOI and OSF registration are not yet verified."
+            gh release create v0.3.0 --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --title "Beyond the Singularity — Open Research v0.3.0" --notes "Founder attribution, paper citations, international research dialogue, P001/P002 and S001/S007. External DOI and OSF registration are not yet verified."
           fi
+

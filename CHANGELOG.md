@@ -16,3 +16,9 @@
 ## December 2026 research continuation (unreleased)
 Added provenance and P002 on ocean interpretations and epistemic access; retained P001 and earlier conjectures. Added portal routes for P002 and provenance, and explicit cross-reference to LOGOS. No new DOI, release tag or external registry submission claimed.
 
+
+
+## 0.3.0 — Attribution and research dialogue (2026-12-08)
+- Added public claim identifiers and article citation guidance.
+- Preserved P001, P002, cognitive algebra, horizons, computational genome, observatory and S007.
+- Added public citation and dialogue portal routes. External registration remains unverified.

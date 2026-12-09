@@ -4,7 +4,7 @@ title: "Beyond the Singularity: The Ocean of Information and Cognitive Evolution
 authors:
   - name: "Singularity contributors"
 type: software
-version: "0.2.0"
+version: "0.3.0"
 date-released: "2026-12-08"
 repository-code: "https://github.com/Noetfield-Systems/Singularity"
 url: "https://github.com/Noetfield-Systems/Singularity"
@@ -16,3 +16,4 @@ keywords:
   - intelligence origins
   - algorithmic discovery
   - open research
+

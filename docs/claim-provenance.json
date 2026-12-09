@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "recordDate": "2026-12-08",
+  "attribution": "Public project founder, Noetfield Systems; AI-assisted development",
+  "claims": [
+    {
+      "id": "OOI-01",
+      "name": "Ocean of Information",
+      "origin": "project founder, Noetfield Systems",
+      "status": "founding conjecture",
+      "firstPublicCommit": "fe0600513db6816d84efdeb913544b05ee34e78b",
+      "source": "README.md",
+      "development": "publications/P002-ocean-and-access.md",
+      "publicAnchor": "https://github.com/Noetfield-Systems/Singularity/blob/fe0600513db6816d84efdeb913544b05ee34e78b/README.md"
+    },
+    {
+      "id": "ST-01",
+      "name": "Singularity as an epistemic transition",
+      "origin": "project founder, Noetfield Systems",
+      "status": "founding conjecture",
+      "firstPublicCommit": "fe0600513db6816d84efdeb913544b05ee34e78b",
+      "source": "README.md",
+      "development": "publications/P001-beyond-the-singularity.md",
+      "publicAnchor": "https://github.com/Noetfield-Systems/Singularity/blob/fe0600513db6816d84efdeb913544b05ee34e78b/README.md"
+    }
+  ]
+}

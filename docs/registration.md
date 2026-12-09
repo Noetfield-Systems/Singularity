@@ -21,3 +21,6 @@ Submit the actual public URL to relevant indexers when authorized; use repositor
 
 ## Authorship
 Use the public project name for collective attribution unless contributors explicitly provide a different public byline. Public repository organization association is visible. Verify any external registry's identity requirements before depositing. No private identity or affiliation is inferred.
+
+## Version 0.3.0
+The release workflow publishes a new immutable snapshot after tests. [Article citations](../CITATION.md) and [claim provenance](claim-provenance.json) are prepared. Zenodo requires an authorized account connection; no DOI asserted. S002 remains prospective.
