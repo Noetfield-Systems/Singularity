@@ -1,0 +1,11 @@
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+import {horizon} from '../experiments/D01/horizon.mjs';
+const expected=JSON.parse(readFileSync(new URL('../experiments/D01/results.json',import.meta.url),'utf8'));
+const actual=horizon();
+assert.deepEqual(actual,expected);
+assert.equal(actual.rows.length,9);
+assert(actual.rows.every(r=>r.tasks.length===12&&!r.tasks.at(-1).reachable));
+assert(actual.changes.filter(r=>r.representation==='augmented').every(r=>r.lost.length===0));
+assert(actual.changes.some(r=>r.representation==='replacement'&&r.lost.length>0));
+console.log('PASS: exact D01 reproduction, 108 task outcomes, and negative controls.');

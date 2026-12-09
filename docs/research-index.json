@@ -1,6 +1,6 @@
 {
   "title": "Beyond the Singularity",
-  "version": "0.3.0",
+  "version": "0.4.0",
   "repository": "https://github.com/Noetfield-Systems/Singularity",
   "registration": {
     "doi": null,
@@ -61,6 +61,12 @@
       "title": "Planetary and cosmic horizons",
       "file": "research/09-planetary-and-cosmic.md",
       "theme": "Cosmos"
+    },
+    {
+      "id": "10",
+      "title": "Human–agent dynamics",
+      "file": "research/10-human-agent-dynamics.md",
+      "theme": "Collective systems"
     }
   ],
   "experiments": [
@@ -76,10 +82,59 @@
       "protocol": "experiments/S002-protocol.md"
     },
     {
+      "id": "D01",
+      "status": "executed",
+      "source": "experiments/D01/horizon.mjs",
+      "data": "experiments/D01/results.json",
+      "protocol": "experiments/D01/README.md"
+    },
+    {
       "id": "S007",
       "status": "executed-exact-model",
       "source": "experiments/s007.mjs",
       "data": "experiments/S007-results.json"
+    }
+  ],
+  "dimensions": [
+    {
+      "name": "Ontology",
+      "ids": [
+        "02",
+        "04",
+        "05",
+        "09"
+      ]
+    },
+    {
+      "name": "Epistemology",
+      "ids": [
+        "01",
+        "02",
+        "04",
+        "05",
+        "07",
+        "09"
+      ]
+    },
+    {
+      "name": "Intelligence Genesis",
+      "ids": [
+        "03",
+        "06",
+        "07",
+        "08",
+        "10"
+      ]
+    },
+    {
+      "name": "Experimental Science",
+      "ids": [
+        "04",
+        "06",
+        "07",
+        "08",
+        "10"
+      ]
     }
   ],
   "programs": [
@@ -108,6 +163,10 @@
     {
       "id": "P002",
       "file": "publications/P002-ocean-and-access.md"
+    },
+    {
+      "id": "P003",
+      "file": "publications/P003-creation-access-and-reach.md"
     }
   ],
   "provenance": "docs/claim-provenance.json"
