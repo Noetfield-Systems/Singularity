@@ -77,11 +77,6 @@
       "data": "experiments/s001-results.json"
     },
     {
-      "id": "S002",
-      "status": "prospective-draft",
-      "protocol": "experiments/S002-protocol.md"
-    },
-    {
       "id": "D01",
       "status": "executed",
       "source": "experiments/D01/horizon.mjs",
@@ -93,6 +88,45 @@
       "status": "executed-exact-model",
       "source": "experiments/s007.mjs",
       "data": "experiments/S007-results.json"
+    },
+    {
+      "id": "S002",
+      "status": "executed-exploratory-unregistered",
+      "protocol": "experiments/S002-protocol.md",
+      "source": "experiments/horizon-lab.mjs",
+      "data": "experiments/horizon-lab-results.json"
+    },
+    {
+      "id": "HL02",
+      "title": "Grammar lineages and collective reach",
+      "status": "executed-finite-demonstrator",
+      "source": "experiments/horizon-lab.mjs",
+      "data": "experiments/horizon-lab-results.json",
+      "protocol": "experiments/HORIZON-LAB.md"
+    },
+    {
+      "id": "HL03",
+      "title": "Semantic convergence",
+      "status": "executed-finite-demonstrator",
+      "source": "experiments/horizon-lab.mjs",
+      "data": "experiments/horizon-lab-results.json",
+      "protocol": "experiments/HORIZON-LAB.md"
+    },
+    {
+      "id": "HL04",
+      "title": "Genesis and partial information",
+      "status": "executed-finite-demonstrator",
+      "source": "experiments/horizon-lab.mjs",
+      "data": "experiments/horizon-lab-results.json",
+      "protocol": "experiments/HORIZON-LAB.md"
+    },
+    {
+      "id": "HL05",
+      "title": "Query policy selection and shift",
+      "status": "executed-finite-demonstrator",
+      "source": "experiments/horizon-lab.mjs",
+      "data": "experiments/horizon-lab-results.json",
+      "protocol": "experiments/HORIZON-LAB.md"
     }
   ],
   "dimensions": [

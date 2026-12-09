@@ -5,3 +5,5 @@ assert.equal(index.dimensions.length,4);assert.equal(new Set(index.dimensions.fl
 const diversity=JSON.parse(await readFile('dist/S007-results.json','utf8'));assert.equal(diversity.rows.length,648);await access('dist/S007.mjs');
 
 await access('dist/claim-provenance.json');assert.equal(index.version,'0.4.0');
+
+for(const route of ['programs/detail/','cognitive-algebra/','genome/','observatory/evidence/','method/experiments/','lab/results/','lab/explore/'])await access('dist/'+route+'index.html');for(const f of ['horizon-lab-results.json','horizon-lab.mjs','observatory.json','horizon-lab.js'])await access('dist/'+f);

@@ -15,3 +15,5 @@ These are research tracks within the existing Singularity, LOGOS and LIMEN corpu
 | Human–Agent Dynamics | Human Systems research; study complementarity, not homogenization |
 
 No claim of exclusive novelty, external affiliation, or empirical validation of the full program. See [founding position](../publications/P001-beyond-the-singularity.md) and [Ocean of Information](../publications/P002-ocean-and-access.md).
+## Executable companion
+[Detailed ten-program implementation map](../docs/programs.md) · [Horizon Lab](../experiments/HORIZON-LAB.md) · [Typed operation catalogue](../docs/cognitive-algebra.md) · [Genome protocol](../docs/intelligence-genome.md).

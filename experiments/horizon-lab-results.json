@@ -1,0 +1,1821 @@
+{
+  "schema": "singularity.horizon-lab.v1",
+  "synthetic": true,
+  "access": [
+    {
+      "channel": "A",
+      "budget": 16,
+      "correct": 128,
+      "total": 256,
+      "checks": 4096,
+      "matched": 32,
+      "maxCorrect": 128,
+      "conditionalEntropyBits": 1
+    },
+    {
+      "channel": "A",
+      "budget": 64,
+      "correct": 128,
+      "total": 256,
+      "checks": 16384,
+      "matched": 128,
+      "maxCorrect": 128,
+      "conditionalEntropyBits": 1
+    },
+    {
+      "channel": "A",
+      "budget": 256,
+      "correct": 128,
+      "total": 256,
+      "checks": 65536,
+      "matched": 256,
+      "maxCorrect": 128,
+      "conditionalEntropyBits": 1
+    },
+    {
+      "channel": "A",
+      "budget": 1024,
+      "correct": 128,
+      "total": 256,
+      "checks": 65536,
+      "matched": 256,
+      "maxCorrect": 128,
+      "conditionalEntropyBits": 1
+    },
+    {
+      "channel": "B",
+      "budget": 16,
+      "correct": 136,
+      "total": 256,
+      "checks": 4096,
+      "matched": 16,
+      "maxCorrect": 256,
+      "conditionalEntropyBits": 0
+    },
+    {
+      "channel": "B",
+      "budget": 64,
+      "correct": 160,
+      "total": 256,
+      "checks": 16384,
+      "matched": 64,
+      "maxCorrect": 256,
+      "conditionalEntropyBits": 0
+    },
+    {
+      "channel": "B",
+      "budget": 256,
+      "correct": 256,
+      "total": 256,
+      "checks": 65536,
+      "matched": 256,
+      "maxCorrect": 256,
+      "conditionalEntropyBits": 0
+    },
+    {
+      "channel": "B",
+      "budget": 1024,
+      "correct": 256,
+      "total": 256,
+      "checks": 65536,
+      "matched": 256,
+      "maxCorrect": 256,
+      "conditionalEntropyBits": 0
+    }
+  ],
+  "reach": [
+    {
+      "id": "monotone",
+      "budget": 3,
+      "generated": 36,
+      "solved": 6,
+      "functions": [
+        {
+          "mask": 0,
+          "expr": "0",
+          "n": 1
+        },
+        {
+          "mask": 8,
+          "expr": "AND(x,y)",
+          "n": 3
+        },
+        {
+          "mask": 10,
+          "expr": "y",
+          "n": 1
+        },
+        {
+          "mask": 12,
+          "expr": "x",
+          "n": 1
+        },
+        {
+          "mask": 14,
+          "expr": "OR(x,y)",
+          "n": 3
+        },
+        {
+          "mask": 15,
+          "expr": "1",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "id": "affine",
+      "budget": 3,
+      "generated": 26,
+      "solved": 7,
+      "functions": [
+        {
+          "mask": 0,
+          "expr": "0",
+          "n": 1
+        },
+        {
+          "mask": 3,
+          "expr": "NOT(x)",
+          "n": 2
+        },
+        {
+          "mask": 5,
+          "expr": "NOT(y)",
+          "n": 2
+        },
+        {
+          "mask": 6,
+          "expr": "XOR(x,y)",
+          "n": 3
+        },
+        {
+          "mask": 10,
+          "expr": "y",
+          "n": 1
+        },
+        {
+          "mask": 12,
+          "expr": "x",
+          "n": 1
+        },
+        {
+          "mask": 15,
+          "expr": "1",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "id": "nand",
+      "budget": 3,
+      "generated": 20,
+      "solved": 7,
+      "functions": [
+        {
+          "mask": 0,
+          "expr": "0",
+          "n": 1
+        },
+        {
+          "mask": 3,
+          "expr": "NAND(1,x)",
+          "n": 3
+        },
+        {
+          "mask": 5,
+          "expr": "NAND(1,y)",
+          "n": 3
+        },
+        {
+          "mask": 7,
+          "expr": "NAND(x,y)",
+          "n": 3
+        },
+        {
+          "mask": 10,
+          "expr": "y",
+          "n": 1
+        },
+        {
+          "mask": 12,
+          "expr": "x",
+          "n": 1
+        },
+        {
+          "mask": 15,
+          "expr": "1",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "id": "mixed",
+      "budget": 3,
+      "generated": 42,
+      "solved": 8,
+      "functions": [
+        {
+          "mask": 0,
+          "expr": "0",
+          "n": 1
+        },
+        {
+          "mask": 3,
+          "expr": "NOT(x)",
+          "n": 2
+        },
+        {
+          "mask": 5,
+          "expr": "NOT(y)",
+          "n": 2
+        },
+        {
+          "mask": 6,
+          "expr": "XOR(x,y)",
+          "n": 3
+        },
+        {
+          "mask": 8,
+          "expr": "AND(x,y)",
+          "n": 3
+        },
+        {
+          "mask": 10,
+          "expr": "y",
+          "n": 1
+        },
+        {
+          "mask": 12,
+          "expr": "x",
+          "n": 1
+        },
+        {
+          "mask": 15,
+          "expr": "1",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "id": "monotone",
+      "budget": 5,
+      "generated": 68,
+      "solved": 6,
+      "functions": [
+        {
+          "mask": 0,
+          "expr": "0",
+          "n": 1
+        },
+        {
+          "mask": 8,
+          "expr": "AND(x,y)",
+          "n": 3
+        },
+        {
+          "mask": 10,
+          "expr": "y",
+          "n": 1
+        },
+        {
+          "mask": 12,
+          "expr": "x",
+          "n": 1
+        },
+        {
+          "mask": 14,
+          "expr": "OR(x,y)",
+          "n": 3
+        },
+        {
+          "mask": 15,
+          "expr": "1",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "id": "affine",
+      "budget": 5,
+      "generated": 56,
+      "solved": 8,
+      "functions": [
+        {
+          "mask": 0,
+          "expr": "0",
+          "n": 1
+        },
+        {
+          "mask": 3,
+          "expr": "NOT(x)",
+          "n": 2
+        },
+        {
+          "mask": 5,
+          "expr": "NOT(y)",
+          "n": 2
+        },
+        {
+          "mask": 6,
+          "expr": "XOR(x,y)",
+          "n": 3
+        },
+        {
+          "mask": 9,
+          "expr": "NOT(XOR(x,y))",
+          "n": 4
+        },
+        {
+          "mask": 10,
+          "expr": "y",
+          "n": 1
+        },
+        {
+          "mask": 12,
+          "expr": "x",
+          "n": 1
+        },
+        {
+          "mask": 15,
+          "expr": "1",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "id": "nand",
+      "budget": 5,
+      "generated": 44,
+      "solved": 10,
+      "functions": [
+        {
+          "mask": 0,
+          "expr": "0",
+          "n": 1
+        },
+        {
+          "mask": 3,
+          "expr": "NAND(1,x)",
+          "n": 3
+        },
+        {
+          "mask": 5,
+          "expr": "NAND(1,y)",
+          "n": 3
+        },
+        {
+          "mask": 7,
+          "expr": "NAND(x,y)",
+          "n": 3
+        },
+        {
+          "mask": 8,
+          "expr": "NAND(1,NAND(x,y))",
+          "n": 5
+        },
+        {
+          "mask": 10,
+          "expr": "y",
+          "n": 1
+        },
+        {
+          "mask": 11,
+          "expr": "NAND(x,NAND(1,y))",
+          "n": 5
+        },
+        {
+          "mask": 12,
+          "expr": "x",
+          "n": 1
+        },
+        {
+          "mask": 13,
+          "expr": "NAND(y,NAND(1,x))",
+          "n": 5
+        },
+        {
+          "mask": 15,
+          "expr": "1",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "id": "mixed",
+      "budget": 5,
+      "generated": 120,
+      "solved": 15,
+      "functions": [
+        {
+          "mask": 0,
+          "expr": "0",
+          "n": 1
+        },
+        {
+          "mask": 1,
+          "expr": "AND(NOT(x),NOT(y))",
+          "n": 5
+        },
+        {
+          "mask": 2,
+          "expr": "AND(y,NOT(x))",
+          "n": 4
+        },
+        {
+          "mask": 3,
+          "expr": "NOT(x)",
+          "n": 2
+        },
+        {
+          "mask": 4,
+          "expr": "AND(x,NOT(y))",
+          "n": 4
+        },
+        {
+          "mask": 5,
+          "expr": "NOT(y)",
+          "n": 2
+        },
+        {
+          "mask": 6,
+          "expr": "XOR(x,y)",
+          "n": 3
+        },
+        {
+          "mask": 7,
+          "expr": "NOT(AND(x,y))",
+          "n": 4
+        },
+        {
+          "mask": 8,
+          "expr": "AND(x,y)",
+          "n": 3
+        },
+        {
+          "mask": 9,
+          "expr": "NOT(XOR(x,y))",
+          "n": 4
+        },
+        {
+          "mask": 10,
+          "expr": "y",
+          "n": 1
+        },
+        {
+          "mask": 11,
+          "expr": "NOT(AND(x,NOT(y)))",
+          "n": 5
+        },
+        {
+          "mask": 12,
+          "expr": "x",
+          "n": 1
+        },
+        {
+          "mask": 13,
+          "expr": "NOT(AND(y,NOT(x)))",
+          "n": 5
+        },
+        {
+          "mask": 15,
+          "expr": "1",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "id": "monotone",
+      "budget": 7,
+      "generated": 76,
+      "solved": 6,
+      "functions": [
+        {
+          "mask": 0,
+          "expr": "0",
+          "n": 1
+        },
+        {
+          "mask": 8,
+          "expr": "AND(x,y)",
+          "n": 3
+        },
+        {
+          "mask": 10,
+          "expr": "y",
+          "n": 1
+        },
+        {
+          "mask": 12,
+          "expr": "x",
+          "n": 1
+        },
+        {
+          "mask": 14,
+          "expr": "OR(x,y)",
+          "n": 3
+        },
+        {
+          "mask": 15,
+          "expr": "1",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "id": "affine",
+      "budget": 7,
+      "generated": 73,
+      "solved": 8,
+      "functions": [
+        {
+          "mask": 0,
+          "expr": "0",
+          "n": 1
+        },
+        {
+          "mask": 3,
+          "expr": "NOT(x)",
+          "n": 2
+        },
+        {
+          "mask": 5,
+          "expr": "NOT(y)",
+          "n": 2
+        },
+        {
+          "mask": 6,
+          "expr": "XOR(x,y)",
+          "n": 3
+        },
+        {
+          "mask": 9,
+          "expr": "NOT(XOR(x,y))",
+          "n": 4
+        },
+        {
+          "mask": 10,
+          "expr": "y",
+          "n": 1
+        },
+        {
+          "mask": 12,
+          "expr": "x",
+          "n": 1
+        },
+        {
+          "mask": 15,
+          "expr": "1",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "id": "nand",
+      "budget": 7,
+      "generated": 77,
+      "solved": 13,
+      "functions": [
+        {
+          "mask": 0,
+          "expr": "0",
+          "n": 1
+        },
+        {
+          "mask": 2,
+          "expr": "NAND(1,NAND(y,NAND(1,x)))",
+          "n": 7
+        },
+        {
+          "mask": 3,
+          "expr": "NAND(1,x)",
+          "n": 3
+        },
+        {
+          "mask": 4,
+          "expr": "NAND(1,NAND(x,NAND(1,y)))",
+          "n": 7
+        },
+        {
+          "mask": 5,
+          "expr": "NAND(1,y)",
+          "n": 3
+        },
+        {
+          "mask": 7,
+          "expr": "NAND(x,y)",
+          "n": 3
+        },
+        {
+          "mask": 8,
+          "expr": "NAND(1,NAND(x,y))",
+          "n": 5
+        },
+        {
+          "mask": 10,
+          "expr": "y",
+          "n": 1
+        },
+        {
+          "mask": 11,
+          "expr": "NAND(x,NAND(1,y))",
+          "n": 5
+        },
+        {
+          "mask": 12,
+          "expr": "x",
+          "n": 1
+        },
+        {
+          "mask": 13,
+          "expr": "NAND(y,NAND(1,x))",
+          "n": 5
+        },
+        {
+          "mask": 14,
+          "expr": "NAND(NAND(1,x),NAND(1,y))",
+          "n": 7
+        },
+        {
+          "mask": 15,
+          "expr": "1",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "id": "mixed",
+      "budget": 7,
+      "generated": 292,
+      "solved": 16,
+      "functions": [
+        {
+          "mask": 0,
+          "expr": "0",
+          "n": 1
+        },
+        {
+          "mask": 1,
+          "expr": "AND(NOT(x),NOT(y))",
+          "n": 5
+        },
+        {
+          "mask": 2,
+          "expr": "AND(y,NOT(x))",
+          "n": 4
+        },
+        {
+          "mask": 3,
+          "expr": "NOT(x)",
+          "n": 2
+        },
+        {
+          "mask": 4,
+          "expr": "AND(x,NOT(y))",
+          "n": 4
+        },
+        {
+          "mask": 5,
+          "expr": "NOT(y)",
+          "n": 2
+        },
+        {
+          "mask": 6,
+          "expr": "XOR(x,y)",
+          "n": 3
+        },
+        {
+          "mask": 7,
+          "expr": "NOT(AND(x,y))",
+          "n": 4
+        },
+        {
+          "mask": 8,
+          "expr": "AND(x,y)",
+          "n": 3
+        },
+        {
+          "mask": 9,
+          "expr": "NOT(XOR(x,y))",
+          "n": 4
+        },
+        {
+          "mask": 10,
+          "expr": "y",
+          "n": 1
+        },
+        {
+          "mask": 11,
+          "expr": "NOT(AND(x,NOT(y)))",
+          "n": 5
+        },
+        {
+          "mask": 12,
+          "expr": "x",
+          "n": 1
+        },
+        {
+          "mask": 13,
+          "expr": "NOT(AND(y,NOT(x)))",
+          "n": 5
+        },
+        {
+          "mask": 14,
+          "expr": "NOT(AND(NOT(x),NOT(y)))",
+          "n": 6
+        },
+        {
+          "mask": 15,
+          "expr": "1",
+          "n": 1
+        }
+      ]
+    }
+  ],
+  "collective": [
+    {
+      "budgetPerMember": 3,
+      "team": "homogeneous-monotone",
+      "ids": [
+        "monotone",
+        "monotone",
+        "monotone"
+      ],
+      "reachable": [
+        0,
+        8,
+        10,
+        12,
+        14,
+        15
+      ],
+      "total": 16,
+      "generated": 108
+    },
+    {
+      "budgetPerMember": 3,
+      "team": "homogeneous-affine",
+      "ids": [
+        "affine",
+        "affine",
+        "affine"
+      ],
+      "reachable": [
+        0,
+        3,
+        5,
+        6,
+        10,
+        12,
+        15
+      ],
+      "total": 16,
+      "generated": 78
+    },
+    {
+      "budgetPerMember": 3,
+      "team": "homogeneous-nand",
+      "ids": [
+        "nand",
+        "nand",
+        "nand"
+      ],
+      "reachable": [
+        0,
+        3,
+        5,
+        7,
+        10,
+        12,
+        15
+      ],
+      "total": 16,
+      "generated": 60
+    },
+    {
+      "budgetPerMember": 3,
+      "team": "homogeneous-mixed",
+      "ids": [
+        "mixed",
+        "mixed",
+        "mixed"
+      ],
+      "reachable": [
+        0,
+        3,
+        5,
+        6,
+        8,
+        10,
+        12,
+        15
+      ],
+      "total": 16,
+      "generated": 126
+    },
+    {
+      "budgetPerMember": 3,
+      "team": "diverse",
+      "ids": [
+        "monotone",
+        "affine",
+        "nand"
+      ],
+      "reachable": [
+        0,
+        3,
+        5,
+        6,
+        7,
+        8,
+        10,
+        12,
+        14,
+        15
+      ],
+      "total": 16,
+      "generated": 82
+    },
+    {
+      "budgetPerMember": 5,
+      "team": "homogeneous-monotone",
+      "ids": [
+        "monotone",
+        "monotone",
+        "monotone"
+      ],
+      "reachable": [
+        0,
+        8,
+        10,
+        12,
+        14,
+        15
+      ],
+      "total": 16,
+      "generated": 204
+    },
+    {
+      "budgetPerMember": 5,
+      "team": "homogeneous-affine",
+      "ids": [
+        "affine",
+        "affine",
+        "affine"
+      ],
+      "reachable": [
+        0,
+        3,
+        5,
+        6,
+        9,
+        10,
+        12,
+        15
+      ],
+      "total": 16,
+      "generated": 168
+    },
+    {
+      "budgetPerMember": 5,
+      "team": "homogeneous-nand",
+      "ids": [
+        "nand",
+        "nand",
+        "nand"
+      ],
+      "reachable": [
+        0,
+        3,
+        5,
+        7,
+        8,
+        10,
+        11,
+        12,
+        13,
+        15
+      ],
+      "total": 16,
+      "generated": 132
+    },
+    {
+      "budgetPerMember": 5,
+      "team": "homogeneous-mixed",
+      "ids": [
+        "mixed",
+        "mixed",
+        "mixed"
+      ],
+      "reachable": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        15
+      ],
+      "total": 16,
+      "generated": 360
+    },
+    {
+      "budgetPerMember": 5,
+      "team": "diverse",
+      "ids": [
+        "monotone",
+        "affine",
+        "nand"
+      ],
+      "reachable": [
+        0,
+        3,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "total": 16,
+      "generated": 168
+    },
+    {
+      "budgetPerMember": 7,
+      "team": "homogeneous-monotone",
+      "ids": [
+        "monotone",
+        "monotone",
+        "monotone"
+      ],
+      "reachable": [
+        0,
+        8,
+        10,
+        12,
+        14,
+        15
+      ],
+      "total": 16,
+      "generated": 228
+    },
+    {
+      "budgetPerMember": 7,
+      "team": "homogeneous-affine",
+      "ids": [
+        "affine",
+        "affine",
+        "affine"
+      ],
+      "reachable": [
+        0,
+        3,
+        5,
+        6,
+        9,
+        10,
+        12,
+        15
+      ],
+      "total": 16,
+      "generated": 219
+    },
+    {
+      "budgetPerMember": 7,
+      "team": "homogeneous-nand",
+      "ids": [
+        "nand",
+        "nand",
+        "nand"
+      ],
+      "reachable": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        7,
+        8,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "total": 16,
+      "generated": 231
+    },
+    {
+      "budgetPerMember": 7,
+      "team": "homogeneous-mixed",
+      "ids": [
+        "mixed",
+        "mixed",
+        "mixed"
+      ],
+      "reachable": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "total": 16,
+      "generated": 876
+    },
+    {
+      "budgetPerMember": 7,
+      "team": "diverse",
+      "ids": [
+        "monotone",
+        "affine",
+        "nand"
+      ],
+      "reachable": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "total": 16,
+      "generated": 226
+    }
+  ],
+  "convergence": [
+    {
+      "a": "monotone",
+      "b": "affine",
+      "shared": [
+        {
+          "mask": 0,
+          "left": "0",
+          "right": "0"
+        },
+        {
+          "mask": 10,
+          "left": "y",
+          "right": "y"
+        },
+        {
+          "mask": 12,
+          "left": "x",
+          "right": "x"
+        },
+        {
+          "mask": 15,
+          "left": "1",
+          "right": "1"
+        }
+      ],
+      "union": 10
+    },
+    {
+      "a": "monotone",
+      "b": "nand",
+      "shared": [
+        {
+          "mask": 0,
+          "left": "0",
+          "right": "0"
+        },
+        {
+          "mask": 8,
+          "left": "AND(x,y)",
+          "right": "NAND(1,NAND(x,y))"
+        },
+        {
+          "mask": 10,
+          "left": "y",
+          "right": "y"
+        },
+        {
+          "mask": 12,
+          "left": "x",
+          "right": "x"
+        },
+        {
+          "mask": 14,
+          "left": "OR(x,y)",
+          "right": "NAND(NAND(1,x),NAND(1,y))"
+        },
+        {
+          "mask": 15,
+          "left": "1",
+          "right": "1"
+        }
+      ],
+      "union": 13
+    },
+    {
+      "a": "monotone",
+      "b": "mixed",
+      "shared": [
+        {
+          "mask": 0,
+          "left": "0",
+          "right": "0"
+        },
+        {
+          "mask": 8,
+          "left": "AND(x,y)",
+          "right": "AND(x,y)"
+        },
+        {
+          "mask": 10,
+          "left": "y",
+          "right": "y"
+        },
+        {
+          "mask": 12,
+          "left": "x",
+          "right": "x"
+        },
+        {
+          "mask": 14,
+          "left": "OR(x,y)",
+          "right": "NOT(AND(NOT(x),NOT(y)))"
+        },
+        {
+          "mask": 15,
+          "left": "1",
+          "right": "1"
+        }
+      ],
+      "union": 16
+    },
+    {
+      "a": "affine",
+      "b": "nand",
+      "shared": [
+        {
+          "mask": 0,
+          "left": "0",
+          "right": "0"
+        },
+        {
+          "mask": 3,
+          "left": "NOT(x)",
+          "right": "NAND(1,x)"
+        },
+        {
+          "mask": 5,
+          "left": "NOT(y)",
+          "right": "NAND(1,y)"
+        },
+        {
+          "mask": 10,
+          "left": "y",
+          "right": "y"
+        },
+        {
+          "mask": 12,
+          "left": "x",
+          "right": "x"
+        },
+        {
+          "mask": 15,
+          "left": "1",
+          "right": "1"
+        }
+      ],
+      "union": 15
+    },
+    {
+      "a": "affine",
+      "b": "mixed",
+      "shared": [
+        {
+          "mask": 0,
+          "left": "0",
+          "right": "0"
+        },
+        {
+          "mask": 3,
+          "left": "NOT(x)",
+          "right": "NOT(x)"
+        },
+        {
+          "mask": 5,
+          "left": "NOT(y)",
+          "right": "NOT(y)"
+        },
+        {
+          "mask": 6,
+          "left": "XOR(x,y)",
+          "right": "XOR(x,y)"
+        },
+        {
+          "mask": 9,
+          "left": "NOT(XOR(x,y))",
+          "right": "NOT(XOR(x,y))"
+        },
+        {
+          "mask": 10,
+          "left": "y",
+          "right": "y"
+        },
+        {
+          "mask": 12,
+          "left": "x",
+          "right": "x"
+        },
+        {
+          "mask": 15,
+          "left": "1",
+          "right": "1"
+        }
+      ],
+      "union": 16
+    },
+    {
+      "a": "nand",
+      "b": "mixed",
+      "shared": [
+        {
+          "mask": 0,
+          "left": "0",
+          "right": "0"
+        },
+        {
+          "mask": 2,
+          "left": "NAND(1,NAND(y,NAND(1,x)))",
+          "right": "AND(y,NOT(x))"
+        },
+        {
+          "mask": 3,
+          "left": "NAND(1,x)",
+          "right": "NOT(x)"
+        },
+        {
+          "mask": 4,
+          "left": "NAND(1,NAND(x,NAND(1,y)))",
+          "right": "AND(x,NOT(y))"
+        },
+        {
+          "mask": 5,
+          "left": "NAND(1,y)",
+          "right": "NOT(y)"
+        },
+        {
+          "mask": 7,
+          "left": "NAND(x,y)",
+          "right": "NOT(AND(x,y))"
+        },
+        {
+          "mask": 8,
+          "left": "NAND(1,NAND(x,y))",
+          "right": "AND(x,y)"
+        },
+        {
+          "mask": 10,
+          "left": "y",
+          "right": "y"
+        },
+        {
+          "mask": 11,
+          "left": "NAND(x,NAND(1,y))",
+          "right": "NOT(AND(x,NOT(y)))"
+        },
+        {
+          "mask": 12,
+          "left": "x",
+          "right": "x"
+        },
+        {
+          "mask": 13,
+          "left": "NAND(y,NAND(1,x))",
+          "right": "NOT(AND(y,NOT(x)))"
+        },
+        {
+          "mask": 14,
+          "left": "NAND(NAND(1,x),NAND(1,y))",
+          "right": "NOT(AND(NOT(x),NOT(y)))"
+        },
+        {
+          "mask": 15,
+          "left": "1",
+          "right": "1"
+        }
+      ],
+      "union": 16
+    }
+  ],
+  "genesis": [
+    {
+      "observed": [
+        0,
+        0
+      ],
+      "policy": "ascending",
+      "candidates": [
+        0,
+        2,
+        4,
+        6
+      ],
+      "chosen": 0,
+      "unseen": [
+        0,
+        0
+      ],
+      "fullEvidenceRecovered": true
+    },
+    {
+      "observed": [
+        0,
+        0
+      ],
+      "policy": "descending",
+      "candidates": [
+        0,
+        2,
+        4,
+        6
+      ],
+      "chosen": 6,
+      "unseen": [
+        1,
+        1
+      ],
+      "fullEvidenceRecovered": true
+    },
+    {
+      "observed": [
+        0,
+        0
+      ],
+      "policy": "affine-first",
+      "candidates": [
+        0,
+        2,
+        4,
+        6
+      ],
+      "chosen": 0,
+      "unseen": [
+        0,
+        0
+      ],
+      "fullEvidenceRecovered": true
+    },
+    {
+      "observed": [
+        0,
+        1
+      ],
+      "policy": "ascending",
+      "candidates": [
+        8,
+        10,
+        12,
+        14
+      ],
+      "chosen": 8,
+      "unseen": [
+        0,
+        0
+      ],
+      "fullEvidenceRecovered": true
+    },
+    {
+      "observed": [
+        0,
+        1
+      ],
+      "policy": "descending",
+      "candidates": [
+        8,
+        10,
+        12,
+        14
+      ],
+      "chosen": 14,
+      "unseen": [
+        1,
+        1
+      ],
+      "fullEvidenceRecovered": true
+    },
+    {
+      "observed": [
+        0,
+        1
+      ],
+      "policy": "affine-first",
+      "candidates": [
+        8,
+        10,
+        12,
+        14
+      ],
+      "chosen": 10,
+      "unseen": [
+        1,
+        0
+      ],
+      "fullEvidenceRecovered": true
+    },
+    {
+      "observed": [
+        1,
+        0
+      ],
+      "policy": "ascending",
+      "candidates": [
+        1,
+        3,
+        5,
+        7
+      ],
+      "chosen": 1,
+      "unseen": [
+        0,
+        0
+      ],
+      "fullEvidenceRecovered": true
+    },
+    {
+      "observed": [
+        1,
+        0
+      ],
+      "policy": "descending",
+      "candidates": [
+        1,
+        3,
+        5,
+        7
+      ],
+      "chosen": 7,
+      "unseen": [
+        1,
+        1
+      ],
+      "fullEvidenceRecovered": true
+    },
+    {
+      "observed": [
+        1,
+        0
+      ],
+      "policy": "affine-first",
+      "candidates": [
+        1,
+        3,
+        5,
+        7
+      ],
+      "chosen": 3,
+      "unseen": [
+        1,
+        0
+      ],
+      "fullEvidenceRecovered": true
+    },
+    {
+      "observed": [
+        1,
+        1
+      ],
+      "policy": "ascending",
+      "candidates": [
+        9,
+        11,
+        13,
+        15
+      ],
+      "chosen": 9,
+      "unseen": [
+        0,
+        0
+      ],
+      "fullEvidenceRecovered": true
+    },
+    {
+      "observed": [
+        1,
+        1
+      ],
+      "policy": "descending",
+      "candidates": [
+        9,
+        11,
+        13,
+        15
+      ],
+      "chosen": 15,
+      "unseen": [
+        1,
+        1
+      ],
+      "fullEvidenceRecovered": true
+    },
+    {
+      "observed": [
+        1,
+        1
+      ],
+      "policy": "affine-first",
+      "candidates": [
+        9,
+        11,
+        13,
+        15
+      ],
+      "chosen": 9,
+      "unseen": [
+        0,
+        0
+      ],
+      "fullEvidenceRecovered": true
+    }
+  ],
+  "rules": [
+    {
+      "trainingWeights": [
+        8,
+        8,
+        1,
+        1
+      ],
+      "chosenOrder": [
+        1,
+        0,
+        2
+      ],
+      "trainingCost": 30,
+      "baselineTrainingCost": 38,
+      "shiftWeights": [
+        1,
+        1,
+        8,
+        8
+      ],
+      "shiftCost": 51,
+      "baselineShiftCost": 52,
+      "uniformCost": 9,
+      "baselineUniformCost": 10,
+      "metaTrainingQueries": 252,
+      "allOrders": [
+        {
+          "o": [
+            1,
+            0,
+            2
+          ],
+          "i": 4,
+          "trainingCost": 30
+        },
+        {
+          "o": [
+            1,
+            2,
+            0
+          ],
+          "i": 2,
+          "trainingCost": 37
+        },
+        {
+          "o": [
+            0,
+            1,
+            2
+          ],
+          "i": 0,
+          "trainingCost": 38
+        },
+        {
+          "o": [
+            2,
+            1,
+            0
+          ],
+          "i": 3,
+          "trainingCost": 44
+        },
+        {
+          "o": [
+            2,
+            0,
+            1
+          ],
+          "i": 5,
+          "trainingCost": 51
+        },
+        {
+          "o": [
+            0,
+            2,
+            1
+          ],
+          "i": 1,
+          "trainingCost": 52
+        }
+      ]
+    },
+    {
+      "trainingWeights": [
+        1,
+        1,
+        8,
+        8
+      ],
+      "chosenOrder": [
+        2,
+        0,
+        1
+      ],
+      "trainingCost": 30,
+      "baselineTrainingCost": 52,
+      "shiftWeights": [
+        8,
+        8,
+        1,
+        1
+      ],
+      "shiftCost": 51,
+      "baselineShiftCost": 38,
+      "uniformCost": 9,
+      "baselineUniformCost": 10,
+      "metaTrainingQueries": 252,
+      "allOrders": [
+        {
+          "o": [
+            2,
+            0,
+            1
+          ],
+          "i": 5,
+          "trainingCost": 30
+        },
+        {
+          "o": [
+            2,
+            1,
+            0
+          ],
+          "i": 3,
+          "trainingCost": 37
+        },
+        {
+          "o": [
+            0,
+            2,
+            1
+          ],
+          "i": 1,
+          "trainingCost": 38
+        },
+        {
+          "o": [
+            1,
+            2,
+            0
+          ],
+          "i": 2,
+          "trainingCost": 44
+        },
+        {
+          "o": [
+            1,
+            0,
+            2
+          ],
+          "i": 4,
+          "trainingCost": 51
+        },
+        {
+          "o": [
+            0,
+            1,
+            2
+          ],
+          "i": 0,
+          "trainingCost": 52
+        }
+      ]
+    },
+    {
+      "trainingWeights": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "chosenOrder": [
+        1,
+        2,
+        0
+      ],
+      "trainingCost": 9,
+      "baselineTrainingCost": 10,
+      "shiftWeights": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "shiftCost": 9,
+      "baselineShiftCost": 10,
+      "uniformCost": 9,
+      "baselineUniformCost": 10,
+      "metaTrainingQueries": 56,
+      "allOrders": [
+        {
+          "o": [
+            1,
+            2,
+            0
+          ],
+          "i": 2,
+          "trainingCost": 9
+        },
+        {
+          "o": [
+            2,
+            1,
+            0
+          ],
+          "i": 3,
+          "trainingCost": 9
+        },
+        {
+          "o": [
+            1,
+            0,
+            2
+          ],
+          "i": 4,
+          "trainingCost": 9
+        },
+        {
+          "o": [
+            2,
+            0,
+            1
+          ],
+          "i": 5,
+          "trainingCost": 9
+        },
+        {
+          "o": [
+            0,
+            1,
+            2
+          ],
+          "i": 0,
+          "trainingCost": 10
+        },
+        {
+          "o": [
+            0,
+            2,
+            1
+          ],
+          "i": 1,
+          "trainingCost": 10
+        }
+      ]
+    }
+  ],
+  "limits": [
+    "Finite exhaustive truth-table and observation models; no physical or cosmic inference.",
+    "AST node limits are not matched runtime, memory or energy. Collective union excludes communication costs and assumes exact known outputs.",
+    "Query policy selects a fixed sequence from six candidates; outer selection rule is predefined, not autonomous invention. Training weights are stipulated frequencies; no independent empirical holdout."
+  ]
+}

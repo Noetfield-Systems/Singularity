@@ -18,7 +18,7 @@ The combined observer can recover a relation inaccessible to either observer alo
 
 ## Proposed experiments
 
-S002: compare access expansion with additional search budget on matched hidden-law tasks.
+S002: exploratory access-versus-computation execution completed; prospective independently registered replication remains open.
 S003: compare representation, instrument and expressive evolution while holding observations fixed.
 S004: measure distributed discovery with explicit communication costs and partial observations.
 S005: compare inheritance, plasticity and independent developmental histories.
@@ -33,3 +33,7 @@ Report protocol, code, data, cost, independent validation and negative outcomes.
 ## S007 — Cognitive diversity and correlated failure (executed exact model)
 
 648 configurations of a stipulated three-agent probability model. Independent and shared-threshold dependence, three task mixtures, four diversity costs, 27 ordered team allocations. See [interpretation](../research-programs/horizons.md), [code](s007.mjs) and [raw results](S007-results.json). No trained agents; no empirical performance claim. Run `node experiments/s007.mjs`.
+
+## Horizon Lab — executed finite models
+
+[S002 and HL02–HL05 methods, results and limitations](HORIZON-LAB.md) · [Executable source](horizon-lab.mjs) · [Raw outcomes](horizon-lab-results.json). Preserves S001, D01, S007 and the planned S003–S006 studies.

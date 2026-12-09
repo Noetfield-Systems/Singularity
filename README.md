@@ -97,3 +97,7 @@ Run `node experiments/test.mjs` (Node.js 20+). [D01](experiments/D01/README.md) 
 
 ## Cite, examine and contribute
 [Article citation guide](CITATION.md) · [Claim provenance](docs/claim-provenance.json) · [International research dialogue](docs/international-dialogue.md). The record distinguishes founder-originated conjectures, established methods, AI-assisted formulations and measured results.
+
+## Interactive Horizon Lab
+
+[Finite access, grammar, convergence and policy experiments](experiments/HORIZON-LAB.md) · [Extended program](docs/programs.md) · [Evidence ledger](docs/observatory.md).

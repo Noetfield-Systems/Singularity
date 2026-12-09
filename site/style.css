@@ -2,3 +2,5 @@
 /* Hidden search results must override card display rules. */
 [data-research][hidden]{display:none!important}
 
+
+.lab-controls{display:flex;align-items:center;flex-wrap:wrap;gap:12px;margin:20px 0}.lab-controls select,#lab-budget{font:inherit;max-width:100%;padding:9px;background:#faf8f1;border:1px solid #aab8b3}#lab-output h2,#access-output h2{font-size:30px;margin:25px 0 12px}#lab-output td,#access-output td{overflow-wrap:anywhere}
