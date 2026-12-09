@@ -14,3 +14,5 @@ assert.equal(h.convergence.length,6);assert.equal(h.genesis.length,12);
 assert(h.genesis.every(x=>x.fullEvidenceRecovered&&x.candidates.length===4));
 assert(h.rules[1].trainingCost<h.rules[1].baselineTrainingCost&&h.rules[1].shiftCost>h.rules[1].baselineShiftCost);
 console.log('PASS Horizon Lab exact reproduction, information bounds, convergence, lineage controls and negative transfer');
+
+const {study}=await import('./horizon-validation.mjs');const hv=study();assert.deepEqual(hv,JSON.parse(await readFile(new URL('./horizon-validation-results.json',import.meta.url),'utf8')));assert.equal(hv.rows.length,768);assert.equal(hv.nav.length,576);assert(hv.full.every(x=>x.recovered&&x.candidates.length===1&&x.candidates[0]===x.truth));assert(hv.training.every(x=>x.hidden===x.learned));assert.equal(hv.summary.find(x=>x.method==='learned-pair').byFamily.find(x=>x.family==='shift').exact,0);console.log('PASS Horizon Validation exact reproduction and full-information control');

@@ -41,3 +41,5 @@ Report protocol, code, data, cost, independent validation and negative outcomes.
 
 [S008 — Access geometry in law transfer](S008-method.md) executed secondary analysis of public G09; original data and negative controls preserved.
 
+## Horizon Validation
+[HV01–HV04](HORIZON-VALIDATION.md): 768 transfer and 576 navigation rows, 64 access conditions, 16 full-table controls. Retains negative transfer and acquisition overhead. [HV-R01](HV-R01-protocol.md) is a prospective independent study.
