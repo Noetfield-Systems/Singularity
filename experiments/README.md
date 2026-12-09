@@ -37,3 +37,8 @@ Report protocol, code, data, cost, independent validation and negative outcomes.
 ## Horizon Lab — executed finite models
 
 [S002 and HL02–HL05 methods, results and limitations](HORIZON-LAB.md) · [Executable source](horizon-lab.mjs) · [Raw outcomes](horizon-lab-results.json). Preserves S001, D01, S007 and the planned S003–S006 studies.
+
+
+## S004-P1 — Communication-bounded synergy (executed finite companion)
+
+[Protocol and results](S004-P1.md) · [Source](s004-p1.mjs) · [Raw data](S004-P1-results.json). Exact 256-target repertoire enumeration across 12 observation/routing conditions and continuous S007 coordination-cost regimes. Does not replace full S004.

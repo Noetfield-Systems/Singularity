@@ -127,6 +127,14 @@
       "source": "experiments/horizon-lab.mjs",
       "data": "experiments/horizon-lab-results.json",
       "protocol": "experiments/HORIZON-LAB.md"
+    },
+    {
+      "id": "S004-P1",
+      "title": "Communication-bounded collective synergy",
+      "status": "executed-finite-demonstrator",
+      "source": "experiments/s004-p1.mjs",
+      "data": "experiments/S004-P1-results.json",
+      "protocol": "experiments/S004-P1.md"
     }
   ],
   "dimensions": [
