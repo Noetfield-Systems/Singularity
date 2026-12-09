@@ -19,3 +19,7 @@ Hong & Page (2004) prove a diversity result under specific assumptions; it is no
 ## Implications for the ocean conjecture
 
 A civilization may expand access through complementary instruments and channels. This does not establish the existence of a pre-existing intelligent ocean; the stronger ontological question remains independently open. A planetary intelligence can be organized without claiming a single subjective mind. The next empirical study should compare actual diverse solvers at matched total budget, include coordination and verification costs, estimate failure correlations and report distribution shifts.
+
+## Collective complementarity and cognitive ecology
+
+[S004-P1](../experiments/S004-P1.md) enumerates 256 Boolean targets across 12 observation/routing conditions and six continuous coordination-cost regimes. CE01 extends to directed routing, shared blind spots, epistemic extinction and recovery across 180 conditions. Distinguish pooled reach from receiver reach, new synergy from union coverage, and lost solo reach from genuine observation loss. A clone cannot replace unique observation access in this model. [CE01](../experiments/CE01.md) provides the executable protocol and separate checker. These results do not establish a universal diversity law or cosmic intelligence.

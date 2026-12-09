@@ -49,3 +49,8 @@ Report protocol, code, data, cost, independent validation and negative outcomes.
 
 ## Horizon Validation
 [HV01–HV04](HORIZON-VALIDATION.md): 768 transfer and 576 navigation rows, 64 access conditions, 16 full-table controls. Retains negative transfer and acquisition overhead. [HV-R01](HV-R01-protocol.md) is a prospective independent study.
+
+
+## S004-P1 and CE01 — collective cognition (executed finite companions)
+
+[Synergy protocol](S004-P1.md) · [Ecology protocol](CE01.md) · [S004-P1 source](s004-p1.mjs) · [CE01 source](ce01.mjs) · [Ecology raw results](CE01-results.json) · [Synergy raw results](S004-P1-results.json) · [Separate checker](verify-ecology.py). Full S004 and matched-resource empirical studies remain open.
