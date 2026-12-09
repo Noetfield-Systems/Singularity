@@ -45,6 +45,7 @@ These are different axes, not a compulsory sequence. Planetary integration does 
 | [Recursive discovery](research/07-recursive-discovery.md) | Can intelligence discover its own cognitive instruments and learning laws? |
 | [Alternative architectures](research/08-alternative-architectures.md) | Which computational substrates and developmental rules could produce different intelligence? |
 | [Planetary and cosmic horizons](research/09-planetary-and-cosmic.md) | What could exist beyond a planetary intelligence? |
+| [Human–agent dynamics](research/10-human-agent-dynamics.md) | How do selection, relationships and delegation shape evolving environments? |
 
 ## Start here
 
@@ -63,4 +64,15 @@ This is not a declaration that a technological singularity has occurred, a count
 
 Philosophical exploration is welcome. Empirical findings, mathematical deductions, analogies and hypotheses retain distinct meanings. Negative results belong in the research record.
 
-**Status:** founding research corpus, December 2026. One exact finite-world demonstration is implemented and executed; the wider experimental program remains proposed. No technological singularity, cosmic intelligence, or ontological theory is claimed to have been established.
+**Status:** founding research corpus, December 2026. Two deterministic finite demonstrations are implemented and executed; the wider experimental program remains proposed. No technological singularity, cosmic intelligence, or ontological theory is claimed to have been established.
+
+## Reproduce the research
+
+The existing [S001 experiment](experiments/README.md) distinguishes access from computation. [D01 — A changing mathematical horizon](experiments/D01/README.md) independently compares exact polynomial reach under changed primitive sets and encoded-size bounds. It records all 108 outcomes, including gained and lost capabilities. Both are finite mathematical demonstrations, not evidence of cosmic intelligence.
+
+```sh
+node experiments/test.mjs
+node tests/reproduce.mjs
+```
+
+Node.js 20+; no dependencies or model APIs. [Research method](METHOD.md) · [Code of conduct](CODE_OF_CONDUCT.md) · [Citation](CITATION.cff) · [Changelog](CHANGELOG.md).

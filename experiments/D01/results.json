@@ -1,0 +1,914 @@
+{
+  "experiment": "D01",
+  "scope": "exact polynomial reachability under encoded-expression size bound",
+  "synthetic": true,
+  "primitive_macro": "q=x*x; stipulated, not learned",
+  "targets": [
+    {
+      "id": "constant",
+      "coefficients": [
+        1
+      ]
+    },
+    {
+      "id": "identity",
+      "coefficients": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "shift",
+      "coefficients": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "square",
+      "coefficients": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "cube",
+      "coefficients": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "fourth",
+      "coefficients": [
+        0,
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "fifth",
+      "coefficients": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "square-plus-one",
+      "coefficients": [
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "square-minus-x",
+      "coefficients": [
+        0,
+        -1,
+        1
+      ]
+    },
+    {
+      "id": "cube-plus-square",
+      "coefficients": [
+        0,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "square-plus-cube-plus-one",
+      "coefficients": [
+        1,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "absolute-value",
+      "coefficients": null
+    }
+  ],
+  "rows": [
+    {
+      "budget": 3,
+      "representation": "baseline",
+      "unique_polynomials": 11,
+      "generated_candidates": 30,
+      "solved": 4,
+      "total": 12,
+      "tasks": [
+        {
+          "id": "constant",
+          "reachable": true,
+          "witness": "1",
+          "encoded_nodes": 1
+        },
+        {
+          "id": "identity",
+          "reachable": true,
+          "witness": "x",
+          "encoded_nodes": 1
+        },
+        {
+          "id": "shift",
+          "reachable": true,
+          "witness": "(1+x)",
+          "encoded_nodes": 3
+        },
+        {
+          "id": "square",
+          "reachable": true,
+          "witness": "(x*x)",
+          "encoded_nodes": 3
+        },
+        {
+          "id": "cube",
+          "reachable": false,
+          "witness": null,
+          "encoded_nodes": null
+        },
+        {
+          "id": "fourth",
+          "reachable": false,
+          "witness": null,
+          "encoded_nodes": null
+        },
+        {
+          "id": "fifth",
+          "reachable": false,
+          "witness": null,
+          "encoded_nodes": null
+        },
+        {
+          "id": "square-plus-one",
+          "reachable": false,
+          "witness": null,
+          "encoded_nodes": null
+        },
+        {
+          "id": "square-minus-x",
+          "reachable": false,
+          "witness": null,
+          "encoded_nodes": null
+        },
+        {
+          "id": "cube-plus-square",
+          "reachable": false,
+          "witness": null,
+          "encoded_nodes": null
+        },
+        {
+          "id": "square-plus-cube-plus-one",
+          "reachable": false,
+          "witness": null,
+          "encoded_nodes": null
+        },
+        {
+          "id": "absolute-value",
+          "reachable": false,
+          "witness": null,
+          "encoded_nodes": null
+        }
+      ]
+    },
+    {
+      "budget": 3,
+      "representation": "augmented",
+      "unique_polynomials": 21,
+      "generated_candidates": 52,
+      "solved": 8,
+      "total": 12,
+      "tasks": [
+        {
+          "id": "constant",
+          "reachable": true,
+          "witness": "1",
+          "encoded_nodes": 1
+        },
+        {
+          "id": "identity",
+          "reachable": true,
+          "witness": "x",
+          "encoded_nodes": 1
+        },
+        {
+          "id": "shift",
+          "reachable": true,
+          "witness": "(1+x)",
+          "encoded_nodes": 3
+        },
+        {
+          "id": "square",
+          "reachable": true,
+          "witness": "q",
+          "encoded_nodes": 1
+        },
+        {
+          "id": "cube",
+          "reachable": true,
+          "witness": "(x*q)",
+          "encoded_nodes": 3
+        },
+        {
+          "id": "fourth",
+          "reachable": true,
+          "witness": "(q*q)",
+          "encoded_nodes": 3
+        },
+        {
+          "id": "fifth",
+          "reachable": false,
+          "witness": null,
+          "encoded_nodes": null
+        },
+        {
+          "id": "square-plus-one",
+          "reachable": true,
+          "witness": "(1+q)",
+          "encoded_nodes": 3
+        },
+        {
+          "id": "square-minus-x",
+          "reachable": true,
+          "witness": "(q-x)",
+          "encoded_nodes": 3
+        },
+        {
+          "id": "cube-plus-square",
+          "reachable": false,
+          "witness": null,
+          "encoded_nodes": null
+        },
+        {
+          "id": "square-plus-cube-plus-one",
+          "reachable": false,
+          "witness": null,
+          "encoded_nodes": null
+        },
+        {
+          "id": "absolute-value",
+          "reachable": false,
+          "witness": null,
+          "encoded_nodes": null
+        }
+      ]
+    },
+    {
+      "budget": 3,
+      "representation": "replacement",
+      "unique_polynomials": 11,
+      "generated_candidates": 30,
+      "solved": 4,
+      "total": 12,
+      "tasks": [
+        {
+          "id": "constant",
+          "reachable": true,
+          "witness": "1",
+          "encoded_nodes": 1
+        },
+        {
+          "id": "identity",
+          "reachable": false,
+          "witness": null,
+          "encoded_nodes": null
+        },
+        {
+          "id": "shift",
+          "reachable": false,
+          "witness": null,
+          "encoded_nodes": null
+        },
+        {
+          "id": "square",
+          "reachable": true,
+          "witness": "q",
+          "encoded_nodes": 1
+        },
+        {
+          "id": "cube",
+          "reachable": false,
+          "witness": null,
+          "encoded_nodes": null
+        },
+        {
+          "id": "fourth",
+          "reachable": true,
+          "witness": "(q*q)",
+          "encoded_nodes": 3
+        },
+        {
+          "id": "fifth",
+          "reachable": false,
+          "witness": null,
+          "encoded_nodes": null
+        },
+        {
+          "id": "square-plus-one",
+          "reachable": true,
+          "witness": "(1+q)",
+          "encoded_nodes": 3
+        },
+        {
+          "id": "square-minus-x",
+          "reachable": false,
+          "witness": null,
+          "encoded_nodes": null
+        },
+        {
+          "id": "cube-plus-square",
+          "reachable": false,
+          "witness": null,
+          "encoded_nodes": null
+        },
+        {
+          "id": "square-plus-cube-plus-one",
+          "reachable": false,
+          "witness": null,
+          "encoded_nodes": null
+        },
+        {
+          "id": "absolute-value",
+          "reachable": false,
+          "witness": null,
+          "encoded_nodes": null
+        }
+      ]
+    },
+    {
+      "budget": 5,
+      "representation": "baseline",
+      "unique_polynomials": 31,
+      "generated_candidates": 174,
+      "solved": 7,
+      "total": 12,
+      "tasks": [
+        {
+          "id": "constant",
+          "reachable": true,
+          "witness": "1",
+          "encoded_nodes": 1
+        },
+        {
+          "id": "identity",
+          "reachable": true,
+          "witness": "x",
+          "encoded_nodes": 1
+        },
+        {
+          "id": "shift",
+          "reachable": true,
+          "witness": "(1+x)",
+          "encoded_nodes": 3
+        },
+        {
+          "id": "square",
+          "reachable": true,
+          "witness": "(x*x)",
+          "encoded_nodes": 3
+        },
+        {
+          "id": "cube",
+          "reachable": true,
+          "witness": "(x*(x*x))",
+          "encoded_nodes": 5
+        },
+        {
+          "id": "fourth",
+          "reachable": false,
+          "witness": null,
+          "encoded_nodes": null
+        },
+        {
+          "id": "fifth",
+          "reachable": false,
+          "witness": null,
+          "encoded_nodes": null
+        },
+        {
+          "id": "square-plus-one",
+          "reachable": true,
+          "witness": "(1+(x*x))",
+          "encoded_nodes": 5
+        },
+        {
+          "id": "square-minus-x",
+          "reachable": true,
+          "witness": "(x*(x-1))",
+          "encoded_nodes": 5
+        },
+        {
+          "id": "cube-plus-square",
+          "reachable": false,
+          "witness": null,
+          "encoded_nodes": null
+        },
+        {
+          "id": "square-plus-cube-plus-one",
+          "reachable": false,
+          "witness": null,
+          "encoded_nodes": null
+        },
+        {
+          "id": "absolute-value",
+          "reachable": false,
+          "witness": null,
+          "encoded_nodes": null
+        }
+      ]
+    },
+    {
+      "budget": 5,
+      "representation": "augmented",
+      "unique_polynomials": 82,
+      "generated_candidates": 460,
+      "solved": 10,
+      "total": 12,
+      "tasks": [
+        {
+          "id": "constant",
+          "reachable": true,
+          "witness": "1",
+          "encoded_nodes": 1
+        },
+        {
+          "id": "identity",
+          "reachable": true,
+          "witness": "x",
+          "encoded_nodes": 1
+        },
+        {
+          "id": "shift",
+          "reachable": true,
+          "witness": "(1+x)",
+          "encoded_nodes": 3
+        },
+        {
+          "id": "square",
+          "reachable": true,
+          "witness": "q",
+          "encoded_nodes": 1
+        },
+        {
+          "id": "cube",
+          "reachable": true,
+          "witness": "(x*q)",
+          "encoded_nodes": 3
+        },
+        {
+          "id": "fourth",
+          "reachable": true,
+          "witness": "(q*q)",
+          "encoded_nodes": 3
+        },
+        {
+          "id": "fifth",
+          "reachable": true,
+          "witness": "(x*(q*q))",
+          "encoded_nodes": 5
+        },
+        {
+          "id": "square-plus-one",
+          "reachable": true,
+          "witness": "(1+q)",
+          "encoded_nodes": 3
+        },
+        {
+          "id": "square-minus-x",
+          "reachable": true,
+          "witness": "(q-x)",
+          "encoded_nodes": 3
+        },
+        {
+          "id": "cube-plus-square",
+          "reachable": true,
+          "witness": "(x*(x+q))",
+          "encoded_nodes": 5
+        },
+        {
+          "id": "square-plus-cube-plus-one",
+          "reachable": false,
+          "witness": null,
+          "encoded_nodes": null
+        },
+        {
+          "id": "absolute-value",
+          "reachable": false,
+          "witness": null,
+          "encoded_nodes": null
+        }
+      ]
+    },
+    {
+      "budget": 5,
+      "representation": "replacement",
+      "unique_polynomials": 31,
+      "generated_candidates": 174,
+      "solved": 4,
+      "total": 12,
+      "tasks": [
+        {
+          "id": "constant",
+          "reachable": true,
+          "witness": "1",
+          "encoded_nodes": 1
+        },
+        {
+          "id": "identity",
+          "reachable": false,
+          "witness": null,
+          "encoded_nodes": null
+        },
+        {
+          "id": "shift",
+          "reachable": false,
+          "witness": null,
+          "encoded_nodes": null
+        },
+        {
+          "id": "square",
+          "reachable": true,
+          "witness": "q",
+          "encoded_nodes": 1
+        },
+        {
+          "id": "cube",
+          "reachable": false,
+          "witness": null,
+          "encoded_nodes": null
+        },
+        {
+          "id": "fourth",
+          "reachable": true,
+          "witness": "(q*q)",
+          "encoded_nodes": 3
+        },
+        {
+          "id": "fifth",
+          "reachable": false,
+          "witness": null,
+          "encoded_nodes": null
+        },
+        {
+          "id": "square-plus-one",
+          "reachable": true,
+          "witness": "(1+q)",
+          "encoded_nodes": 3
+        },
+        {
+          "id": "square-minus-x",
+          "reachable": false,
+          "witness": null,
+          "encoded_nodes": null
+        },
+        {
+          "id": "cube-plus-square",
+          "reachable": false,
+          "witness": null,
+          "encoded_nodes": null
+        },
+        {
+          "id": "square-plus-cube-plus-one",
+          "reachable": false,
+          "witness": null,
+          "encoded_nodes": null
+        },
+        {
+          "id": "absolute-value",
+          "reachable": false,
+          "witness": null,
+          "encoded_nodes": null
+        }
+      ]
+    },
+    {
+      "budget": 7,
+      "representation": "baseline",
+      "unique_polynomials": 88,
+      "generated_candidates": 726,
+      "solved": 9,
+      "total": 12,
+      "tasks": [
+        {
+          "id": "constant",
+          "reachable": true,
+          "witness": "1",
+          "encoded_nodes": 1
+        },
+        {
+          "id": "identity",
+          "reachable": true,
+          "witness": "x",
+          "encoded_nodes": 1
+        },
+        {
+          "id": "shift",
+          "reachable": true,
+          "witness": "(1+x)",
+          "encoded_nodes": 3
+        },
+        {
+          "id": "square",
+          "reachable": true,
+          "witness": "(x*x)",
+          "encoded_nodes": 3
+        },
+        {
+          "id": "cube",
+          "reachable": true,
+          "witness": "(x*(x*x))",
+          "encoded_nodes": 5
+        },
+        {
+          "id": "fourth",
+          "reachable": true,
+          "witness": "(x*(x*(x*x)))",
+          "encoded_nodes": 7
+        },
+        {
+          "id": "fifth",
+          "reachable": false,
+          "witness": null,
+          "encoded_nodes": null
+        },
+        {
+          "id": "square-plus-one",
+          "reachable": true,
+          "witness": "(1+(x*x))",
+          "encoded_nodes": 5
+        },
+        {
+          "id": "square-minus-x",
+          "reachable": true,
+          "witness": "(x*(x-1))",
+          "encoded_nodes": 5
+        },
+        {
+          "id": "cube-plus-square",
+          "reachable": true,
+          "witness": "(x*(x*(1+x)))",
+          "encoded_nodes": 7
+        },
+        {
+          "id": "square-plus-cube-plus-one",
+          "reachable": false,
+          "witness": null,
+          "encoded_nodes": null
+        },
+        {
+          "id": "absolute-value",
+          "reachable": false,
+          "witness": null,
+          "encoded_nodes": null
+        }
+      ]
+    },
+    {
+      "budget": 7,
+      "representation": "augmented",
+      "unique_polynomials": 335,
+      "generated_candidates": 2791,
+      "solved": 11,
+      "total": 12,
+      "tasks": [
+        {
+          "id": "constant",
+          "reachable": true,
+          "witness": "1",
+          "encoded_nodes": 1
+        },
+        {
+          "id": "identity",
+          "reachable": true,
+          "witness": "x",
+          "encoded_nodes": 1
+        },
+        {
+          "id": "shift",
+          "reachable": true,
+          "witness": "(1+x)",
+          "encoded_nodes": 3
+        },
+        {
+          "id": "square",
+          "reachable": true,
+          "witness": "q",
+          "encoded_nodes": 1
+        },
+        {
+          "id": "cube",
+          "reachable": true,
+          "witness": "(x*q)",
+          "encoded_nodes": 3
+        },
+        {
+          "id": "fourth",
+          "reachable": true,
+          "witness": "(q*q)",
+          "encoded_nodes": 3
+        },
+        {
+          "id": "fifth",
+          "reachable": true,
+          "witness": "(x*(q*q))",
+          "encoded_nodes": 5
+        },
+        {
+          "id": "square-plus-one",
+          "reachable": true,
+          "witness": "(1+q)",
+          "encoded_nodes": 3
+        },
+        {
+          "id": "square-minus-x",
+          "reachable": true,
+          "witness": "(q-x)",
+          "encoded_nodes": 3
+        },
+        {
+          "id": "cube-plus-square",
+          "reachable": true,
+          "witness": "(x*(x+q))",
+          "encoded_nodes": 5
+        },
+        {
+          "id": "square-plus-cube-plus-one",
+          "reachable": true,
+          "witness": "(1+(x*(x+q)))",
+          "encoded_nodes": 7
+        },
+        {
+          "id": "absolute-value",
+          "reachable": false,
+          "witness": null,
+          "encoded_nodes": null
+        }
+      ]
+    },
+    {
+      "budget": 7,
+      "representation": "replacement",
+      "unique_polynomials": 88,
+      "generated_candidates": 726,
+      "solved": 4,
+      "total": 12,
+      "tasks": [
+        {
+          "id": "constant",
+          "reachable": true,
+          "witness": "1",
+          "encoded_nodes": 1
+        },
+        {
+          "id": "identity",
+          "reachable": false,
+          "witness": null,
+          "encoded_nodes": null
+        },
+        {
+          "id": "shift",
+          "reachable": false,
+          "witness": null,
+          "encoded_nodes": null
+        },
+        {
+          "id": "square",
+          "reachable": true,
+          "witness": "q",
+          "encoded_nodes": 1
+        },
+        {
+          "id": "cube",
+          "reachable": false,
+          "witness": null,
+          "encoded_nodes": null
+        },
+        {
+          "id": "fourth",
+          "reachable": true,
+          "witness": "(q*q)",
+          "encoded_nodes": 3
+        },
+        {
+          "id": "fifth",
+          "reachable": false,
+          "witness": null,
+          "encoded_nodes": null
+        },
+        {
+          "id": "square-plus-one",
+          "reachable": true,
+          "witness": "(1+q)",
+          "encoded_nodes": 3
+        },
+        {
+          "id": "square-minus-x",
+          "reachable": false,
+          "witness": null,
+          "encoded_nodes": null
+        },
+        {
+          "id": "cube-plus-square",
+          "reachable": false,
+          "witness": null,
+          "encoded_nodes": null
+        },
+        {
+          "id": "square-plus-cube-plus-one",
+          "reachable": false,
+          "witness": null,
+          "encoded_nodes": null
+        },
+        {
+          "id": "absolute-value",
+          "reachable": false,
+          "witness": null,
+          "encoded_nodes": null
+        }
+      ]
+    }
+  ],
+  "changes": [
+    {
+      "budget": 3,
+      "representation": "augmented",
+      "gained": [
+        "cube",
+        "fourth",
+        "square-plus-one",
+        "square-minus-x"
+      ],
+      "lost": []
+    },
+    {
+      "budget": 3,
+      "representation": "replacement",
+      "gained": [
+        "fourth",
+        "square-plus-one"
+      ],
+      "lost": [
+        "identity",
+        "shift"
+      ]
+    },
+    {
+      "budget": 5,
+      "representation": "augmented",
+      "gained": [
+        "fourth",
+        "fifth",
+        "cube-plus-square"
+      ],
+      "lost": []
+    },
+    {
+      "budget": 5,
+      "representation": "replacement",
+      "gained": [
+        "fourth"
+      ],
+      "lost": [
+        "identity",
+        "shift",
+        "cube",
+        "square-minus-x"
+      ]
+    },
+    {
+      "budget": 7,
+      "representation": "augmented",
+      "gained": [
+        "fifth",
+        "square-plus-cube-plus-one"
+      ],
+      "lost": []
+    },
+    {
+      "budget": 7,
+      "representation": "replacement",
+      "gained": [],
+      "lost": [
+        "identity",
+        "shift",
+        "cube",
+        "square-minus-x",
+        "cube-plus-square"
+      ]
+    }
+  ],
+  "limitations": "Finite hand-selected tasks, exact integer polynomial semantics, encoded nodes not equal computational resources. Absolute value on all real x is outside grammar; no physical information transfer or intelligence claim."
+}

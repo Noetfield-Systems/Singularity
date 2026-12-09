@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If referring to this evolving research corpus, cite the repository and exact commit or experiment."
+title: "Singularity: Beyond the Singularity"
+type: software
+authors:
+  - name: "Noetfield Systems"
+version: "0.1.0"
+date-released: 2026-12-08
+repository-code: "https://github.com/Noetfield-Systems/Singularity"
+abstract: "An interdisciplinary research corpus about intelligence genesis, mathematical reality, the Ocean of Information hypothesis, recursive discovery and epistemic horizons."

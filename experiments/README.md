@@ -25,3 +25,7 @@ S005: compare inheritance, plasticity and independent developmental histories.
 S006: test learning-rule discovery with independent held-out task families.
 
 Report protocol, code, data, cost, independent validation and negative outcomes. Existing private laboratory results are not imported into this public repository.
+
+## D01 — Representation-bounded reachability (executed)
+
+[D01 protocol, source and raw results](D01/README.md): nine conditions × twelve tasks. A stipulated square primitive changes the reach of a fixed arithmetic grammar under a fixed encoded-expression size bound. Replacement of the identity primitive demonstrates losses as well as gains. This complements S001, which changes observation channels rather than expression grammar. No S002–S006 protocol is replaced. No matched runtime or energy result is claimed.
