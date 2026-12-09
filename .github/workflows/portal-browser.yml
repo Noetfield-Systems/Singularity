@@ -21,7 +21,7 @@ jobs:
         run: |
           set -eu
           base=https://beyond-the-singularity.vercel.app
-          for path in / /research/ /hypotheses/ /lab/ /arguments/ /registration/ /community/ /assets/horizon.svg /research-index.json /CITATION.cff; do
+          for path in / /research/ /hypotheses/ /lab/ /arguments/ /registration/ /community/ /publications/p002/ /provenance/ /assets/horizon.svg /research-index.json /CITATION.cff; do
             code=$(curl -L --retry 2 --max-time 25 -sS -o /tmp/singularity-response -w '%{http_code}' "$base$path")
             echo "$code $path"
             test "$code" = 200
@@ -38,3 +38,4 @@ jobs:
         with:
           name: portal-screenshots
           path: browser-artifacts
+
