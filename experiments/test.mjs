@@ -22,3 +22,9 @@ const {study}=await import('./horizon-validation.mjs');const hv=study();assert.d
 
 const {synergy}=await import('./s004-p1.mjs');const s004p1=synergy();assert.deepEqual(s004p1,JSON.parse(await readFile(new URL('./S004-P1-results.json',import.meta.url),'utf8')));assert.equal(s004p1.rows.length,12);assert.deepEqual(s004p1.rows.filter(r=>r.architecture==='complementary').map(r=>r.reachable.length),[4,16,16,256]);assert.equal(s004p1.rows.find(r=>r.architecture==='complementary'&&r.communicationBits===2).synergy.length,248);assert(s004p1.rows.filter(r=>r.architecture==='uniform').every(r=>r.synergy.length===0));assert.equal(s004p1.regimes.length,6);console.log('PASS S004-P1 exact synergy');
 const {ecology}=await import('./ce01.mjs');const ce=ecology();assert.deepEqual(ce,JSON.parse(await readFile(new URL('./CE01-results.json',import.meta.url),'utf8')));assert.equal(ce.rows.length,180);const ex=(c,t,b)=>ce.rows.find(x=>x.condition===c&&x.topology===t&&x.budget===b);assert.equal(ex('intact','relay',2).receiverReach,16);assert.equal(ex('intact','relay',3).receiverReach,256);assert.equal(ex('A-cloned-B','full',4).pooledReach,16);assert.equal(ex('A-restored','full',4).pooledReach,256);console.log('PASS CE01 ecology, routing, extinction and recovery');
+
+const {nextHorizons}=await import('./S009-S010.mjs');assert.deepEqual(nextHorizons(),JSON.parse(await readFile(new URL('./S009-S010-results.json',import.meta.url),'utf8')));console.log('PASS S009–S010 complete raw replay');
+
+
+const corrected=nextHorizons();assert(corrected.access.every(r=>r.truth>=0&&r.truth<256&&r.predicted>=0&&r.predicted<256));assert(corrected.collective.every(r=>r.truth>=0&&r.truth<256));
+

@@ -192,6 +192,20 @@
       "data": "experiments/CE01-results.json",
       "protocol": "experiments/CE01.md",
       "explorer": "/lab/collective/"
+    },
+    {
+      "id": "S009",
+      "status": "executed-exploratory",
+      "source": "experiments/S009-S010.mjs",
+      "data": "experiments/S009-S010-results.json",
+      "protocol": "experiments/S009-S010-method.md"
+    },
+    {
+      "id": "S010",
+      "status": "executed-exploratory",
+      "source": "experiments/S009-S010.mjs",
+      "data": "experiments/S009-S010-results.json",
+      "protocol": "experiments/S009-S010-method.md"
     }
   ],
   "dimensions": [

@@ -112,3 +112,7 @@ Run `node experiments/test.mjs` (Node.js 20+). [D01](experiments/D01/README.md) 
 
 ## Scientific advancement v0.5
 [Horizon theory](docs/horizon-theory.md) · [Ontology atlas](docs/ontology-atlas.md) · [P004 research note](publications/P004-horizons-and-transfer.md) · [Validation experiments](experiments/HORIZON-VALIDATION.md) · [HV-R01 prospective protocol](experiments/HV-R01-protocol.md). Run `node experiments/test.mjs` and `python3 experiments/verify-horizon.py`. All historical outcomes remain.
+
+
+[Active observation and collective solver experiments S009–S010](experiments/S009-S010-method.md).
+
