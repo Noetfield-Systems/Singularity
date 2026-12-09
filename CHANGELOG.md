@@ -11,3 +11,8 @@
 - Added human/agent governance, contribution templates, an argument ledger and a prospective S002 protocol.
 - Added research portal, original diagrams and machine-readable research index.
 - Prepared versioned release workflow. External DOI and OSF registration are not claimed.
+
+
+## December 2026 research continuation (unreleased)
+Added provenance and P002 on ocean interpretations and epistemic access; retained P001 and earlier conjectures. Added portal routes for P002 and provenance, and explicit cross-reference to LOGOS. No new DOI, release tag or external registry submission claimed.
+

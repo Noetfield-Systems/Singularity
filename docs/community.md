@@ -21,3 +21,7 @@ Public GitHub issues and PRs are active. Use the research-question template for 
 
 ## First public announcement (draft, not posted)
 What if the technological singularity is a transition in cognitive access rather than the ultimate origin of intelligence? Beyond the Singularity is an open interdisciplinary research initiative exploring mathematical reality, the Ocean of Information conjecture, independent intelligence and planetary and cosmic horizons. We invite original questions, rigorous arguments, counterexamples and reproducible experiments. The founding corpus and executable finite-world demonstration are public: https://github.com/Noetfield-Systems/Singularity .
+
+## Active public discussion
+Join the existing [singularity transition question](https://github.com/Noetfield-Systems/Singularity/issues/1), [Ocean of Information](https://github.com/Noetfield-Systems/Singularity/issues/2), [recursive genesis](https://github.com/Noetfield-Systems/Singularity/issues/3), or [creator and computational genesis](https://github.com/Noetfield-Systems/Singularity/issues/4). These are the canonical entry points until Discussions is actually enabled. See [P002](../publications/P002-ocean-and-access.md) for the refined argument. No external outreach or community participation claimed.
+

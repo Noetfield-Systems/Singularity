@@ -11,3 +11,8 @@ The key distinction is between pre-existence, access and realization. An ocean c
 Research: formalize alternative meanings, map their consequences, compare Platonism, mathematical universe proposals, informational realism and process philosophy. Determine where claims are mathematically equivalent, empirically distinguishable or purely ontological.
 
 [Annotated sources](../REFERENCES.md) · [Hypotheses](../HYPOTHESES.md) · [Research index](../README.md)
+
+
+## December 2026 refinement
+The founder-originated conjecture is recorded in [provenance](../PROVENANCE.md). Preserve the four original interpretations while distinguishing fundamental intelligence from fundamental consciousness and treating epistemic access as a separate relation. The generative interpretation remains explicit. See [P002](../publications/P002-ocean-and-access.md) for the expanded framework and the boundary between Singularity and [LOGOS](https://github.com/Noetfield-Systems/LOGOS).
+
