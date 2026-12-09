@@ -50,3 +50,23 @@ function cognitiveAlgebra(){
  return{sizes,elements,identity,compose,compare,inverse,closure,synthesize,chain,registerMacro,study,get};
 }
 export const algebra=cognitiveAlgebra();
+
+function exactAlgebra(api){
+ const key=m=>m.from+'>'+m.to+':'+m.table.join(',');
+ function saturation({exclude=[],library=api.elements}={}){
+  const ops=library.filter(e=>!exclude.includes(e.id));const seen=new Map(),queue=[];let checks=0;
+  for(const type of Object.keys(api.sizes)){const m=api.identity(type);seen.set(key(m),m);queue.push(m)}
+  for(let i=0;i<queue.length;i++){const m=queue[i];for(const o of ops){if(m.to!==o.from)continue;checks++;const n=api.compose(m,o);if(!seen.has(key(n))){seen.set(key(n),n);queue.push(n)}}if(queue.length>100000)throw Error('Saturation safety limit exceeded; no exact conclusion')}
+  return{maps:queue,checks,diameter:Math.max(...queue.map(m=>m.path.length))}
+ }
+ function basisStudy(){
+  const full=saturation(),fullKeys=new Set(full.maps.map(key));
+  const ablations=api.elements.map(e=>{const sub=saturation({exclude:[e.id]}),match=sub.maps.find(m=>key(m)===key(e));return{id:e.id,maps:sub.maps.length,loss:full.maps.length-sub.maps.length,checks:sub.checks,replacement:match?.path??null}});
+  const mandatory=ablations.filter(e=>e.loss>0).map(e=>e.id),optional=ablations.filter(e=>e.loss===0).map(e=>e.id),trials=[];
+  for(let mask=0;mask<2**optional.length;mask++){const included=optional.filter((_,i)=>(mask>>i)&1),selected=[...mandatory,...included],sub=saturation({library:api.elements.filter(e=>selected.includes(e.id))});trials.push({included,selected,operators:selected.length,maps:sub.maps.length,checks:sub.checks,complete:sub.maps.length===full.maps.length&&sub.maps.every(m=>fullKeys.has(key(m)))})}
+  const minimum=Math.min(...trials.filter(t=>t.complete).map(t=>t.operators)),bases=trials.filter(t=>t.complete&&t.operators===minimum).map(t=>t.selected);
+  return{scope:'Exact saturation of this declared finite unary typed-map grammar, not all cognition or arbitrary higher-order compositions.',full:{maps:full.maps.length,checks:full.checks,diameter:full.diameter},ablations,mandatory,optional,minimum,bases,trials}
+ }
+ return{saturation,basisStudy}
+}
+export const exact=exactAlgebra(algebra);

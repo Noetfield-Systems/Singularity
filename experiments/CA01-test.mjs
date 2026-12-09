@@ -7,3 +7,5 @@ for(const e of r.ablation)if(e.replacement!==null){assert(!e.replacement.include
 assert(r.synthesis.some(x=>!x.exact));assert(r.macro.extendedOneCall>r.macro.baseOneCall);assert(a.compare(a.chain('Observation',r.macro.definition),r.macro).equal);
 assert.throws(()=>a.registerMacro('M2',{...r.macro,table:[1,1,1,1],path:r.macro.definition}),/certificate/);
 console.log('PASS CA01: all 20 maps, identity, '+triples+' compatible associative triples, inverses, type errors, ablations, synthesis and macro certificates');
+
+const {exact}=await import('./cognitive-algebra.mjs');const basis=exact.basisStudy();assert.deepEqual(basis,JSON.parse(await readFile(new URL('./CA01-saturation.json',import.meta.url),'utf8')));assert.equal(basis.full.maps,572);assert.equal(basis.full.diameter,12);assert.equal(basis.optional.length,6);assert.equal(basis.trials.length,64);assert.equal(basis.minimum,16);assert.equal(basis.bases.length,4);assert(basis.ablations.find(x=>x.id==='Pa').replacement.length===9);console.log('PASS CA01 fixed-point closure and exhaustive minimal generating bases');
