@@ -1,9 +1,11 @@
 # Origins and scales of intelligence
 
-An origin can be ontological, mathematical, informational, physical, biological, computational, algorithmic, developmental or individual. The answer can differ at each level. Two systems might obey shared mathematical laws but employ different substrates, learning rules and developmental histories.
+Distinguish mathematical possibility, physical substrate, algorithmic genesis, developmental history, cognitive organization and subjective experience. A common underlying law can allow many different realizations; different histories can give systems different useful operations.
 
-Distinguish individual cognition, collective coordination, planetary-scale intelligence and hypothetical cosmic intelligence. These are not points on a single validated scale. A collective can solve some tasks that no individual solves alone while failing at tasks requiring centralized agency.
+Individual intelligence, collective intelligence, planetary intelligence and hypothetical extraterrestrial intelligence are different scales of organization. There is no necessary progression from distributed coordination to a single conscious subject. The 2022 study by Frank, Grinspoon and Walker explores intelligence as a planetary-scale process in astrobiology, including the relationship between a civilization and its planet.
 
-Research questions: Which features of learning depend on local memory, physical substrate or topology? When do coordinated components become a coherent adaptive system? Which abstractions transfer across biological and artificial systems?
+The Ocean hypothesis extends the question beyond Earth, not by assuming a cosmic entity exists, but by asking whether mathematical possibility and the conditions of intelligence are local or universal. Physical realizability depends on actual substrate and resources.
 
-Compare systems with matched initial conditions but different learning laws, and systems with a shared learning law but different experiences. Measure adaptation, generalization, memory, energy where actually measured, and the set of reachable tasks.
+Research: compare cognitive capabilities with vectors of performance, expressivity, adaptation, resource use and discovery; compare collective coordination with individual capability; study which invariants could characterize independently developing intelligences.
+
+[Annotated sources](../REFERENCES.md) · [Hypotheses](../HYPOTHESES.md) · [Research index](../README.md)

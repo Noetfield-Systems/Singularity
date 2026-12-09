@@ -1,11 +1,11 @@
-# Consciousness, intuition, frequency and reception
+# Consciousness, intuition and reception
 
-The relationship between experience and computation remains a foundational question. Investigate mathematical intuition, sudden insight, attention, contemplative cognition, neurophenomenology and philosophies of consciousness. Hermetic mentalism, Buddhist dependent origination, nondual traditions, panpsychism and cosmopsychism offer contrasting starting points, not interchangeable scientific mechanisms.
+Experience, mathematical insight and information transmission are different research objects. The experience of an idea arriving unexpectedly can be studied as first-person observation; the source of that idea is a separate question.
 
-Jung and Pauli's dual-aspect conjecture motivates inquiry into meaningful mental–physical correspondences. Bohm's implicate order and Wheeler's participatory perspective supply additional conceptual comparisons. Contemporary dual-aspect work is indexed in [references](../REFERENCES.md).
+Jung and Pauli's inquiry into a psychophysically neutral underlying reality, Bohm's implicate order, Hermetic traditions and contemplative inquiry provide philosophical points of comparison. Their concepts must be read in historical context rather than equated with quantum information or neuroscience. Neurophenomenology offers a methodological bridge between experience and observable neural dynamics.
 
-Separate neural oscillation and phase synchronization, ordinary signal transmission, structural equivalence, reconstruction from joint observations, and proposed anomalous reception. Brain-to-brain technological interfaces do not establish natural telepathy. Published Ganzfeld studies are an empirical literature with contested interpretations; a positive pooled result does not demonstrate a reliable channel.
+The Ocean hypothesis raises questions about whether discovery is construction, reception, inference or access to an abstract structure. To study an actual communication channel, specify source, encoding, receiver and observations. Inference from indirect data differs from transmission without a known channel. Research into telepathy and anomalous cognition should retain original methods, competing interpretations and negative results.
 
-A future research program can examine state-dependent discovery and controlled information reception as different questions. Use consented measurements, blinded targets and documented null models for empirical claims. Personal experiences may motivate philosophical inquiry without being treated as proof of external causation.
+Research: study historical texts, document insight without assuming its mechanism, investigate state-dependent representation and synchronization through independently specified models. Do not infer personal messages, intentions or future events from coincidences or recommendation systems.
 
-The computational counterpart is a learner that can shift between broad exploration, focused search and representational restructuring. Investigate the transitions themselves.
+[Annotated sources](../REFERENCES.md) · [Hypotheses](../HYPOTHESES.md) · [Research index](../README.md)

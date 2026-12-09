@@ -1,11 +1,13 @@
-# Planetary and cosmic horizons
+# Beyond planetary intelligence
 
-Frank, Grinspoon and Walker (2022) investigate intelligence as a planetary-scale process ([paper](https://doi.org/10.1017/S147355042100029x)). Their framework concerns collective knowledge integrated into planetary systems, not a proven unified planetary consciousness.
+Planetary intelligence may refer to a distributed system capable of coordinating knowledge and action at the scale of Earth. It does not require a single model or a unified subject. A network of humans, machines and institutions may become more integrated while retaining diversity and conflict.
 
-A technological singularity on Earth would remain an event in a local civilization. It need not be an upper limit on possible intelligence. A wider mathematical possibility space may be independent of any particular planet. The stronger possibility of pre-existing cosmic intelligence remains a philosophical hypothesis.
+The stronger Ocean hypothesis asks whether a planetary transition is only a local event within an informational reality whose scope is not terrestrial. Three possibilities deserve separate analysis: universal mathematical structures; intelligence emerging independently elsewhere in the cosmos; and intelligence as an intrinsic property of reality.
 
-Distinguish physical information, computation, adaptive agency, awareness and metaphysical intelligence. Lloyd's analysis of physical computational capacity supplies constraints on physical information processing; it does not show that the universe is a conscious agent.
+Universal mathematics does not logically entail extraterrestrial life, and extraterrestrial intelligence would not by itself establish an intelligent universe. The search for technosignatures concerns observable evidence of technology, whereas fundamental intelligence is an ontological proposal.
 
-Open questions: Is coherence necessary for intelligence at planetary scale? Could several non-equivalent forms of intelligence coexist? How would a local civilization recognize a fundamentally different cognitive system? What would count as evidence beyond mathematical similarity or metaphor?
+Physical communication, computation and causality constrain actual access. The mathematical possibility of a structure is not the ability to transmit information instantaneously or to know it without a channel.
 
-The project treats the singularity as a question about horizons, not a prediction of contact with a cosmic mind.
+Research: study astrobiology, distributed cognition, physical limits of computation and information integration. Develop measurable indicators of coordination, not a claim of planetary consciousness. Ask what an Earth-bound intelligence might discover beyond Earth and what limits such discovery.
+
+[Annotated sources](../REFERENCES.md) · [Hypotheses](../HYPOTHESES.md) · [Research index](../README.md)

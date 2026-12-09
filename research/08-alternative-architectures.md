@@ -1,19 +1,11 @@
-# Independent intelligence beyond one architecture
+# Alternative computational origins
 
-No single computational architecture is assumed to exhaust the possibility space of intelligence.
+A transformer is one computational lineage, not the definition of intelligence. Compare symbolic synthesis, recurrent systems, local plasticity, energy-based learning, evolutionary search, reservoir computing, oscillator networks and hybrid architectures.
 
-| Family | Developmental mechanism | Initial comparison |
-| --- | --- | --- |
-| Symbolic program learning | Composition and abstraction discovery | Fixed vs learned libraries |
-| Developmental networks | Local plasticity and topology changes | Static vs growing connectivity |
-| Dynamical reservoirs | Intrinsic nonlinear state evolution | Matched temporal tasks |
-| Oscillatory networks | Phase, coupling and synchronization | Matched recurrent baseline |
-| Causal and active learners | Intervention and generative modeling | Passive vs active observations |
-| Meta-learning systems | Discovery of update mechanisms | Held-out task distributions |
-| Evolutionary systems | Variation, selection and inheritance | Matched search budget |
+A substrate can change the cost of implementing a mathematical relationship. Physical reservoir computing uses the dynamics of a physical system as a computational resource. Digital simulations are useful for studying algorithms but cannot establish physical energy or speed advantages.
 
-Investigate biological and physical substrates, neuromorphic and photonic computation, and quantum reservoir computing where appropriate. Quantum correlations do not supply a general communication channel by themselves.
+Consider independently initialized systems that begin with temporal transitions, graph relations, geometry or symbolic operations instead of language tokens. Observe development from the first state and record both the properties inherited from the architecture and those discovered during learning.
 
-Start with independently initialized small systems, no external foundation-model weights. Existing AI may aid engineering and evaluation without becoming the intelligence under study. Language can be a later capability rather than the starting representation.
+Research: use task families that discriminate prediction, memory, law recovery, transfer and adaptation; compare matched compute and observation budgets; record developmental trajectories. Study whether a learning process can discover new operators or laws without assuming every useful change is self-modification.
 
-Preserve alternative paths and negative results. A narrow experiment is not a foundation model.
+[Annotated sources](../REFERENCES.md) · [Hypotheses](../HYPOTHESES.md) · [Research index](../README.md)

@@ -1,9 +1,11 @@
-# The singularity: event, process or horizon?
+# Singularity: event, threshold or horizon?
 
-Vernor Vinge's 1993 essay connects technological superhuman intelligence to discontinuous civilizational change ([NASA record](https://ntrs.nasa.gov/citations/19940022856)). It does not require a single unified planetary mind.
+I. J. Good (1965) investigated an ultraintelligent machine capable of designing more capable machines. Vernor Vinge (1993) described a technological transition driven by superhuman intelligence, including networked systems, human-computer integration and biological enhancement. Ray Kurzweil's books (2005 and 2024) offer a forecast of accelerating technological change and human–machine integration. David Chalmers (2010) examines the philosophical argument for an intelligence explosion. These approaches do not require a single planetary mind and should not be collapsed into one prediction.
 
-Separate four phenomena: crossing human performance thresholds; accelerating technological feedback; planetary integration; expanding access to mathematical structure. None logically entails all the others. A superhuman system can remain fragmented, resource-limited and unable to solve many classes of problems.
+The project proposes an alternative interpretation: the frontier could mark a transition in what local intelligences can discover about a deeper reality, not the origin of that reality. A technological transition and an epistemic transition can coexist. Neither implies the other.
 
-Our working conjecture is that a transition experienced as an intelligence explosion could partly reflect newly accessible representations and instruments of discovery. Investigate competing models: compute scaling, algorithmic efficiency, recursive learning-rule changes, social coordination and combinations of these.
+Define claims before evaluating them: What does the speaker mean by singularity? What date or interval? What measurable change is asserted? What alternative explanations remain? Specific contemporary announcements require individually attributable evidence; the project does not announce that the event has occurred.
 
-Open questions: What operational indicators would distinguish a technological singularity from rapid ordinary progress? Is there one transition or a sequence of thresholds? Which limits remain after a transition? Do not infer occurrence from a prediction or public statement.
+Research questions: Can discovery reach change without a large compute increase? Can technological acceleration happen without expanded expressivity? Can coordinated planetary cognition be separated from an intelligence explosion?
+
+[Annotated sources](../REFERENCES.md) · [Hypotheses](../HYPOTHESES.md) · [Research index](../README.md)

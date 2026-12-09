@@ -1,11 +1,9 @@
 # Contributing
 
-Researchers, engineers, philosophers and independent thinkers are welcome.
+This is a public research conversation. Contributions can be philosophical arguments, original questions, formalizations, primary-source readings, counterexamples, reproducible experiments or corrections.
 
-Open an issue describing a specific question, hypothesis, mathematical formulation, source correction, proposed experiment or replication. Explain what the contribution adds and what would change your interpretation. Submit pull requests for substantive additions with clear sources and reproducible code where applicable.
+Use an issue to state the question, identify the relevant hypothesis or chapter, and explain what the contribution adds. Use a pull request for a specific textual or code change. For empirical work provide source, exact protocol, assumptions, parameters, raw results and failures. For mathematical work state definitions and scope. For philosophy preserve the distinction between argument and observation.
 
-Distinguish philosophical speculation, analogy, mathematical deduction, documented empirical finding and proposed experiment. Preserve failed hypotheses and corrections. Critique ideas rather than people; do not publish private conversations, identifying personal details or unconsented data.
+Explore ideas before premature closure. Substantive disagreement is welcome; repetition, personal attacks and claims about private individuals are not. Do not add personal data, private messages, credentials or unapproved internal artifacts. No special credentials are required to participate.
 
-For experiments, include exact inputs, code, seeds, budget, comparators, raw results and limitations. Disclose material AI assistance. Do not claim authorship of another person's work or imply endorsement by cited researchers.
-
-This repository is publicly readable. No blanket reuse license is selected at this stage; contributors should submit only material they have rights to share and state any applicable terms. Public visibility is not a blanket grant of reuse rights.
+Publication here does not establish endorsement by all contributors. Licensing terms have not yet been selected; do not assume the public repository grants an open-source or open-content license.

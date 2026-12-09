@@ -1,19 +1,27 @@
 # Experimental program
 
-Status: proposed protocols. No results are claimed in this repository yet.
+## S001 — Access is not omniscience (executed)
 
-| ID | Experiment | Primary outcome |
-| --- | --- | --- |
-| S01 | Shared dynamics under hidden observation transformations | Held-out law recovery and prediction |
-| S02 | Reusable parameterized mathematical abstractions | Transfer gain after all search costs |
-| S03 | Learning-rule discovery | Transfer to unseen task families |
-| S04 | Independent lineages with different primitives | Gained and lost task reach |
-| S05 | Matched developmental and reservoir networks | Temporal learning and resource costs |
-| S06 | Recursive discovery feedback | Net capability gain or stagnation across cycles |
-| S07 | Genesis structure vs initialization | Persistence under matched distributions and controls |
+Enumerate eight equally likely worlds containing three independent binary variables. Two observers access one bit each; a combined observer sees both terrestrial bits. The extended channel sees the third bit too. Test whether local parity, remote bit and global parity are uniquely determined by the observations. Exact enumeration, no random sampling or model weights.
 
-Use deterministic seeds, train/validation/test separation, multiple unrelated task families, matched budgets, simple and strong baselines, wall-clock and memory measurements where possible. Report failures and regressions. Record code version, environment, raw outcomes and cost accounting. Do not claim energy measurements without actual instrumentation.
+| Channel | Remaining uncertainty (bits) | Local parity | Remote bit | Global parity |
+| --- | ---: | --- | --- | --- |
+| none | 3 | no | no | no |
+| observerA | 2 | no | no | no |
+| observerB | 2 | no | no | no |
+| planetary | 1 | yes | no | no |
+| extended | 0 | yes | yes | yes |
 
-A result must identify the exact synthetic or observed environment and its limitations. Do not use a computational analogy as empirical validation of consciousness, telepathy or cosmic intelligence.
+The combined observer can recover a relation inaccessible to either observer alone, while still lacking access to the third bit. Unlimited computation cannot distinguish worlds with identical available observations under this protocol. This demonstrates a basic information-theoretic distinction; it does not simulate Earth or demonstrate cosmic intelligence. Labels planetary and extended are analogies only.
 
-Propose new protocols through [issues](https://github.com/Noetfield-Systems/Singularity/issues).
+[Source](s001.mjs) · [Exact results](s001-results.json). Run `node experiments/s001.mjs`.
+
+## Proposed experiments
+
+S002: compare access expansion with additional search budget on matched hidden-law tasks.
+S003: compare representation, instrument and expressive evolution while holding observations fixed.
+S004: measure distributed discovery with explicit communication costs and partial observations.
+S005: compare inheritance, plasticity and independent developmental histories.
+S006: test learning-rule discovery with independent held-out task families.
+
+Report protocol, code, data, cost, independent validation and negative outcomes. Existing private laboratory results are not imported into this public repository.

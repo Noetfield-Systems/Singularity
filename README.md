@@ -1,6 +1,8 @@
 # Singularity
 
-**Beyond the Singularity: the origin of intelligence, the ocean of information, and the future of cognitive evolution.**
+**BEYOND THE SINGULARITY**
+
+*From the emergence of superintelligence to the discovery of a deeper informational reality.*
 
 > What if the technological singularity is not the ultimate emergence of intelligence, but a transition in our ability to discover a deeper informational reality?
 
@@ -13,6 +15,22 @@ The conventional technological singularity concerns the consequences of intellig
 The **Ocean of Information hypothesis** proposes that observable knowledge may represent only a limited portion of a deeper space of mathematical and informational structure. Its stronger variants investigate whether that space is generative, or whether intelligence itself could be fundamental. These are separate hypotheses, not established discoveries.
 
 An algorithm may provide the initial conditions for an intelligence. That intelligence may then discover algorithms that alter the conditions under which subsequent intelligences develop.
+
+## A different horizon
+
+The frontier of intelligence may not be the frontier of reality.
+
+| Concept | What changes |
+| --- | --- |
+| Superhuman intelligence | A system exceeds human performance across a specified range of tasks. |
+| Technological singularity | Cognitive and technological development changes so radically that prior forecasts become unreliable. |
+| Planetary intelligence | Knowledge and coordinated action operate at planetary scale, potentially as a distributed system. |
+| Epistemic transition | A system gains access to previously inaccessible mathematical structures or information. |
+| Beyond planetary intelligence | An open inquiry into whether the relevant informational reality extends beyond Earth and whether intelligence is fundamental or emerges within it. |
+
+These are different axes, not a compulsory sequence. Planetary integration does not entail a single consciousness, and an epistemic transition does not establish the existence of a pre-existing intelligent entity.
+
+**The founding conjecture:** a technological singularity, if it occurs, may be a local threshold in the development of intelligence, not the ultimate origin or limit of intelligence itself. The Ocean of Information hypothesis asks whether a deeper mathematical/informational reality already contains the possibility of structures that emerging intelligences progressively discover. Its stronger interpretation asks whether that reality is itself intelligent.
 
 ## Research map
 
@@ -45,4 +63,4 @@ This is not a declaration that a technological singularity has occurred, a count
 
 Philosophical exploration is welcome. Empirical findings, mathematical deductions, analogies and hypotheses retain distinct meanings. Negative results belong in the research record.
 
-**Status:** founding research corpus, December 2026. The experimental program is proposed; no completed experiment or independently validated theory is claimed here.
+**Status:** founding research corpus, December 2026. One exact finite-world demonstration is implemented and executed; the wider experimental program remains proposed. No technological singularity, cosmic intelligence, or ontological theory is claimed to have been established.

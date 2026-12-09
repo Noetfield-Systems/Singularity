@@ -1,15 +1,13 @@
-# The Ocean of Information
+# The Ocean of Information hypothesis
 
-Three interpretations are intentionally separate.
+The ocean metaphor has several possible meanings: the space of mathematical relations; physically instantiated information and correlations; a generative structure from which observed phenomena unfold; or an intrinsically intelligent foundation. These are not interchangeable.
 
-1. Mathematical ocean: the space of possible relationships, structures and computable descriptions.
-2. Generative ocean: a physical or informational substrate whose dynamics can produce complex organization.
-3. Intelligent ocean: a metaphysical conjecture that intelligence is fundamental or precedes local cognitive systems.
+Under mathematical realism, discovery of a theorem is not the creation of its underlying truth. Under a computational account, an agent may access previously invisible structure by changing representation or observation. The Mandelbrot set illustrates how compact rules specify rich structure, but does not show that the universe is an intelligent agent.
 
-The first interpretation is compatible with several philosophies of mathematics; the second requires a specified dynamical model; the third demands a distinct account of what intelligence means. Mathematical existence does not by itself imply physical realization, agency or consciousness.
+Shannon information concerns uncertainty in specified distributions and channels. Semantic information, algorithmic description length and knowledge are distinct concepts. An intelligent ocean, if proposed literally, needs a definition of intelligence and an account of how local systems interact with it.
 
-Information can be generated, transmitted, received, inferred, reconstructed, compressed or discovered. In the XOR example, two independent fair bits jointly determine their parity while either bit alone provides no information about it. Information can therefore be accessible through joint structure even when local measurements are insufficient.
+The key distinction is between pre-existence, access and realization. An ocean could be universal in mathematical scope without being a spatial field or containing readable messages. A stronger hypothesis of fundamental intelligence remains a distinct philosophical inquiry.
 
-Research direction: build agents with different observation maps and representations, compare their resource-bounded access to the same synthetic worlds, and investigate what changes when the interface itself becomes learnable. This is a computational analogue, not evidence for cosmic intelligence.
+Research: formalize alternative meanings, map their consequences, compare Platonism, mathematical universe proposals, informational realism and process philosophy. Determine where claims are mathematically equivalent, empirically distinguishable or purely ontological.
 
-See [formalism](../FORMALISM.md) and [references](../REFERENCES.md).
+[Annotated sources](../REFERENCES.md) · [Hypotheses](../HYPOTHESES.md) · [Research index](../README.md)

@@ -1,0 +1,362 @@
+{
+  "worldCount": 8,
+  "assumption": "Uniform three-bit worlds; channels reveal only named bits; exact enumeration. No physical or cosmic claims.",
+  "rows": [
+    {
+      "channel": "none",
+      "observed": [],
+      "remainingWorldEntropyBits": 3,
+      "exactTargets": {
+        "localParity": false,
+        "remoteBit": false,
+        "globalParity": false
+      },
+      "classes": [
+        {
+          "key": "",
+          "worlds": [
+            {
+              "a": 0,
+              "b": 0,
+              "c": 0
+            },
+            {
+              "a": 0,
+              "b": 0,
+              "c": 1
+            },
+            {
+              "a": 0,
+              "b": 1,
+              "c": 0
+            },
+            {
+              "a": 0,
+              "b": 1,
+              "c": 1
+            },
+            {
+              "a": 1,
+              "b": 0,
+              "c": 0
+            },
+            {
+              "a": 1,
+              "b": 0,
+              "c": 1
+            },
+            {
+              "a": 1,
+              "b": 1,
+              "c": 0
+            },
+            {
+              "a": 1,
+              "b": 1,
+              "c": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "channel": "observerA",
+      "observed": [
+        "a"
+      ],
+      "remainingWorldEntropyBits": 2,
+      "exactTargets": {
+        "localParity": false,
+        "remoteBit": false,
+        "globalParity": false
+      },
+      "classes": [
+        {
+          "key": "0",
+          "worlds": [
+            {
+              "a": 0,
+              "b": 0,
+              "c": 0
+            },
+            {
+              "a": 0,
+              "b": 0,
+              "c": 1
+            },
+            {
+              "a": 0,
+              "b": 1,
+              "c": 0
+            },
+            {
+              "a": 0,
+              "b": 1,
+              "c": 1
+            }
+          ]
+        },
+        {
+          "key": "1",
+          "worlds": [
+            {
+              "a": 1,
+              "b": 0,
+              "c": 0
+            },
+            {
+              "a": 1,
+              "b": 0,
+              "c": 1
+            },
+            {
+              "a": 1,
+              "b": 1,
+              "c": 0
+            },
+            {
+              "a": 1,
+              "b": 1,
+              "c": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "channel": "observerB",
+      "observed": [
+        "b"
+      ],
+      "remainingWorldEntropyBits": 2,
+      "exactTargets": {
+        "localParity": false,
+        "remoteBit": false,
+        "globalParity": false
+      },
+      "classes": [
+        {
+          "key": "0",
+          "worlds": [
+            {
+              "a": 0,
+              "b": 0,
+              "c": 0
+            },
+            {
+              "a": 0,
+              "b": 0,
+              "c": 1
+            },
+            {
+              "a": 1,
+              "b": 0,
+              "c": 0
+            },
+            {
+              "a": 1,
+              "b": 0,
+              "c": 1
+            }
+          ]
+        },
+        {
+          "key": "1",
+          "worlds": [
+            {
+              "a": 0,
+              "b": 1,
+              "c": 0
+            },
+            {
+              "a": 0,
+              "b": 1,
+              "c": 1
+            },
+            {
+              "a": 1,
+              "b": 1,
+              "c": 0
+            },
+            {
+              "a": 1,
+              "b": 1,
+              "c": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "channel": "planetary",
+      "observed": [
+        "a",
+        "b"
+      ],
+      "remainingWorldEntropyBits": 1,
+      "exactTargets": {
+        "localParity": true,
+        "remoteBit": false,
+        "globalParity": false
+      },
+      "classes": [
+        {
+          "key": "00",
+          "worlds": [
+            {
+              "a": 0,
+              "b": 0,
+              "c": 0
+            },
+            {
+              "a": 0,
+              "b": 0,
+              "c": 1
+            }
+          ]
+        },
+        {
+          "key": "01",
+          "worlds": [
+            {
+              "a": 0,
+              "b": 1,
+              "c": 0
+            },
+            {
+              "a": 0,
+              "b": 1,
+              "c": 1
+            }
+          ]
+        },
+        {
+          "key": "10",
+          "worlds": [
+            {
+              "a": 1,
+              "b": 0,
+              "c": 0
+            },
+            {
+              "a": 1,
+              "b": 0,
+              "c": 1
+            }
+          ]
+        },
+        {
+          "key": "11",
+          "worlds": [
+            {
+              "a": 1,
+              "b": 1,
+              "c": 0
+            },
+            {
+              "a": 1,
+              "b": 1,
+              "c": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "channel": "extended",
+      "observed": [
+        "a",
+        "b",
+        "c"
+      ],
+      "remainingWorldEntropyBits": 0,
+      "exactTargets": {
+        "localParity": true,
+        "remoteBit": true,
+        "globalParity": true
+      },
+      "classes": [
+        {
+          "key": "000",
+          "worlds": [
+            {
+              "a": 0,
+              "b": 0,
+              "c": 0
+            }
+          ]
+        },
+        {
+          "key": "001",
+          "worlds": [
+            {
+              "a": 0,
+              "b": 0,
+              "c": 1
+            }
+          ]
+        },
+        {
+          "key": "010",
+          "worlds": [
+            {
+              "a": 0,
+              "b": 1,
+              "c": 0
+            }
+          ]
+        },
+        {
+          "key": "011",
+          "worlds": [
+            {
+              "a": 0,
+              "b": 1,
+              "c": 1
+            }
+          ]
+        },
+        {
+          "key": "100",
+          "worlds": [
+            {
+              "a": 1,
+              "b": 0,
+              "c": 0
+            }
+          ]
+        },
+        {
+          "key": "101",
+          "worlds": [
+            {
+              "a": 1,
+              "b": 0,
+              "c": 1
+            }
+          ]
+        },
+        {
+          "key": "110",
+          "worlds": [
+            {
+              "a": 1,
+              "b": 1,
+              "c": 0
+            }
+          ]
+        },
+        {
+          "key": "111",
+          "worlds": [
+            {
+              "a": 1,
+              "b": 1,
+              "c": 1
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

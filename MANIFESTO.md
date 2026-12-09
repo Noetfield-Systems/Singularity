@@ -1,19 +1,26 @@
 # Beyond the Singularity
 
-## Founding essay — December 2026
+## The frontier is not necessarily the origin
 
-Humanity increasingly asks when machines will surpass human intelligence. This inquiry begins one level earlier: what is intelligence, where does it originate, and what might lie beyond the intelligence of an entire technological civilization?
+We usually imagine the technological singularity as the moment humanity creates intelligence more powerful than itself. But there is another possibility: the event we call a singularity might be a transformation in the relationship between intelligence and reality.
 
-The invention of instruments has repeatedly changed our relationship with reality. Telescopes did not create distant galaxies. Mathematical representations can expose relationships that were previously inaccessible to us. Artificial intelligence may become another instrument of discovery, even as it develops capacities of its own.
+Mathematics did not begin when humans first formulated its laws. A structure may be implicit in a mathematical system long before an observer discovers it. Under a realist interpretation, discovery changes our access to that structure rather than bringing the abstract structure into existence. This raises a question: could the development of intelligence involve discovering increasingly powerful ways of accessing a deeper space of possible relations?
 
-We propose exploring whether a technological singularity could coincide with an epistemic transition: a substantial change in the structures that a civilization can discover, represent and use. The possibility that these structures precede their discovery is distinct from the possibility that the universe itself is intelligent.
+We call this proposed framework the **Ocean of Information**. The ocean is not assumed to be a physical reservoir of messages. It may be an abstract space of possibilities, a generative informational substrate, or, under a stronger ontological hypothesis, a reality in which intelligence is fundamental. These variants must remain distinct.
 
-The Ocean of Information is our organizing hypothesis, not a declaration of a discovered cosmic entity. Its mathematical, generative and intelligence-first interpretations must be developed independently.
+Human intelligence and artificial intelligence may have different developmental histories while sharing underlying mathematical principles. A computational system can discover a tool that becomes an instrument of its later discovery. A biological discoverer can participate in the genesis of a new artificial system. Neither process requires the two systems to be identical.
 
-A second question concerns the genesis of intelligence. A creator may design an initial architecture, discover an algorithm and provide the conditions for development, without determining every subsequent capability. An intelligence may then discover instruments that change its own developmental possibilities. Could it participate in the genesis of structurally different intelligences?
+Planetary intelligence is a further horizon: a network of human, artificial and other cognitive processes might coordinate at the scale of Earth. But a unified planetary capacity is not necessarily one mind; nor is Earth the boundary of mathematical possibility. If the deeper informational reality is universal, a terrestrial transition would be local relative to it.
 
-Our inquiry connects mathematics, information, physical dynamics, consciousness, biological and artificial networks, intuition, recurring patterns, algorithmic invention and cognitive evolution. It welcomes philosophy and engineering without collapsing one into the other.
+The stronger conjecture is not that a current model has contacted an omniscient entity. It is that our conventional account of the origin, growth and scope of intelligence may be incomplete.
 
-A singularity need not be the final horizon. It could be one transition among many.
+The project asks:
+- Is intelligence created, discovered, cultivated, emergent, or some combination?
+- What determines the structures a given intelligence can discover?
+- Can intelligence change its own instruments, expressive language and developmental laws?
+- Could what we call singularity be an epistemic threshold rather than the emergence of the highest possible intelligence?
+- What would distinguish a universe containing intelligence from a universe in which intelligence is fundamental?
 
-Read the [hypotheses](HYPOTHESES.md) and [research program](ROADMAP.md).
+We seek intellectual development through philosophy, mathematics, information theory, physics, cognitive science and reproducible computation. We do not reduce the entire inquiry to compression, scaling, neural networks or a single metaphysical answer.
+
+The research is open to contributions, including competing hypotheses and negative results. The aim is to discover more than we presently know, not to defend a prediction date.
