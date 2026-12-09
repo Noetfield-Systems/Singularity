@@ -54,3 +54,7 @@ Report protocol, code, data, cost, independent validation and negative outcomes.
 ## S004-P1 and CE01 — collective cognition (executed finite companions)
 
 [Synergy protocol](S004-P1.md) · [Ecology protocol](CE01.md) · [S004-P1 source](s004-p1.mjs) · [CE01 source](ce01.mjs) · [Ecology raw results](CE01-results.json) · [Synergy raw results](S004-P1-results.json) · [Separate checker](verify-ecology.py). Full S004 and matched-resource empirical studies remain open.
+
+
+[S009–S010 active observation and noisy cognitive ecology](S009-S010-method.md) executed; all prior experiments preserved.
+
