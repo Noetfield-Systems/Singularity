@@ -7,3 +7,6 @@ const diversity=JSON.parse(await readFile('dist/S007-results.json','utf8'));asse
 await access('dist/claim-provenance.json');assert.equal(index.version,'0.4.0');
 
 for(const route of ['programs/detail/','cognitive-algebra/','genome/','observatory/evidence/','method/experiments/','lab/results/','lab/explore/'])await access('dist/'+route+'index.html');for(const f of ['horizon-lab-results.json','horizon-lab.mjs','observatory.json','horizon-lab.js'])await access('dist/'+f);
+
+for(const route of ['architecture/','lab/s008/'])await access('dist/'+route+'index.html');await access('dist/architecture-evidence.json');await access('dist/S008-results.json');
+

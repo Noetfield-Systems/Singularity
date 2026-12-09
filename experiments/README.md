@@ -37,3 +37,7 @@ Report protocol, code, data, cost, independent validation and negative outcomes.
 ## Horizon Lab — executed finite models
 
 [S002 and HL02–HL05 methods, results and limitations](HORIZON-LAB.md) · [Executable source](horizon-lab.mjs) · [Raw outcomes](horizon-lab-results.json). Preserves S001, D01, S007 and the planned S003–S006 studies.
+
+
+[S008 — Access geometry in law transfer](S008-method.md) executed secondary analysis of public G09; original data and negative controls preserved.
+
