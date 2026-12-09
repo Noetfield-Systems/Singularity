@@ -26,3 +26,6 @@ The architecture comparison must not assume a Transformer, a neural model or a u
 Release a coherent research artifact when it is useful; do not wait for a final theory. Every result includes the exact question, environment, source, full outputs, costs, limitations and a next test. Invite independent replication and counterexamples. Distinguish exploratory demonstrations from registered and replicated studies.
 
 [Formalism](../FORMALISM.md) · [Lab](../experiments/README.md) · [Cognitive algebra](cognitive-algebra.md) · [Genome](intelligence-genome.md) · [Observatory](observatory.md)
+
+## Scientific advancement
+[Horizon theory](horizon-theory.md), [ontology atlas](ontology-atlas.md), [HV record](../experiments/HORIZON-VALIDATION.md) and [HV-R01](../experiments/HV-R01-protocol.md) extend the program without duplicating its earlier directions.
