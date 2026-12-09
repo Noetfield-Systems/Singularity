@@ -54,6 +54,10 @@ These are different axes, not a compulsory sequence. Planetary integration does 
 
 [Position paper P001](publications/P001-beyond-the-singularity.md) · [Interview analysis D001](publications/D001-altman-a16z.md) · [Forecast register](publications/forecasts.md) · [Editorial method](publications/EDITORIAL.md)
 
+## Research programs and Observatory
+
+[Research programs](research-programs/README.md) · [Cognitive horizons](research-programs/horizons.md) · [Cognitive algebra](research-programs/cognitive-algebra.md) · [Computational genome](research-programs/genome.md) · [Frontier Observatory](research-programs/observatory.md)
+
 ## Start here
 
 - [Founding essay](MANIFESTO.md) — the intellectual premise.
