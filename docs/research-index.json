@@ -1,6 +1,6 @@
 {
   "title": "Beyond the Singularity",
-  "version": "0.4.0",
+  "version": "0.5.0",
   "repository": "https://github.com/Noetfield-Systems/Singularity",
   "registration": {
     "doi": null,
@@ -142,6 +142,39 @@
       "data": "experiments/CA01-results.json",
       "protocol": "experiments/CA01.md",
       "explorer": "/cognitive-table/"
+    },
+    {
+      "id": "HV01",
+      "status": "executed-exploratory",
+      "source": "experiments/horizon-validation.mjs",
+      "data": "experiments/horizon-validation-results.json",
+      "protocol": "experiments/HORIZON-VALIDATION.md"
+    },
+    {
+      "id": "HV02",
+      "status": "executed-exploratory",
+      "source": "experiments/horizon-validation.mjs",
+      "data": "experiments/horizon-validation-results.json",
+      "protocol": "experiments/HORIZON-VALIDATION.md"
+    },
+    {
+      "id": "HV03",
+      "status": "executed-exploratory",
+      "source": "experiments/horizon-validation.mjs",
+      "data": "experiments/horizon-validation-results.json",
+      "protocol": "experiments/HORIZON-VALIDATION.md"
+    },
+    {
+      "id": "HV04",
+      "status": "executed-exploratory",
+      "source": "experiments/horizon-validation.mjs",
+      "data": "experiments/horizon-validation-results.json",
+      "protocol": "experiments/HORIZON-VALIDATION.md"
+    },
+    {
+      "id": "HV-R01",
+      "status": "prospective-unregistered",
+      "protocol": "experiments/HV-R01-protocol.md"
     }
   ],
   "dimensions": [
@@ -216,6 +249,10 @@
     {
       "id": "P003",
       "file": "publications/P003-creation-access-and-reach.md"
+    },
+    {
+      "id": "P004",
+      "file": "publications/P004-horizons-and-transfer.md"
     }
   ],
   "provenance": "docs/claim-provenance.json"

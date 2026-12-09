@@ -33,3 +33,6 @@ These public commit references record the founding formulations in this reposito
 - **ST-01 — Singularity as an epistemic transition:** [public formulation](https://github.com/Noetfield-Systems/Singularity/blob/fe0600513db6816d84efdeb913544b05ee34e78b/README.md); [development](publications/P001-beyond-the-singularity.md).
 
 [Machine-readable register](docs/claim-provenance.json) · [Citing individual papers](CITATION.md).
+
+## Scientific advancement
+P004, the horizon specification and ontology atlas are subsequent AI-assisted formulations, not direct Founder quotations or exclusive priority. HV01–HV04 are exploratory finite computations with raw results and a separate Python semantic checker, not external replication. HV-R01 is prospective. OOI-01 and ST-01 retain their original public anchors.

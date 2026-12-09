@@ -9,3 +9,6 @@ For discovery algorithms, freeze new task families, account for full costs inclu
 Human studies require informed consent, data minimization, withdrawal and appropriate ethical review. Do not publish identifiable neural recordings, private conversations, or personal histories. No psychological diagnosis, ranking of human worth, or claim of a person's secret intentions.
 
 Record disagreement respectfully. Preserve failed hypotheses, correction history, and independent criticism. Scope and license must be clear before incorporating external code or datasets.
+
+## Horizon validation
+Use [horizon theory](docs/horizon-theory.md) for reach and resource definitions. Distinguish independently implemented score checks from independent solver replication. Charge acquisition, validation, retention and execution; report conditional break-even, not unmeasured savings.

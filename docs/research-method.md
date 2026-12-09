@@ -9,3 +9,6 @@ For consciousness, synchronicity and possible additional information channels, s
 Keep source provenance and date, material AI assistance, author attribution, revision history and competing explanations. Code and writings retain the existing public licenses. No private records or sensitive neural data are imported.
 
 See [editorial method](../publications/EDITORIAL.md), [governance](../GOVERNANCE.md), [argument ledger](argument-ledger.md) and [contributing](../CONTRIBUTING.md).
+
+## Current specification
+This historical note remains part of the research record. Use the [current specification](../METHOD.md) for operational changes.

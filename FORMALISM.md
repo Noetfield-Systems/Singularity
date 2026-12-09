@@ -42,3 +42,6 @@ An illustrative exact calculation is in [experiments/S001](experiments/README.md
 ## Complementary finite controls
 
 [S001](experiments/README.md) distinguishes observational equivalence classes from computation. [D01](experiments/D01/README.md) holds polynomial targets fixed and changes the representation language. The latter measures an encoded-node bound, not equal compute. Neither establishes a universal informational source.
+
+## Extended mathematical specification
+[Probabilistic horizon theory](docs/horizon-theory.md) adds weighted reach, thresholds, overlap, information order and resource accounting.
