@@ -34,7 +34,7 @@ These are different axes, not a compulsory sequence. Planetary integration does 
 
 ![Beyond the Singularity research horizon](assets/horizon.svg)
 
-[Research portal source](site/) · [How to cite](CITATION.cff) · [Registry plan](docs/registration.md) · [Public discussions](https://github.com/Noetfield-Systems/Singularity/issues)
+[Visit the research portal](https://beyond-the-singularity.vercel.app/) · [Research portal source](site/) · [How to cite](CITATION.cff) · [Versioned release v0.2.0](https://github.com/Noetfield-Systems/Singularity/releases/tag/v0.2.0) · [Registry plan](docs/registration.md) · [Public discussions](https://github.com/Noetfield-Systems/Singularity/issues)
 
 ## Research map
 

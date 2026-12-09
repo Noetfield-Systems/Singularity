@@ -4,7 +4,7 @@
 | Surface | Purpose | Status |
 | --- | --- | --- |
 | GitHub | Living corpus, issues, pull requests, version history | Public |
-| GitHub releases | Versioned snapshot | v0.2.0 release automation configured |
+| GitHub releases | Versioned snapshot | [v0.2.0 published](https://github.com/Noetfield-Systems/Singularity/releases/tag/v0.2.0) |
 | Zenodo | Archived snapshot and version DOI | Metadata prepared; account connection and deposit not yet verified |
 | OSF Registries | Timestamped prospective experiment protocol and DOI | Protocol prepared; registration not submitted |
 | Software Heritage | Persistent software archive identifier (SWHID) | Suggested; not verified |
