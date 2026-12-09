@@ -37,3 +37,7 @@ Report protocol, code, data, cost, independent validation and negative outcomes.
 ## Horizon Lab — executed finite models
 
 [S002 and HL02–HL05 methods, results and limitations](HORIZON-LAB.md) · [Executable source](horizon-lab.mjs) · [Raw outcomes](horizon-lab-results.json). Preserves S001, D01, S007 and the planned S003–S006 studies.
+
+## CA01 — Cognitive Algebra (executed)
+
+[Mathematical protocol and results](CA01.md) · [Engine](cognitive-algebra.mjs) · [Full raw data](CA01-results.json). 20 typed finite maps, exact semantic reach and ablation, inverse certificates, synthesis and macro registration. No universal cognition claim.

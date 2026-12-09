@@ -14,3 +14,5 @@ assert.equal(h.convergence.length,6);assert.equal(h.genesis.length,12);
 assert(h.genesis.every(x=>x.fullEvidenceRecovered&&x.candidates.length===4));
 assert(h.rules[1].trainingCost<h.rules[1].baselineTrainingCost&&h.rules[1].shiftCost>h.rules[1].baselineShiftCost);
 console.log('PASS Horizon Lab exact reproduction, information bounds, convergence, lineage controls and negative transfer');
+
+await import('./CA01-test.mjs');

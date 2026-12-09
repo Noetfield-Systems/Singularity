@@ -7,3 +7,5 @@ const diversity=JSON.parse(await readFile('dist/S007-results.json','utf8'));asse
 await access('dist/claim-provenance.json');assert.equal(index.version,'0.4.0');
 
 for(const route of ['programs/detail/','cognitive-algebra/','genome/','observatory/evidence/','method/experiments/','lab/results/','lab/explore/'])await access('dist/'+route+'index.html');for(const f of ['horizon-lab-results.json','horizon-lab.mjs','observatory.json','horizon-lab.js'])await access('dist/'+f);
+
+await access('dist/cognitive-table/index.html');await access('dist/lab/ca01/index.html');await access('dist/cognitive-algebra.js');await access('dist/cognitive-algebra.mjs');const ca=JSON.parse(await readFile('dist/CA01-results.json','utf8'));assert.equal(ca.elements.length,20);assert.equal(ca.summary.typedMaps,190);console.log('PASS cognitive algebra public routes and data');

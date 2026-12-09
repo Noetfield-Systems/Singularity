@@ -15,3 +15,6 @@ For typed maps f:A→B and g:B→C, composition g∘f is defined. Associativity 
 Candidate invariants: predictive equivalence under context, exact semantic equivalence, preservation of task-relevant information, resource-bounded reach and compositional closure. Distinguish an operation's implementation from its abstract type. Boolean truth tables in the [lab](../experiments/README.md) provide exact equality controls, not a complete algebra of cognition.
 
 Next work: derive a minimal candidate basis per domain, test redundancy and impossibility, compare alternative type systems and identify counterexamples. Include memory, uncertainty, agency, social cognition and embodiment as open extensions, rather than force all cognition into these five families.
+## Executable CA01 v1.0
+
+The twenty-element advisor taxonomy has a concrete finite-map implementation. [Mathematical specification and exact results](../experiments/CA01.md) · [Source](../experiments/cognitive-algebra.mjs) · [Raw data](../experiments/CA01-results.json). The earlier taxonomy above remains a candidate comparison, not a competing implementation. The browser laboratory is available at `/cognitive-table/`.

@@ -127,6 +127,14 @@
       "source": "experiments/horizon-lab.mjs",
       "data": "experiments/horizon-lab-results.json",
       "protocol": "experiments/HORIZON-LAB.md"
+    },
+    {
+      "id": "CA01",
+      "status": "executed-exact-finite-algebra",
+      "source": "experiments/cognitive-algebra.mjs",
+      "data": "experiments/CA01-results.json",
+      "protocol": "experiments/CA01.md",
+      "explorer": "/cognitive-table/"
     }
   ],
   "dimensions": [
