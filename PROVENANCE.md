@@ -7,3 +7,19 @@ Founder DNA is a related founder-originated research concept concerning the comp
 Public attribution is to the project founder and Noetfield Systems; no private legal identity is disclosed. Research collaborators and AI-assisted editorial development contribute formulations, terminology, protocols and code. These additions are not retroactively treated as founder quotations. Established literature retains its original attribution; this record claims neither exclusive priority over related ideas nor scientific validation.
 
 See the [dated founding paper](publications/P001-beyond-the-singularity.md), [second position paper](publications/P002-ocean-and-access.md), [citation metadata](CITATION.cff) and commit history. Preserve original ideas and changes through versioned revisions.
+
+## Contribution ledger
+
+| Record | Public attribution | Status |
+| --- | --- | --- |
+| Ocean of Information | Project Founder | Founder-originated conjecture recorded in this project, December 2026; no exclusive scientific priority claimed |
+| Singularity as a possible epistemic transition | Project Founder | Founder-originated interpretation, open hypothesis |
+| Ocean variants, cognitive reach formalism, evolution axes | AI-assisted research collaboration | Subsequent formulations; not direct Founder quotations |
+| Good, Vinge, Chalmers, Shannon, Tegmark, Frank and other referenced authors | Named original authors | Existing scientific and philosophical literature |
+| S001 | Project research collaboration | Executed exact synthetic demonstration; CI reproducibility, not external peer review |
+| D01, research method and human–agent dynamics | Contributor of [PR #5](https://github.com/Noetfield-Systems/Singularity/pull/5) | Agent-assisted research contribution; original Git history preserved; external replication outstanding |
+| P001, P002, D001 and forecasts | Original publication records and commit histories | No automatic Founder endorsement of forecasts |
+| P003 and four research dimensions | AI-assisted editorial synthesis | Proposed distinctions and questions, not empirical findings |
+| External contributions | Chosen public byline, linked issue or PR and revision | Record actual authorship and review; do not invent attribution |
+
+The public byline remains Project Founder unless another public attribution is explicitly authorized. Repository ownership is not individual authorship. CI reproduction does not constitute independent scientific peer review. No private LIMEN experiments are imported.

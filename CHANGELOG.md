@@ -18,3 +18,6 @@ Added provenance and P002 on ocean interpretations and epistemic access; retaine
 
 ## Integrated research increment
 - PR #5: D01, 108 exact task outcomes, research method, human–agent dynamics. Preserve existing publications, licenses and portal. Original contributor commits retained.
+
+## 0.3 — Integrated publication
+Added four research dimensions, contributor ledger, P003 and public D01 raw results and source. Preserved prior publications, licenses and forecasts. External registrations remain unverified.

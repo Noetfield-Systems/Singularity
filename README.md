@@ -55,6 +55,10 @@ These are different axes, not a compulsory sequence. Planetary integration does 
 
 [Position paper P001](publications/P001-beyond-the-singularity.md) · [Interview analysis D001](publications/D001-altman-a16z.md) · [Forecast register](publications/forecasts.md) · [Editorial method](publications/EDITORIAL.md)
 
+## Four complementary dimensions
+
+[Ontology, Epistemology, Intelligence Genesis and Experimental Science](docs/research-dimensions.md) organize ten directions. [Research provenance](PROVENANCE.md) · [P003: Creation, access and cognitive reach](publications/P003-creation-access-and-reach.md).
+
 ## Start here
 
 - [Founding essay](MANIFESTO.md) — the intellectual premise.
