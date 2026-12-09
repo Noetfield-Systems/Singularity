@@ -1,3 +1,0 @@
-# Editorial frontier redesign
-
-The seven generated reference screens establish warm ivory, forest green, gold geometry, editorial serif type and a horizontal public navigation. This implementation uses original vector illustrations as conceptual artwork, not images of actual scientific findings. All articles, experiment results and claim nodes derive from the existing corpus. Reference mockup names, paper counts, p-values, simulated graphs, accounts and affiliations are not copied. Bookmarks and notes are device-local. The existing research workspace drawer, composition studio, interactive labs, data artifacts, signed-out access and all existing routes remain. Native iOS/Android packaging and account synchronization are outside this web implementation.

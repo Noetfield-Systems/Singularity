@@ -23,6 +23,3 @@ await access('dist/lab/active-ecology/index.html');await access('dist/S009-S010-
 
 await access('dist/lab/model-expansion/index.html');await access('dist/S011-results.json');
 
-
-
-for(const n of ['editorial.css','editorial.js','assets/editorial-horizon.svg','assets/editorial-ocean.svg','assets/editorial-lab.svg'])await access('dist/'+n);const lib=await readFile('dist/publications/index.html','utf8');assert.equal((lib.match(/class="ed-paper-card"/g)||[]).length,6);assert(lib.includes('id="ed-paper-search"'));assert((await readFile('dist/index.html','utf8')).includes('ed-hero'));console.log('PASS editorial templates and publication records');
