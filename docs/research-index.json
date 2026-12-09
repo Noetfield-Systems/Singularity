@@ -127,6 +127,13 @@
       "source": "experiments/horizon-lab.mjs",
       "data": "experiments/horizon-lab-results.json",
       "protocol": "experiments/HORIZON-LAB.md"
+    },
+    {
+      "id": "S008",
+      "status": "executed-secondary-synthetic",
+      "source": "experiments/S008-access-transfer.mjs",
+      "data": "experiments/S008-results.json",
+      "protocol": "experiments/S008-method.md"
     }
   ],
   "dimensions": [

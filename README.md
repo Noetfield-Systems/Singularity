@@ -101,3 +101,7 @@ Run `node experiments/test.mjs` (Node.js 20+). [D01](experiments/D01/README.md) 
 ## Interactive Horizon Lab
 
 [Finite access, grammar, convergence and policy experiments](experiments/HORIZON-LAB.md) · [Extended program](docs/programs.md) · [Evidence ledger](docs/observatory.md).
+
+
+[Research architecture](docs/research-architecture.md) · [S008 access geometry](experiments/S008-method.md).
+
