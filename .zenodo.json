@@ -1,6 +1,6 @@
 {
   "title": "Beyond the Singularity: The Ocean of Information and Cognitive Evolution",
-  "description": "Versioned interdisciplinary research corpus and reproducible synthetic experiments. The Ocean of Information and fundamental intelligence are proposed hypotheses, not established discoveries. Original code: MIT; original research prose and figures: CC BY 4.0. Consult component notices for mixed licensing.",
+  "description": "Versioned interdisciplinary research corpus and reproducible synthetic experiments. The Ocean of Information and fundamental intelligence are proposed hypotheses, not established discoveries. Original code: MIT; original research prose and figures: CC BY 4.0. Consult component notices for mixed licensing. Includes dated founder-attribution anchors and paper-level citation guidance.",
   "creators": [
     {
       "name": "Singularity contributors"
@@ -22,5 +22,6 @@
       "relation": "isSupplementTo",
       "scheme": "url"
     }
-  ]
+  ],
+  "version": "0.3.0"
 }

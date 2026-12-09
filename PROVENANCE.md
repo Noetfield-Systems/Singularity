@@ -25,3 +25,11 @@ See the [dated founding paper](publications/P001-beyond-the-singularity.md), [se
 The public byline remains Project Founder unless another public attribution is explicitly authorized. Repository ownership is not individual authorship. CI reproduction does not constitute independent scientific peer review. No private LIMEN experiments are imported.
 
 PR #7 introduced the cognitive horizons, cognitive algebra, computational genome and observatory programs, with S007 (648 configurations of a stipulated probability model). Preserve original contribution and commit attribution; this is an exact model, not measured performance of trained agents or independently replicated science. See [PR #7](https://github.com/Noetfield-Systems/Singularity/pull/7).
+
+## Dated public anchors
+These public commit references record the founding formulations in this repository, not exclusive global priority. Private conversations remain private.
+
+- **OOI-01 — Ocean of Information:** [public formulation](https://github.com/Noetfield-Systems/Singularity/blob/fe0600513db6816d84efdeb913544b05ee34e78b/README.md); [development](publications/P002-ocean-and-access.md).
+- **ST-01 — Singularity as an epistemic transition:** [public formulation](https://github.com/Noetfield-Systems/Singularity/blob/fe0600513db6816d84efdeb913544b05ee34e78b/README.md); [development](publications/P001-beyond-the-singularity.md).
+
+[Machine-readable register](docs/claim-provenance.json) · [Citing individual papers](CITATION.md).

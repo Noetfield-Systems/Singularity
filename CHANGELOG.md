@@ -21,3 +21,9 @@ Added provenance and P002 on ocean interpretations and epistemic access; retaine
 
 ## 0.3 — Integrated publication
 Added four research dimensions, contributor ledger, P003 and public D01 raw results and source. Preserved prior publications, licenses and forecasts. External registrations remain unverified.
+
+## Attribution and research dialogue (v0.3.0)
+- Preserved the concurrent addition of public claim identifiers, article citation guidance, international dialogue, P001/P002 and S007.
+
+## 0.4.0 — Integrated research release
+- Combines the preceding contribution histories, D01, ten directions and P003. Prior tags remain unchanged.

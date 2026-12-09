@@ -34,7 +34,7 @@ These are different axes, not a compulsory sequence. Planetary integration does 
 
 ![Beyond the Singularity research horizon](assets/horizon.svg)
 
-[Visit the research portal](https://beyond-the-singularity.vercel.app/) · [Research portal source](site/) · [How to cite](CITATION.cff) · [Versioned release v0.2.0](https://github.com/Noetfield-Systems/Singularity/releases/tag/v0.2.0) · [Registry plan](docs/registration.md) · [Public discussions](https://github.com/Noetfield-Systems/Singularity/issues)
+[Visit the research portal](https://beyond-the-singularity.vercel.app/) · [Research portal source](site/) · [How to cite](CITATION.cff) · [Versioned releases](https://github.com/Noetfield-Systems/Singularity/releases) · [Registry plan](docs/registration.md) · [Public discussions](https://github.com/Noetfield-Systems/Singularity/issues)
 
 ## Research map
 
@@ -94,3 +94,6 @@ Philosophical exploration is welcome. Empirical findings, mathematical deduction
 ## Reproduce the three demonstrations
 
 Run `node experiments/test.mjs` (Node.js 20+). [D01](experiments/D01/README.md) adds 108 exact task outcomes; S001 remains unchanged. [Research method](METHOD.md). Independent external replication is not claimed.
+
+## Cite, examine and contribute
+[Article citation guide](CITATION.md) · [Claim provenance](docs/claim-provenance.json) · [International research dialogue](docs/international-dialogue.md). The record distinguishes founder-originated conjectures, established methods, AI-assisted formulations and measured results.

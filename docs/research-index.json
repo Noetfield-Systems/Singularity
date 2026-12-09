@@ -1,6 +1,6 @@
 {
   "title": "Beyond the Singularity",
-  "version": "0.3.0",
+  "version": "0.4.0",
   "repository": "https://github.com/Noetfield-Systems/Singularity",
   "registration": {
     "doi": null,
@@ -154,5 +154,20 @@
       "id": "observatory",
       "file": "research-programs/observatory.md"
     }
-  ]
+  ],
+  "publications": [
+    {
+      "id": "P001",
+      "file": "publications/P001-beyond-the-singularity.md"
+    },
+    {
+      "id": "P002",
+      "file": "publications/P002-ocean-and-access.md"
+    },
+    {
+      "id": "P003",
+      "file": "publications/P003-creation-access-and-reach.md"
+    }
+  ],
+  "provenance": "docs/claim-provenance.json"
 }
