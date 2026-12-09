@@ -102,6 +102,10 @@ Run `node experiments/test.mjs` (Node.js 20+). [D01](experiments/D01/README.md) 
 
 [Finite access, grammar, convergence and policy experiments](experiments/HORIZON-LAB.md) · [Extended program](docs/programs.md) · [Evidence ledger](docs/observatory.md).
 
+
+[Research architecture](docs/research-architecture.md) · [S008 access geometry](experiments/S008-method.md).
+
+
 ## Cognitive Periodic Table
 
 [Interactive Cognitive Algebra](https://beyond-the-singularity.vercel.app/cognitive-table/) · [CA01 exact mathematical study](experiments/CA01.md) · [source](experiments/cognitive-algebra.mjs) · [raw results](experiments/CA01-results.json).
