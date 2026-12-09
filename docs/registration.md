@@ -21,3 +21,7 @@ Submit the actual public URL to relevant indexers when authorized; use repositor
 
 ## Authorship
 Use the public project name for collective attribution unless contributors explicitly provide a different public byline. Public repository organization association is visible. Verify any external registry's identity requirements before depositing. No private identity or affiliation is inferred.
+## Integrated version
+Version 0.3.0 metadata is prepared; verify the actual release before depositing. No DOI or OSF registration has been issued or claimed. The prospective S002 protocol remains unexecuted.
+
+Version 0.4.0 integrates the concurrent citation and research updates. [Article citations](../CITATION.md) and [claim provenance](claim-provenance.json) are preserved. See [release history](https://github.com/Noetfield-Systems/Singularity/releases) for published snapshots; external registry identifiers remain unverified.

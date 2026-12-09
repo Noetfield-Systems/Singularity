@@ -34,7 +34,7 @@ These are different axes, not a compulsory sequence. Planetary integration does 
 
 ![Beyond the Singularity research horizon](assets/horizon.svg)
 
-[Visit the research portal](https://beyond-the-singularity.vercel.app/) · [Research portal source](site/) · [How to cite](CITATION.cff) · [Versioned release v0.2.0](https://github.com/Noetfield-Systems/Singularity/releases/tag/v0.2.0) · [Registry plan](docs/registration.md) · [Public discussions](https://github.com/Noetfield-Systems/Singularity/issues)
+[Visit the research portal](https://beyond-the-singularity.vercel.app/) · [Research portal source](site/) · [How to cite](CITATION.cff) · [Versioned releases](https://github.com/Noetfield-Systems/Singularity/releases) · [Registry plan](docs/registration.md) · [Public discussions](https://github.com/Noetfield-Systems/Singularity/issues)
 
 ## Research map
 
@@ -49,11 +49,19 @@ These are different axes, not a compulsory sequence. Planetary integration does 
 | [Recursive discovery](research/07-recursive-discovery.md) | Can intelligence discover its own cognitive instruments and learning laws? |
 | [Alternative architectures](research/08-alternative-architectures.md) | Which computational substrates and developmental rules could produce different intelligence? |
 | [Planetary and cosmic horizons](research/09-planetary-and-cosmic.md) | What could exist beyond a planetary intelligence? |
-| [Human–agent dynamics](research/10-human-agent-dynamics.md) | How do cognition, delegation and relationships shape accessible environments? |
+| [Human–agent dynamics](research/10-human-agent-dynamics.md) | How do selection, relationships and delegation shape evolving environments? |
 
 ## Publications and debate
 
 [Position paper P001](publications/P001-beyond-the-singularity.md) · [Interview analysis D001](publications/D001-altman-a16z.md) · [Forecast register](publications/forecasts.md) · [Editorial method](publications/EDITORIAL.md)
+
+## Four complementary dimensions
+
+[Ontology, Epistemology, Intelligence Genesis and Experimental Science](docs/research-dimensions.md) organize ten directions. [Research provenance](PROVENANCE.md) · [P003: Creation, access and cognitive reach](publications/P003-creation-access-and-reach.md).
+
+## Research programs and Observatory
+
+[Research programs](research-programs/README.md) · [Cognitive horizons](research-programs/horizons.md) · [Cognitive algebra](research-programs/cognitive-algebra.md) · [Computational genome](research-programs/genome.md) · [Frontier Observatory](research-programs/observatory.md)
 
 ## Start here
 
@@ -76,17 +84,20 @@ This is not a declaration that a technological singularity has occurred, a count
 
 Philosophical exploration is welcome. Empirical findings, mathematical deductions, analogies and hypotheses retain distinct meanings. Negative results belong in the research record.
 
-**Status:** founding research corpus, December 2026. S001, exploratory S002 and four companion finite-model studies have been executed; the wider research program and independent replication remain open. No technological singularity, cosmic intelligence, or ontological theory is claimed to have been established.
+**Status:** founding research corpus, December 2026. Three deterministic finite demonstrations are implemented and executed; the wider experimental program remains proposed. No technological singularity, cosmic intelligence, or ontological theory is claimed to have been established.
 
 
 ## Founder-originated research and related projects
 [Provenance](PROVENANCE.md) · [P002: the Ocean of Information and epistemic access](publications/P002-ocean-and-access.md). [LOGOS](https://github.com/Noetfield-Systems/LOGOS) develops mathematical law discovery, frequency, recurrence, generative signatures and algorithms; Singularity studies intelligence transitions and their wider horizons. Existing studies and conjectures are preserved, with shared methods referenced rather than duplicated.
 
 
-## Intelligence Horizons program
+## Reproduce the three demonstrations
 
-**We may be approaching the frontier of our intelligence, not the frontier of intelligence itself.**
+Run `node experiments/test.mjs` (Node.js 20+). [D01](experiments/D01/README.md) adds 108 exact task outcomes; S001 remains unchanged. [Research method](METHOD.md). Independent external replication is not claimed.
 
-[P003 — Horizons and genesis](publications/P003-horizons-and-genesis.md) · [Ten research programs](docs/programs.md) · [Cognitive algebra](docs/cognitive-algebra.md) · [Intelligence Genome](docs/intelligence-genome.md) · [Horizon Lab](experiments/HORIZON-LAB.md) · [Singularity Observatory](docs/observatory.md) · [Scientific method](docs/research-method.md).
+## Cite, examine and contribute
+[Article citation guide](CITATION.md) · [Claim provenance](docs/claim-provenance.json) · [International research dialogue](docs/international-dialogue.md). The record distinguishes founder-originated conjectures, established methods, AI-assisted formulations and measured results.
 
-The new lab is dependency-free: `node experiments/test.mjs` reproduces S001 and every new finite outcome. The research portal provides a browser-local interactive comparison. These are mathematical and computational demonstrations, not claims of AGI, cosmic intelligence or a physical information ocean.
+## Interactive Horizon Lab
+
+[Finite access, grammar, convergence and policy experiments](experiments/HORIZON-LAB.md) · [Extended program](docs/programs.md) · [Evidence ledger](docs/observatory.md).

@@ -14,6 +14,5 @@ Run parallel investigations rather than converge on a single architecture.
 | Planetary/cosmic scale | Distributed cognition, physical limits, astrobiological hypotheses. |
 
 Initial release: founding corpus and exact finite-world demonstration S001. Further experiments are proposed, not completed. Maintain a versioned claim ledger, source provenance, code and raw results. Do not publish private research artifacts, personal information or internal organizational records without explicit authorization.
-## Intelligence Horizons increment
 
-The [ten-program research agenda](docs/programs.md) adds a typed cognitive algebra, lineage catalog, convergence atlas, diversity comparisons and an Observatory without replacing existing tracks. [P003](publications/P003-horizons-and-genesis.md) develops the epistemic threshold conjecture; [Horizon Lab](experiments/HORIZON-LAB.md) records executed finite results and negative cases. Next: independent implementations, real total-resource accounting, novel parameterized instruments, held-out learning laws, alternative substrates, ethically designed human studies and separate reception protocols. None of the open philosophical questions is resolved by this increment.
+D01 is an additional completed finite demonstrator of representation-dependent reach; S002–S006 retain their identifiers and scope. [Human–agent dynamics](research/10-human-agent-dynamics.md) extends the interdisciplinary work without replacing ontology.

@@ -1,6 +1,6 @@
 {
   "title": "Beyond the Singularity",
-  "version": "0.2.0",
+  "version": "0.4.0",
   "repository": "https://github.com/Noetfield-Systems/Singularity",
   "registration": {
     "doi": null,
@@ -66,7 +66,7 @@
       "id": "10",
       "title": "Human–agent dynamics",
       "file": "research/10-human-agent-dynamics.md",
-      "theme": "Human Systems"
+      "theme": "Collective systems"
     }
   ],
   "experiments": [
@@ -75,6 +75,19 @@
       "status": "executed",
       "source": "experiments/s001.mjs",
       "data": "experiments/s001-results.json"
+    },
+    {
+      "id": "D01",
+      "status": "executed",
+      "source": "experiments/D01/horizon.mjs",
+      "data": "experiments/D01/results.json",
+      "protocol": "experiments/D01/README.md"
+    },
+    {
+      "id": "S007",
+      "status": "executed-exact-model",
+      "source": "experiments/s007.mjs",
+      "data": "experiments/S007-results.json"
     },
     {
       "id": "S002",
@@ -115,5 +128,80 @@
       "data": "experiments/horizon-lab-results.json",
       "protocol": "experiments/HORIZON-LAB.md"
     }
-  ]
+  ],
+  "dimensions": [
+    {
+      "name": "Ontology",
+      "ids": [
+        "02",
+        "04",
+        "05",
+        "09"
+      ]
+    },
+    {
+      "name": "Epistemology",
+      "ids": [
+        "01",
+        "02",
+        "04",
+        "05",
+        "07",
+        "09"
+      ]
+    },
+    {
+      "name": "Intelligence Genesis",
+      "ids": [
+        "03",
+        "06",
+        "07",
+        "08",
+        "10"
+      ]
+    },
+    {
+      "name": "Experimental Science",
+      "ids": [
+        "04",
+        "06",
+        "07",
+        "08",
+        "10"
+      ]
+    }
+  ],
+  "programs": [
+    {
+      "id": "horizons",
+      "file": "research-programs/horizons.md"
+    },
+    {
+      "id": "cognitive-algebra",
+      "file": "research-programs/cognitive-algebra.md"
+    },
+    {
+      "id": "genome",
+      "file": "research-programs/genome.md"
+    },
+    {
+      "id": "observatory",
+      "file": "research-programs/observatory.md"
+    }
+  ],
+  "publications": [
+    {
+      "id": "P001",
+      "file": "publications/P001-beyond-the-singularity.md"
+    },
+    {
+      "id": "P002",
+      "file": "publications/P002-ocean-and-access.md"
+    },
+    {
+      "id": "P003",
+      "file": "publications/P003-creation-access-and-reach.md"
+    }
+  ],
+  "provenance": "docs/claim-provenance.json"
 }

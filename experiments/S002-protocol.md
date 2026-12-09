@@ -9,7 +9,5 @@ Design: enumerate all 256 eight-bit worlds with equal weight. Target is parity o
 Primary metrics: exact maximum achievable classification accuracy per observation equivalence class, observed predictor accuracy, candidate checks, remaining conditional entropy. Report all budget levels including failures. No random exclusions. Any implementation changes after registration must be dated and justified; report deviations from the prospective protocol. Synthetic exact enumeration, no human data or cosmic inference.
 
 No registration or result is claimed. S001 is a completed prior demonstration and is not part of the prospective test.
-
-## Dated execution note — 2026-12-08
-
-The historical prospective draft above is preserved. The access-vs-computation portion was implemented and executed as an exploratory exact demonstration; see [Horizon Lab](HORIZON-LAB.md). No prospective registration or independent replication occurred. The separate alternative-observation representation control remains proposed.
+## Execution update
+An exploratory unregistered implementation is now recorded in [Horizon Lab](HORIZON-LAB.md). The original prospective protocol remains preserved; do not describe the execution as preregistered.

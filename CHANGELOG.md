@@ -16,9 +16,14 @@
 ## December 2026 research continuation (unreleased)
 Added provenance and P002 on ocean interpretations and epistemic access; retained P001 and earlier conjectures. Added portal routes for P002 and provenance, and explicit cross-reference to LOGOS. No new DOI, release tag or external registry submission claimed.
 
+## Integrated research increment
+- PR #5: D01, 108 exact task outcomes, research method, human–agent dynamics. Preserve existing publications, licenses and portal. Original contributor commits retained.
 
-## Intelligence Horizons research increment — 2026-12-08
-- P003, ten research programs, typed cognitive algebra, intelligence genome and source-linked Observatory.
-- S002 exploratory execution and HL02–HL05 finite demonstrations with raw outcomes, exact reproduction and negative transfer.
-- Human–agent dynamics chapter and interactive Horizon Lab in the existing portal.
-- Earlier studies, citations, licenses, registered release tags and public identity retained. No claim of independent replication or novel physical discovery.
+## 0.3 — Integrated publication
+Added four research dimensions, contributor ledger, P003 and public D01 raw results and source. Preserved prior publications, licenses and forecasts. External registrations remain unverified.
+
+## Attribution and research dialogue (v0.3.0)
+- Preserved the concurrent addition of public claim identifiers, article citation guidance, international dialogue, P001/P002 and S007.
+
+## 0.4.0 — Integrated research release
+- Combines the preceding contribution histories, D01, ten directions and P003. Prior tags remain unchanged.

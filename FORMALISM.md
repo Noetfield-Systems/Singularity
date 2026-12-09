@@ -38,6 +38,7 @@ A technological singularity concerns technological/cognitive transformation and 
 Let O_joint be a defined aggregation of the observations of several systems. The conditional uncertainty H(W | O_joint) can be smaller than H(W | O_i) for individual observations. Aggregation needs an actual communication and integration mechanism. It does not establish one consciousness or unrestricted knowledge.
 
 An illustrative exact calculation is in [experiments/S001](experiments/README.md). The formalism is a proposal, not a physical theory of a universal intelligence.
-## Cognitive repertoire and diversity
 
-For a finite family T and two agents, report their exact reachable sets, intersection, union, gained/lost tasks and actual discovery costs. If an aggregate observer has no new observations, a non-identifying observation map still limits target recovery. A union can increase reach relative to members without guaranteeing superior efficiency to a different architecture. See [Horizon Lab](experiments/HORIZON-LAB.md) and [cognitive algebra](docs/cognitive-algebra.md).
+## Complementary finite controls
+
+[S001](experiments/README.md) distinguishes observational equivalence classes from computation. [D01](experiments/D01/README.md) holds polynomial targets fixed and changes the representation language. The latter measures an encoded-node bound, not equal compute. Neither establishes a universal informational source.

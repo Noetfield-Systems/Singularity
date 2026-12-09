@@ -1,3 +1,5 @@
 # Research community conduct
 
 Engage with ideas, sources and arguments rather than personal identity. Welcome unusual hypotheses, rigorous criticism, diverse disciplinary perspectives, corrections and negative results. Avoid harassment, personal attacks, impersonation, disclosure of private information and manufactured consensus. Do not use coincidences or philosophical hypotheses to make claims about identifiable people's private intentions. Moderators may remove abusive or spam contributions and explain substantive moderation decisions where appropriate. Report conduct concerns privately through the repository owner's available GitHub contact channels; do not post sensitive details in an issue.
+
+Open inquiry includes null results and unconventional proposals. Distinguish personal experience from general empirical claims; do not diagnose participants or assert knowledge of private intentions. Avoid discrimination, threats and fabricated evidence. Preserve legitimate scientific criticism and consent.

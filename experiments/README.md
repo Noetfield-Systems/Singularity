@@ -18,7 +18,7 @@ The combined observer can recover a relation inaccessible to either observer alo
 
 ## Proposed experiments
 
-S002: compare access expansion with additional search budget on matched hidden-law tasks.
+S002: exploratory access-versus-computation execution completed; prospective independently registered replication remains open.
 S003: compare representation, instrument and expressive evolution while holding observations fixed.
 S004: measure distributed discovery with explicit communication costs and partial observations.
 S005: compare inheritance, plasticity and independent developmental histories.
@@ -26,8 +26,14 @@ S006: test learning-rule discovery with independent held-out task families.
 
 Report protocol, code, data, cost, independent validation and negative outcomes. Existing private laboratory results are not imported into this public repository.
 
+## D01 — Representation-bounded reachability (executed)
+
+[D01 protocol, source and raw results](D01/README.md): nine conditions × twelve tasks. A stipulated square primitive changes reach under a fixed encoded-expression size bound. Replacing the identity primitive produces losses as well as gains. No matched runtime or energy result is claimed. No S002–S006 protocol is replaced. Run `node tests/reproduce.mjs` for exact reproduction.
+
+## S007 — Cognitive diversity and correlated failure (executed exact model)
+
+648 configurations of a stipulated three-agent probability model. Independent and shared-threshold dependence, three task mixtures, four diversity costs, 27 ordered team allocations. See [interpretation](../research-programs/horizons.md), [code](s007.mjs) and [raw results](S007-results.json). No trained agents; no empirical performance claim. Run `node experiments/s007.mjs`.
+
 ## Horizon Lab — executed finite models
 
-[Protocols and results](HORIZON-LAB.md) · [Source](horizon-lab.mjs) · [Raw data](horizon-lab-results.json).
-
-S002 now has an exploratory exact execution of the original access-vs-computation protocol (not registered); the separate representation control remains open. HL02–HL05 are new bounded companion demonstrations: grammar lineages, collective diversity, semantic convergence, genesis trace and query-policy selection. They do not complete S003–S006 as originally proposed. Preserve all failures, including mixed-grammar superiority and distribution-shift regression.
+[S002 and HL02–HL05 methods, results and limitations](HORIZON-LAB.md) · [Executable source](horizon-lab.mjs) · [Raw outcomes](horizon-lab-results.json). Preserves S001, D01, S007 and the planned S003–S006 studies.
