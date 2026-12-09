@@ -1,0 +1,2195 @@
+{
+  "scope": "Exact saturation of this declared finite unary typed-map grammar, not all cognition or arbitrary higher-order compositions.",
+  "full": {
+    "maps": 572,
+    "checks": 991,
+    "diameter": 12
+  },
+  "ablations": [
+    {
+      "id": "Ob",
+      "maps": 431,
+      "loss": 141,
+      "checks": 724,
+      "replacement": null
+    },
+    {
+      "id": "Di",
+      "maps": 572,
+      "loss": 0,
+      "checks": 973,
+      "replacement": [
+        "Re",
+        "Tr",
+        "Ab"
+      ]
+    },
+    {
+      "id": "Re",
+      "maps": 359,
+      "loss": 213,
+      "checks": 523,
+      "replacement": null
+    },
+    {
+      "id": "Pa",
+      "maps": 572,
+      "loss": 0,
+      "checks": 973,
+      "replacement": [
+        "Re",
+        "Tr",
+        "Me",
+        "Ge",
+        "Ad",
+        "Md",
+        "Cr",
+        "Ad",
+        "Ev"
+      ]
+    },
+    {
+      "id": "Me",
+      "maps": 244,
+      "loss": 328,
+      "checks": 378,
+      "replacement": null
+    },
+    {
+      "id": "As",
+      "maps": 468,
+      "loss": 104,
+      "checks": 769,
+      "replacement": null
+    },
+    {
+      "id": "Ab",
+      "maps": 572,
+      "loss": 0,
+      "checks": 973,
+      "replacement": [
+        "Tr",
+        "Re",
+        "Di"
+      ]
+    },
+    {
+      "id": "Sy",
+      "maps": 498,
+      "loss": 74,
+      "checks": 917,
+      "replacement": null
+    },
+    {
+      "id": "Pr",
+      "maps": 572,
+      "loss": 0,
+      "checks": 990,
+      "replacement": [
+        "Si"
+      ]
+    },
+    {
+      "id": "In",
+      "maps": 566,
+      "loss": 6,
+      "checks": 970,
+      "replacement": null
+    },
+    {
+      "id": "Ca",
+      "maps": 570,
+      "loss": 2,
+      "checks": 989,
+      "replacement": null
+    },
+    {
+      "id": "Si",
+      "maps": 572,
+      "loss": 0,
+      "checks": 990,
+      "replacement": [
+        "Pr"
+      ]
+    },
+    {
+      "id": "Co",
+      "maps": 514,
+      "loss": 58,
+      "checks": 911,
+      "replacement": null
+    },
+    {
+      "id": "Tr",
+      "maps": 572,
+      "loss": 0,
+      "checks": 973,
+      "replacement": [
+        "Me",
+        "As"
+      ]
+    },
+    {
+      "id": "Ge",
+      "maps": 227,
+      "loss": 345,
+      "checks": 358,
+      "replacement": null
+    },
+    {
+      "id": "Cr",
+      "maps": 325,
+      "loss": 247,
+      "checks": 476,
+      "replacement": null
+    },
+    {
+      "id": "Ev",
+      "maps": 472,
+      "loss": 100,
+      "checks": 757,
+      "replacement": null
+    },
+    {
+      "id": "Ad",
+      "maps": 162,
+      "loss": 410,
+      "checks": 287,
+      "replacement": null
+    },
+    {
+      "id": "Md",
+      "maps": 221,
+      "loss": 351,
+      "checks": 364,
+      "replacement": null
+    },
+    {
+      "id": "Gn",
+      "maps": 473,
+      "loss": 99,
+      "checks": 892,
+      "replacement": null
+    }
+  ],
+  "mandatory": [
+    "Ob",
+    "Re",
+    "Me",
+    "As",
+    "Sy",
+    "In",
+    "Ca",
+    "Co",
+    "Ge",
+    "Cr",
+    "Ev",
+    "Ad",
+    "Md",
+    "Gn"
+  ],
+  "optional": [
+    "Di",
+    "Pa",
+    "Ab",
+    "Pr",
+    "Si",
+    "Tr"
+  ],
+  "minimum": 16,
+  "bases": [
+    [
+      "Ob",
+      "Re",
+      "Me",
+      "As",
+      "Sy",
+      "In",
+      "Ca",
+      "Co",
+      "Ge",
+      "Cr",
+      "Ev",
+      "Ad",
+      "Md",
+      "Gn",
+      "Di",
+      "Pr"
+    ],
+    [
+      "Ob",
+      "Re",
+      "Me",
+      "As",
+      "Sy",
+      "In",
+      "Ca",
+      "Co",
+      "Ge",
+      "Cr",
+      "Ev",
+      "Ad",
+      "Md",
+      "Gn",
+      "Ab",
+      "Pr"
+    ],
+    [
+      "Ob",
+      "Re",
+      "Me",
+      "As",
+      "Sy",
+      "In",
+      "Ca",
+      "Co",
+      "Ge",
+      "Cr",
+      "Ev",
+      "Ad",
+      "Md",
+      "Gn",
+      "Di",
+      "Si"
+    ],
+    [
+      "Ob",
+      "Re",
+      "Me",
+      "As",
+      "Sy",
+      "In",
+      "Ca",
+      "Co",
+      "Ge",
+      "Cr",
+      "Ev",
+      "Ad",
+      "Md",
+      "Gn",
+      "Ab",
+      "Si"
+    ]
+  ],
+  "trials": [
+    {
+      "included": [],
+      "selected": [
+        "Ob",
+        "Re",
+        "Me",
+        "As",
+        "Sy",
+        "In",
+        "Ca",
+        "Co",
+        "Ge",
+        "Cr",
+        "Ev",
+        "Ad",
+        "Md",
+        "Gn"
+      ],
+      "operators": 14,
+      "maps": 552,
+      "checks": 907,
+      "complete": false
+    },
+    {
+      "included": [
+        "Di"
+      ],
+      "selected": [
+        "Ob",
+        "Re",
+        "Me",
+        "As",
+        "Sy",
+        "In",
+        "Ca",
+        "Co",
+        "Ge",
+        "Cr",
+        "Ev",
+        "Ad",
+        "Md",
+        "Gn",
+        "Di"
+      ],
+      "operators": 15,
+      "maps": 570,
+      "checks": 934,
+      "complete": false
+    },
+    {
+      "included": [
+        "Pa"
+      ],
+      "selected": [
+        "Ob",
+        "Re",
+        "Me",
+        "As",
+        "Sy",
+        "In",
+        "Ca",
+        "Co",
+        "Ge",
+        "Cr",
+        "Ev",
+        "Ad",
+        "Md",
+        "Gn",
+        "Pa"
+      ],
+      "operators": 15,
+      "maps": 552,
+      "checks": 925,
+      "complete": false
+    },
+    {
+      "included": [
+        "Di",
+        "Pa"
+      ],
+      "selected": [
+        "Ob",
+        "Re",
+        "Me",
+        "As",
+        "Sy",
+        "In",
+        "Ca",
+        "Co",
+        "Ge",
+        "Cr",
+        "Ev",
+        "Ad",
+        "Md",
+        "Gn",
+        "Di",
+        "Pa"
+      ],
+      "operators": 16,
+      "maps": 570,
+      "checks": 952,
+      "complete": false
+    },
+    {
+      "included": [
+        "Ab"
+      ],
+      "selected": [
+        "Ob",
+        "Re",
+        "Me",
+        "As",
+        "Sy",
+        "In",
+        "Ca",
+        "Co",
+        "Ge",
+        "Cr",
+        "Ev",
+        "Ad",
+        "Md",
+        "Gn",
+        "Ab"
+      ],
+      "operators": 15,
+      "maps": 570,
+      "checks": 934,
+      "complete": false
+    },
+    {
+      "included": [
+        "Di",
+        "Ab"
+      ],
+      "selected": [
+        "Ob",
+        "Re",
+        "Me",
+        "As",
+        "Sy",
+        "In",
+        "Ca",
+        "Co",
+        "Ge",
+        "Cr",
+        "Ev",
+        "Ad",
+        "Md",
+        "Gn",
+        "Di",
+        "Ab"
+      ],
+      "operators": 16,
+      "maps": 570,
+      "checks": 952,
+      "complete": false
+    },
+    {
+      "included": [
+        "Pa",
+        "Ab"
+      ],
+      "selected": [
+        "Ob",
+        "Re",
+        "Me",
+        "As",
+        "Sy",
+        "In",
+        "Ca",
+        "Co",
+        "Ge",
+        "Cr",
+        "Ev",
+        "Ad",
+        "Md",
+        "Gn",
+        "Pa",
+        "Ab"
+      ],
+      "operators": 16,
+      "maps": 570,
+      "checks": 952,
+      "complete": false
+    },
+    {
+      "included": [
+        "Di",
+        "Pa",
+        "Ab"
+      ],
+      "selected": [
+        "Ob",
+        "Re",
+        "Me",
+        "As",
+        "Sy",
+        "In",
+        "Ca",
+        "Co",
+        "Ge",
+        "Cr",
+        "Ev",
+        "Ad",
+        "Md",
+        "Gn",
+        "Di",
+        "Pa",
+        "Ab"
+      ],
+      "operators": 17,
+      "maps": 570,
+      "checks": 970,
+      "complete": false
+    },
+    {
+      "included": [
+        "Pr"
+      ],
+      "selected": [
+        "Ob",
+        "Re",
+        "Me",
+        "As",
+        "Sy",
+        "In",
+        "Ca",
+        "Co",
+        "Ge",
+        "Cr",
+        "Ev",
+        "Ad",
+        "Md",
+        "Gn",
+        "Pr"
+      ],
+      "operators": 15,
+      "maps": 554,
+      "checks": 909,
+      "complete": false
+    },
+    {
+      "included": [
+        "Di",
+        "Pr"
+      ],
+      "selected": [
+        "Ob",
+        "Re",
+        "Me",
+        "As",
+        "Sy",
+        "In",
+        "Ca",
+        "Co",
+        "Ge",
+        "Cr",
+        "Ev",
+        "Ad",
+        "Md",
+        "Gn",
+        "Di",
+        "Pr"
+      ],
+      "operators": 16,
+      "maps": 572,
+      "checks": 936,
+      "complete": true
+    },
+    {
+      "included": [
+        "Pa",
+        "Pr"
+      ],
+      "selected": [
+        "Ob",
+        "Re",
+        "Me",
+        "As",
+        "Sy",
+        "In",
+        "Ca",
+        "Co",
+        "Ge",
+        "Cr",
+        "Ev",
+        "Ad",
+        "Md",
+        "Gn",
+        "Pa",
+        "Pr"
+      ],
+      "operators": 16,
+      "maps": 554,
+      "checks": 927,
+      "complete": false
+    },
+    {
+      "included": [
+        "Di",
+        "Pa",
+        "Pr"
+      ],
+      "selected": [
+        "Ob",
+        "Re",
+        "Me",
+        "As",
+        "Sy",
+        "In",
+        "Ca",
+        "Co",
+        "Ge",
+        "Cr",
+        "Ev",
+        "Ad",
+        "Md",
+        "Gn",
+        "Di",
+        "Pa",
+        "Pr"
+      ],
+      "operators": 17,
+      "maps": 572,
+      "checks": 954,
+      "complete": true
+    },
+    {
+      "included": [
+        "Ab",
+        "Pr"
+      ],
+      "selected": [
+        "Ob",
+        "Re",
+        "Me",
+        "As",
+        "Sy",
+        "In",
+        "Ca",
+        "Co",
+        "Ge",
+        "Cr",
+        "Ev",
+        "Ad",
+        "Md",
+        "Gn",
+        "Ab",
+        "Pr"
+      ],
+      "operators": 16,
+      "maps": 572,
+      "checks": 936,
+      "complete": true
+    },
+    {
+      "included": [
+        "Di",
+        "Ab",
+        "Pr"
+      ],
+      "selected": [
+        "Ob",
+        "Re",
+        "Me",
+        "As",
+        "Sy",
+        "In",
+        "Ca",
+        "Co",
+        "Ge",
+        "Cr",
+        "Ev",
+        "Ad",
+        "Md",
+        "Gn",
+        "Di",
+        "Ab",
+        "Pr"
+      ],
+      "operators": 17,
+      "maps": 572,
+      "checks": 954,
+      "complete": true
+    },
+    {
+      "included": [
+        "Pa",
+        "Ab",
+        "Pr"
+      ],
+      "selected": [
+        "Ob",
+        "Re",
+        "Me",
+        "As",
+        "Sy",
+        "In",
+        "Ca",
+        "Co",
+        "Ge",
+        "Cr",
+        "Ev",
+        "Ad",
+        "Md",
+        "Gn",
+        "Pa",
+        "Ab",
+        "Pr"
+      ],
+      "operators": 17,
+      "maps": 572,
+      "checks": 954,
+      "complete": true
+    },
+    {
+      "included": [
+        "Di",
+        "Pa",
+        "Ab",
+        "Pr"
+      ],
+      "selected": [
+        "Ob",
+        "Re",
+        "Me",
+        "As",
+        "Sy",
+        "In",
+        "Ca",
+        "Co",
+        "Ge",
+        "Cr",
+        "Ev",
+        "Ad",
+        "Md",
+        "Gn",
+        "Di",
+        "Pa",
+        "Ab",
+        "Pr"
+      ],
+      "operators": 18,
+      "maps": 572,
+      "checks": 972,
+      "complete": true
+    },
+    {
+      "included": [
+        "Si"
+      ],
+      "selected": [
+        "Ob",
+        "Re",
+        "Me",
+        "As",
+        "Sy",
+        "In",
+        "Ca",
+        "Co",
+        "Ge",
+        "Cr",
+        "Ev",
+        "Ad",
+        "Md",
+        "Gn",
+        "Si"
+      ],
+      "operators": 15,
+      "maps": 554,
+      "checks": 909,
+      "complete": false
+    },
+    {
+      "included": [
+        "Di",
+        "Si"
+      ],
+      "selected": [
+        "Ob",
+        "Re",
+        "Me",
+        "As",
+        "Sy",
+        "In",
+        "Ca",
+        "Co",
+        "Ge",
+        "Cr",
+        "Ev",
+        "Ad",
+        "Md",
+        "Gn",
+        "Di",
+        "Si"
+      ],
+      "operators": 16,
+      "maps": 572,
+      "checks": 936,
+      "complete": true
+    },
+    {
+      "included": [
+        "Pa",
+        "Si"
+      ],
+      "selected": [
+        "Ob",
+        "Re",
+        "Me",
+        "As",
+        "Sy",
+        "In",
+        "Ca",
+        "Co",
+        "Ge",
+        "Cr",
+        "Ev",
+        "Ad",
+        "Md",
+        "Gn",
+        "Pa",
+        "Si"
+      ],
+      "operators": 16,
+      "maps": 554,
+      "checks": 927,
+      "complete": false
+    },
+    {
+      "included": [
+        "Di",
+        "Pa",
+        "Si"
+      ],
+      "selected": [
+        "Ob",
+        "Re",
+        "Me",
+        "As",
+        "Sy",
+        "In",
+        "Ca",
+        "Co",
+        "Ge",
+        "Cr",
+        "Ev",
+        "Ad",
+        "Md",
+        "Gn",
+        "Di",
+        "Pa",
+        "Si"
+      ],
+      "operators": 17,
+      "maps": 572,
+      "checks": 954,
+      "complete": true
+    },
+    {
+      "included": [
+        "Ab",
+        "Si"
+      ],
+      "selected": [
+        "Ob",
+        "Re",
+        "Me",
+        "As",
+        "Sy",
+        "In",
+        "Ca",
+        "Co",
+        "Ge",
+        "Cr",
+        "Ev",
+        "Ad",
+        "Md",
+        "Gn",
+        "Ab",
+        "Si"
+      ],
+      "operators": 16,
+      "maps": 572,
+      "checks": 936,
+      "complete": true
+    },
+    {
+      "included": [
+        "Di",
+        "Ab",
+        "Si"
+      ],
+      "selected": [
+        "Ob",
+        "Re",
+        "Me",
+        "As",
+        "Sy",
+        "In",
+        "Ca",
+        "Co",
+        "Ge",
+        "Cr",
+        "Ev",
+        "Ad",
+        "Md",
+        "Gn",
+        "Di",
+        "Ab",
+        "Si"
+      ],
+      "operators": 17,
+      "maps": 572,
+      "checks": 954,
+      "complete": true
+    },
+    {
+      "included": [
+        "Pa",
+        "Ab",
+        "Si"
+      ],
+      "selected": [
+        "Ob",
+        "Re",
+        "Me",
+        "As",
+        "Sy",
+        "In",
+        "Ca",
+        "Co",
+        "Ge",
+        "Cr",
+        "Ev",
+        "Ad",
+        "Md",
+        "Gn",
+        "Pa",
+        "Ab",
+        "Si"
+      ],
+      "operators": 17,
+      "maps": 572,
+      "checks": 954,
+      "complete": true
+    },
+    {
+      "included": [
+        "Di",
+        "Pa",
+        "Ab",
+        "Si"
+      ],
+      "selected": [
+        "Ob",
+        "Re",
+        "Me",
+        "As",
+        "Sy",
+        "In",
+        "Ca",
+        "Co",
+        "Ge",
+        "Cr",
+        "Ev",
+        "Ad",
+        "Md",
+        "Gn",
+        "Di",
+        "Pa",
+        "Ab",
+        "Si"
+      ],
+      "operators": 18,
+      "maps": 572,
+      "checks": 972,
+      "complete": true
+    },
+    {
+      "included": [
+        "Pr",
+        "Si"
+      ],
+      "selected": [
+        "Ob",
+        "Re",
+        "Me",
+        "As",
+        "Sy",
+        "In",
+        "Ca",
+        "Co",
+        "Ge",
+        "Cr",
+        "Ev",
+        "Ad",
+        "Md",
+        "Gn",
+        "Pr",
+        "Si"
+      ],
+      "operators": 16,
+      "maps": 554,
+      "checks": 910,
+      "complete": false
+    },
+    {
+      "included": [
+        "Di",
+        "Pr",
+        "Si"
+      ],
+      "selected": [
+        "Ob",
+        "Re",
+        "Me",
+        "As",
+        "Sy",
+        "In",
+        "Ca",
+        "Co",
+        "Ge",
+        "Cr",
+        "Ev",
+        "Ad",
+        "Md",
+        "Gn",
+        "Di",
+        "Pr",
+        "Si"
+      ],
+      "operators": 17,
+      "maps": 572,
+      "checks": 937,
+      "complete": true
+    },
+    {
+      "included": [
+        "Pa",
+        "Pr",
+        "Si"
+      ],
+      "selected": [
+        "Ob",
+        "Re",
+        "Me",
+        "As",
+        "Sy",
+        "In",
+        "Ca",
+        "Co",
+        "Ge",
+        "Cr",
+        "Ev",
+        "Ad",
+        "Md",
+        "Gn",
+        "Pa",
+        "Pr",
+        "Si"
+      ],
+      "operators": 17,
+      "maps": 554,
+      "checks": 928,
+      "complete": false
+    },
+    {
+      "included": [
+        "Di",
+        "Pa",
+        "Pr",
+        "Si"
+      ],
+      "selected": [
+        "Ob",
+        "Re",
+        "Me",
+        "As",
+        "Sy",
+        "In",
+        "Ca",
+        "Co",
+        "Ge",
+        "Cr",
+        "Ev",
+        "Ad",
+        "Md",
+        "Gn",
+        "Di",
+        "Pa",
+        "Pr",
+        "Si"
+      ],
+      "operators": 18,
+      "maps": 572,
+      "checks": 955,
+      "complete": true
+    },
+    {
+      "included": [
+        "Ab",
+        "Pr",
+        "Si"
+      ],
+      "selected": [
+        "Ob",
+        "Re",
+        "Me",
+        "As",
+        "Sy",
+        "In",
+        "Ca",
+        "Co",
+        "Ge",
+        "Cr",
+        "Ev",
+        "Ad",
+        "Md",
+        "Gn",
+        "Ab",
+        "Pr",
+        "Si"
+      ],
+      "operators": 17,
+      "maps": 572,
+      "checks": 937,
+      "complete": true
+    },
+    {
+      "included": [
+        "Di",
+        "Ab",
+        "Pr",
+        "Si"
+      ],
+      "selected": [
+        "Ob",
+        "Re",
+        "Me",
+        "As",
+        "Sy",
+        "In",
+        "Ca",
+        "Co",
+        "Ge",
+        "Cr",
+        "Ev",
+        "Ad",
+        "Md",
+        "Gn",
+        "Di",
+        "Ab",
+        "Pr",
+        "Si"
+      ],
+      "operators": 18,
+      "maps": 572,
+      "checks": 955,
+      "complete": true
+    },
+    {
+      "included": [
+        "Pa",
+        "Ab",
+        "Pr",
+        "Si"
+      ],
+      "selected": [
+        "Ob",
+        "Re",
+        "Me",
+        "As",
+        "Sy",
+        "In",
+        "Ca",
+        "Co",
+        "Ge",
+        "Cr",
+        "Ev",
+        "Ad",
+        "Md",
+        "Gn",
+        "Pa",
+        "Ab",
+        "Pr",
+        "Si"
+      ],
+      "operators": 18,
+      "maps": 572,
+      "checks": 955,
+      "complete": true
+    },
+    {
+      "included": [
+        "Di",
+        "Pa",
+        "Ab",
+        "Pr",
+        "Si"
+      ],
+      "selected": [
+        "Ob",
+        "Re",
+        "Me",
+        "As",
+        "Sy",
+        "In",
+        "Ca",
+        "Co",
+        "Ge",
+        "Cr",
+        "Ev",
+        "Ad",
+        "Md",
+        "Gn",
+        "Di",
+        "Pa",
+        "Ab",
+        "Pr",
+        "Si"
+      ],
+      "operators": 19,
+      "maps": 572,
+      "checks": 973,
+      "complete": true
+    },
+    {
+      "included": [
+        "Tr"
+      ],
+      "selected": [
+        "Ob",
+        "Re",
+        "Me",
+        "As",
+        "Sy",
+        "In",
+        "Ca",
+        "Co",
+        "Ge",
+        "Cr",
+        "Ev",
+        "Ad",
+        "Md",
+        "Gn",
+        "Tr"
+      ],
+      "operators": 15,
+      "maps": 552,
+      "checks": 925,
+      "complete": false
+    },
+    {
+      "included": [
+        "Di",
+        "Tr"
+      ],
+      "selected": [
+        "Ob",
+        "Re",
+        "Me",
+        "As",
+        "Sy",
+        "In",
+        "Ca",
+        "Co",
+        "Ge",
+        "Cr",
+        "Ev",
+        "Ad",
+        "Md",
+        "Gn",
+        "Di",
+        "Tr"
+      ],
+      "operators": 16,
+      "maps": 570,
+      "checks": 952,
+      "complete": false
+    },
+    {
+      "included": [
+        "Pa",
+        "Tr"
+      ],
+      "selected": [
+        "Ob",
+        "Re",
+        "Me",
+        "As",
+        "Sy",
+        "In",
+        "Ca",
+        "Co",
+        "Ge",
+        "Cr",
+        "Ev",
+        "Ad",
+        "Md",
+        "Gn",
+        "Pa",
+        "Tr"
+      ],
+      "operators": 16,
+      "maps": 552,
+      "checks": 943,
+      "complete": false
+    },
+    {
+      "included": [
+        "Di",
+        "Pa",
+        "Tr"
+      ],
+      "selected": [
+        "Ob",
+        "Re",
+        "Me",
+        "As",
+        "Sy",
+        "In",
+        "Ca",
+        "Co",
+        "Ge",
+        "Cr",
+        "Ev",
+        "Ad",
+        "Md",
+        "Gn",
+        "Di",
+        "Pa",
+        "Tr"
+      ],
+      "operators": 17,
+      "maps": 570,
+      "checks": 970,
+      "complete": false
+    },
+    {
+      "included": [
+        "Ab",
+        "Tr"
+      ],
+      "selected": [
+        "Ob",
+        "Re",
+        "Me",
+        "As",
+        "Sy",
+        "In",
+        "Ca",
+        "Co",
+        "Ge",
+        "Cr",
+        "Ev",
+        "Ad",
+        "Md",
+        "Gn",
+        "Ab",
+        "Tr"
+      ],
+      "operators": 16,
+      "maps": 570,
+      "checks": 952,
+      "complete": false
+    },
+    {
+      "included": [
+        "Di",
+        "Ab",
+        "Tr"
+      ],
+      "selected": [
+        "Ob",
+        "Re",
+        "Me",
+        "As",
+        "Sy",
+        "In",
+        "Ca",
+        "Co",
+        "Ge",
+        "Cr",
+        "Ev",
+        "Ad",
+        "Md",
+        "Gn",
+        "Di",
+        "Ab",
+        "Tr"
+      ],
+      "operators": 17,
+      "maps": 570,
+      "checks": 970,
+      "complete": false
+    },
+    {
+      "included": [
+        "Pa",
+        "Ab",
+        "Tr"
+      ],
+      "selected": [
+        "Ob",
+        "Re",
+        "Me",
+        "As",
+        "Sy",
+        "In",
+        "Ca",
+        "Co",
+        "Ge",
+        "Cr",
+        "Ev",
+        "Ad",
+        "Md",
+        "Gn",
+        "Pa",
+        "Ab",
+        "Tr"
+      ],
+      "operators": 17,
+      "maps": 570,
+      "checks": 970,
+      "complete": false
+    },
+    {
+      "included": [
+        "Di",
+        "Pa",
+        "Ab",
+        "Tr"
+      ],
+      "selected": [
+        "Ob",
+        "Re",
+        "Me",
+        "As",
+        "Sy",
+        "In",
+        "Ca",
+        "Co",
+        "Ge",
+        "Cr",
+        "Ev",
+        "Ad",
+        "Md",
+        "Gn",
+        "Di",
+        "Pa",
+        "Ab",
+        "Tr"
+      ],
+      "operators": 18,
+      "maps": 570,
+      "checks": 988,
+      "complete": false
+    },
+    {
+      "included": [
+        "Pr",
+        "Tr"
+      ],
+      "selected": [
+        "Ob",
+        "Re",
+        "Me",
+        "As",
+        "Sy",
+        "In",
+        "Ca",
+        "Co",
+        "Ge",
+        "Cr",
+        "Ev",
+        "Ad",
+        "Md",
+        "Gn",
+        "Pr",
+        "Tr"
+      ],
+      "operators": 16,
+      "maps": 554,
+      "checks": 927,
+      "complete": false
+    },
+    {
+      "included": [
+        "Di",
+        "Pr",
+        "Tr"
+      ],
+      "selected": [
+        "Ob",
+        "Re",
+        "Me",
+        "As",
+        "Sy",
+        "In",
+        "Ca",
+        "Co",
+        "Ge",
+        "Cr",
+        "Ev",
+        "Ad",
+        "Md",
+        "Gn",
+        "Di",
+        "Pr",
+        "Tr"
+      ],
+      "operators": 17,
+      "maps": 572,
+      "checks": 954,
+      "complete": true
+    },
+    {
+      "included": [
+        "Pa",
+        "Pr",
+        "Tr"
+      ],
+      "selected": [
+        "Ob",
+        "Re",
+        "Me",
+        "As",
+        "Sy",
+        "In",
+        "Ca",
+        "Co",
+        "Ge",
+        "Cr",
+        "Ev",
+        "Ad",
+        "Md",
+        "Gn",
+        "Pa",
+        "Pr",
+        "Tr"
+      ],
+      "operators": 17,
+      "maps": 554,
+      "checks": 945,
+      "complete": false
+    },
+    {
+      "included": [
+        "Di",
+        "Pa",
+        "Pr",
+        "Tr"
+      ],
+      "selected": [
+        "Ob",
+        "Re",
+        "Me",
+        "As",
+        "Sy",
+        "In",
+        "Ca",
+        "Co",
+        "Ge",
+        "Cr",
+        "Ev",
+        "Ad",
+        "Md",
+        "Gn",
+        "Di",
+        "Pa",
+        "Pr",
+        "Tr"
+      ],
+      "operators": 18,
+      "maps": 572,
+      "checks": 972,
+      "complete": true
+    },
+    {
+      "included": [
+        "Ab",
+        "Pr",
+        "Tr"
+      ],
+      "selected": [
+        "Ob",
+        "Re",
+        "Me",
+        "As",
+        "Sy",
+        "In",
+        "Ca",
+        "Co",
+        "Ge",
+        "Cr",
+        "Ev",
+        "Ad",
+        "Md",
+        "Gn",
+        "Ab",
+        "Pr",
+        "Tr"
+      ],
+      "operators": 17,
+      "maps": 572,
+      "checks": 954,
+      "complete": true
+    },
+    {
+      "included": [
+        "Di",
+        "Ab",
+        "Pr",
+        "Tr"
+      ],
+      "selected": [
+        "Ob",
+        "Re",
+        "Me",
+        "As",
+        "Sy",
+        "In",
+        "Ca",
+        "Co",
+        "Ge",
+        "Cr",
+        "Ev",
+        "Ad",
+        "Md",
+        "Gn",
+        "Di",
+        "Ab",
+        "Pr",
+        "Tr"
+      ],
+      "operators": 18,
+      "maps": 572,
+      "checks": 972,
+      "complete": true
+    },
+    {
+      "included": [
+        "Pa",
+        "Ab",
+        "Pr",
+        "Tr"
+      ],
+      "selected": [
+        "Ob",
+        "Re",
+        "Me",
+        "As",
+        "Sy",
+        "In",
+        "Ca",
+        "Co",
+        "Ge",
+        "Cr",
+        "Ev",
+        "Ad",
+        "Md",
+        "Gn",
+        "Pa",
+        "Ab",
+        "Pr",
+        "Tr"
+      ],
+      "operators": 18,
+      "maps": 572,
+      "checks": 972,
+      "complete": true
+    },
+    {
+      "included": [
+        "Di",
+        "Pa",
+        "Ab",
+        "Pr",
+        "Tr"
+      ],
+      "selected": [
+        "Ob",
+        "Re",
+        "Me",
+        "As",
+        "Sy",
+        "In",
+        "Ca",
+        "Co",
+        "Ge",
+        "Cr",
+        "Ev",
+        "Ad",
+        "Md",
+        "Gn",
+        "Di",
+        "Pa",
+        "Ab",
+        "Pr",
+        "Tr"
+      ],
+      "operators": 19,
+      "maps": 572,
+      "checks": 990,
+      "complete": true
+    },
+    {
+      "included": [
+        "Si",
+        "Tr"
+      ],
+      "selected": [
+        "Ob",
+        "Re",
+        "Me",
+        "As",
+        "Sy",
+        "In",
+        "Ca",
+        "Co",
+        "Ge",
+        "Cr",
+        "Ev",
+        "Ad",
+        "Md",
+        "Gn",
+        "Si",
+        "Tr"
+      ],
+      "operators": 16,
+      "maps": 554,
+      "checks": 927,
+      "complete": false
+    },
+    {
+      "included": [
+        "Di",
+        "Si",
+        "Tr"
+      ],
+      "selected": [
+        "Ob",
+        "Re",
+        "Me",
+        "As",
+        "Sy",
+        "In",
+        "Ca",
+        "Co",
+        "Ge",
+        "Cr",
+        "Ev",
+        "Ad",
+        "Md",
+        "Gn",
+        "Di",
+        "Si",
+        "Tr"
+      ],
+      "operators": 17,
+      "maps": 572,
+      "checks": 954,
+      "complete": true
+    },
+    {
+      "included": [
+        "Pa",
+        "Si",
+        "Tr"
+      ],
+      "selected": [
+        "Ob",
+        "Re",
+        "Me",
+        "As",
+        "Sy",
+        "In",
+        "Ca",
+        "Co",
+        "Ge",
+        "Cr",
+        "Ev",
+        "Ad",
+        "Md",
+        "Gn",
+        "Pa",
+        "Si",
+        "Tr"
+      ],
+      "operators": 17,
+      "maps": 554,
+      "checks": 945,
+      "complete": false
+    },
+    {
+      "included": [
+        "Di",
+        "Pa",
+        "Si",
+        "Tr"
+      ],
+      "selected": [
+        "Ob",
+        "Re",
+        "Me",
+        "As",
+        "Sy",
+        "In",
+        "Ca",
+        "Co",
+        "Ge",
+        "Cr",
+        "Ev",
+        "Ad",
+        "Md",
+        "Gn",
+        "Di",
+        "Pa",
+        "Si",
+        "Tr"
+      ],
+      "operators": 18,
+      "maps": 572,
+      "checks": 972,
+      "complete": true
+    },
+    {
+      "included": [
+        "Ab",
+        "Si",
+        "Tr"
+      ],
+      "selected": [
+        "Ob",
+        "Re",
+        "Me",
+        "As",
+        "Sy",
+        "In",
+        "Ca",
+        "Co",
+        "Ge",
+        "Cr",
+        "Ev",
+        "Ad",
+        "Md",
+        "Gn",
+        "Ab",
+        "Si",
+        "Tr"
+      ],
+      "operators": 17,
+      "maps": 572,
+      "checks": 954,
+      "complete": true
+    },
+    {
+      "included": [
+        "Di",
+        "Ab",
+        "Si",
+        "Tr"
+      ],
+      "selected": [
+        "Ob",
+        "Re",
+        "Me",
+        "As",
+        "Sy",
+        "In",
+        "Ca",
+        "Co",
+        "Ge",
+        "Cr",
+        "Ev",
+        "Ad",
+        "Md",
+        "Gn",
+        "Di",
+        "Ab",
+        "Si",
+        "Tr"
+      ],
+      "operators": 18,
+      "maps": 572,
+      "checks": 972,
+      "complete": true
+    },
+    {
+      "included": [
+        "Pa",
+        "Ab",
+        "Si",
+        "Tr"
+      ],
+      "selected": [
+        "Ob",
+        "Re",
+        "Me",
+        "As",
+        "Sy",
+        "In",
+        "Ca",
+        "Co",
+        "Ge",
+        "Cr",
+        "Ev",
+        "Ad",
+        "Md",
+        "Gn",
+        "Pa",
+        "Ab",
+        "Si",
+        "Tr"
+      ],
+      "operators": 18,
+      "maps": 572,
+      "checks": 972,
+      "complete": true
+    },
+    {
+      "included": [
+        "Di",
+        "Pa",
+        "Ab",
+        "Si",
+        "Tr"
+      ],
+      "selected": [
+        "Ob",
+        "Re",
+        "Me",
+        "As",
+        "Sy",
+        "In",
+        "Ca",
+        "Co",
+        "Ge",
+        "Cr",
+        "Ev",
+        "Ad",
+        "Md",
+        "Gn",
+        "Di",
+        "Pa",
+        "Ab",
+        "Si",
+        "Tr"
+      ],
+      "operators": 19,
+      "maps": 572,
+      "checks": 990,
+      "complete": true
+    },
+    {
+      "included": [
+        "Pr",
+        "Si",
+        "Tr"
+      ],
+      "selected": [
+        "Ob",
+        "Re",
+        "Me",
+        "As",
+        "Sy",
+        "In",
+        "Ca",
+        "Co",
+        "Ge",
+        "Cr",
+        "Ev",
+        "Ad",
+        "Md",
+        "Gn",
+        "Pr",
+        "Si",
+        "Tr"
+      ],
+      "operators": 17,
+      "maps": 554,
+      "checks": 928,
+      "complete": false
+    },
+    {
+      "included": [
+        "Di",
+        "Pr",
+        "Si",
+        "Tr"
+      ],
+      "selected": [
+        "Ob",
+        "Re",
+        "Me",
+        "As",
+        "Sy",
+        "In",
+        "Ca",
+        "Co",
+        "Ge",
+        "Cr",
+        "Ev",
+        "Ad",
+        "Md",
+        "Gn",
+        "Di",
+        "Pr",
+        "Si",
+        "Tr"
+      ],
+      "operators": 18,
+      "maps": 572,
+      "checks": 955,
+      "complete": true
+    },
+    {
+      "included": [
+        "Pa",
+        "Pr",
+        "Si",
+        "Tr"
+      ],
+      "selected": [
+        "Ob",
+        "Re",
+        "Me",
+        "As",
+        "Sy",
+        "In",
+        "Ca",
+        "Co",
+        "Ge",
+        "Cr",
+        "Ev",
+        "Ad",
+        "Md",
+        "Gn",
+        "Pa",
+        "Pr",
+        "Si",
+        "Tr"
+      ],
+      "operators": 18,
+      "maps": 554,
+      "checks": 946,
+      "complete": false
+    },
+    {
+      "included": [
+        "Di",
+        "Pa",
+        "Pr",
+        "Si",
+        "Tr"
+      ],
+      "selected": [
+        "Ob",
+        "Re",
+        "Me",
+        "As",
+        "Sy",
+        "In",
+        "Ca",
+        "Co",
+        "Ge",
+        "Cr",
+        "Ev",
+        "Ad",
+        "Md",
+        "Gn",
+        "Di",
+        "Pa",
+        "Pr",
+        "Si",
+        "Tr"
+      ],
+      "operators": 19,
+      "maps": 572,
+      "checks": 973,
+      "complete": true
+    },
+    {
+      "included": [
+        "Ab",
+        "Pr",
+        "Si",
+        "Tr"
+      ],
+      "selected": [
+        "Ob",
+        "Re",
+        "Me",
+        "As",
+        "Sy",
+        "In",
+        "Ca",
+        "Co",
+        "Ge",
+        "Cr",
+        "Ev",
+        "Ad",
+        "Md",
+        "Gn",
+        "Ab",
+        "Pr",
+        "Si",
+        "Tr"
+      ],
+      "operators": 18,
+      "maps": 572,
+      "checks": 955,
+      "complete": true
+    },
+    {
+      "included": [
+        "Di",
+        "Ab",
+        "Pr",
+        "Si",
+        "Tr"
+      ],
+      "selected": [
+        "Ob",
+        "Re",
+        "Me",
+        "As",
+        "Sy",
+        "In",
+        "Ca",
+        "Co",
+        "Ge",
+        "Cr",
+        "Ev",
+        "Ad",
+        "Md",
+        "Gn",
+        "Di",
+        "Ab",
+        "Pr",
+        "Si",
+        "Tr"
+      ],
+      "operators": 19,
+      "maps": 572,
+      "checks": 973,
+      "complete": true
+    },
+    {
+      "included": [
+        "Pa",
+        "Ab",
+        "Pr",
+        "Si",
+        "Tr"
+      ],
+      "selected": [
+        "Ob",
+        "Re",
+        "Me",
+        "As",
+        "Sy",
+        "In",
+        "Ca",
+        "Co",
+        "Ge",
+        "Cr",
+        "Ev",
+        "Ad",
+        "Md",
+        "Gn",
+        "Pa",
+        "Ab",
+        "Pr",
+        "Si",
+        "Tr"
+      ],
+      "operators": 19,
+      "maps": 572,
+      "checks": 973,
+      "complete": true
+    },
+    {
+      "included": [
+        "Di",
+        "Pa",
+        "Ab",
+        "Pr",
+        "Si",
+        "Tr"
+      ],
+      "selected": [
+        "Ob",
+        "Re",
+        "Me",
+        "As",
+        "Sy",
+        "In",
+        "Ca",
+        "Co",
+        "Ge",
+        "Cr",
+        "Ev",
+        "Ad",
+        "Md",
+        "Gn",
+        "Di",
+        "Pa",
+        "Ab",
+        "Pr",
+        "Si",
+        "Tr"
+      ],
+      "operators": 20,
+      "maps": 572,
+      "checks": 991,
+      "complete": true
+    }
+  ]
+}

@@ -20,3 +20,6 @@ An operation can be partial, stochastic, or resource dependent. Composition is d
 4. Distinguish fixed object language, reusable macro library, new object-language primitive and change of meta-rule. No escape from the declared computational substrate is claimed.
 
 DreamCoder demonstrates learned abstractions and search policy in a specified program-synthesis system; it is relevant prior art, not validation of this candidate taxonomy. [Paper](https://doi.org/10.1145/3453483.3454080). Work with the existing [LOGOS](https://github.com/Noetfield-Systems/LOGOS) mathematical research and LIMEN experiments. Preserve the independent inquiry into biological discovery and information reception.
+## CA01 — implemented
+
+The advisor's later 20-symbol taxonomy is instantiated as a typed finite algebra with exact composition, equivalence, inversion, ablation, synthesis and certified macros. [Protocol, results and limitations](../experiments/CA01.md). Retain this earlier candidate catalog for comparison; the implemented proxies are not asserted to be fundamental faculties.

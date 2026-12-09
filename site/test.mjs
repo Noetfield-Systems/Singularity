@@ -10,3 +10,5 @@ for(const route of ['programs/detail/','cognitive-algebra/','genome/','observato
 
 for(const route of ['architecture/','lab/s008/'])await access('dist/'+route+'index.html');await access('dist/architecture-evidence.json');await access('dist/S008-results.json');
 
+
+await access('dist/cognitive-table/index.html');await access('dist/lab/ca01/index.html');await access('dist/cognitive-algebra.js');await access('dist/cognitive-algebra.mjs');const ca=JSON.parse(await readFile('dist/CA01-results.json','utf8'));assert.equal(ca.elements.length,20);assert.equal(ca.summary.typedMaps,190);const basis=JSON.parse(await readFile('dist/CA01-saturation.json','utf8'));assert.equal(basis.full.maps,572);assert.equal(basis.trials.length,64);
