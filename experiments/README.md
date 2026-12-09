@@ -39,6 +39,13 @@ Report protocol, code, data, cost, independent validation and negative outcomes.
 [S002 and HL02–HL05 methods, results and limitations](HORIZON-LAB.md) · [Executable source](horizon-lab.mjs) · [Raw outcomes](horizon-lab-results.json). Preserves S001, D01, S007 and the planned S003–S006 studies.
 
 
-## S004-P1 — Communication-bounded synergy (executed finite companion)
+[S008 — Access geometry in law transfer](S008-method.md) executed secondary analysis of public G09; original data and negative controls preserved.
 
-[Protocol and results](S004-P1.md) · [Source](s004-p1.mjs) · [Raw data](S004-P1-results.json). Exact 256-target repertoire enumeration across 12 observation/routing conditions and continuous S007 coordination-cost regimes. Does not replace full S004.
+
+## CA01 — Cognitive Algebra (executed)
+
+[Mathematical protocol and results](CA01.md) · [Engine](cognitive-algebra.mjs) · [Full raw data](CA01-results.json). 20 typed finite maps, exact semantic reach and ablation, inverse certificates, synthesis and macro registration. No universal cognition claim.
+
+
+## Horizon Validation
+[HV01–HV04](HORIZON-VALIDATION.md): 768 transfer and 576 navigation rows, 64 access conditions, 16 full-table controls. Retains negative transfer and acquisition overhead. [HV-R01](HV-R01-protocol.md) is a prospective independent study.

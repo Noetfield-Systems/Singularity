@@ -1,0 +1,18 @@
+name: Cross-project research evidence
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  replay:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Fetch pinned public evidence (read only)
+        run: curl --fail --silent --show-error --location 'https://raw.githubusercontent.com/Noetfield-Systems/LOGOS/253d7b98488be5c4976bbcaca222abc6fa0cd58a/experiments/G09-results.json' -o /tmp/logos-g09.json
+      - run: node experiments/S008-verify.mjs /tmp/logos-g09.json
+

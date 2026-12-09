@@ -15,4 +15,7 @@ assert(h.genesis.every(x=>x.fullEvidenceRecovered&&x.candidates.length===4));
 assert(h.rules[1].trainingCost<h.rules[1].baselineTrainingCost&&h.rules[1].shiftCost>h.rules[1].baselineShiftCost);
 console.log('PASS Horizon Lab exact reproduction, information bounds, convergence, lineage controls and negative transfer');
 
-const {synergy}=await import('./s004-p1.mjs');const s004p1=synergy();assert.deepEqual(s004p1,JSON.parse(await readFile(new URL('./S004-P1-results.json',import.meta.url),'utf8')));assert.equal(s004p1.rows.length,12);assert.deepEqual(s004p1.rows.filter(r=>r.architecture==='complementary').map(r=>r.reachable.length),[4,16,16,256]);assert.equal(s004p1.rows.find(r=>r.architecture==='complementary'&&r.communicationBits===2).synergy.length,248);assert(s004p1.rows.filter(r=>r.architecture==='uniform').every(r=>r.synergy.length===0));assert.equal(s004p1.regimes.length,6);console.log('PASS S004-P1 exact collective synergy and coordination regimes');
+await import('./CA01-test.mjs');
+
+
+const {study}=await import('./horizon-validation.mjs');const hv=study();assert.deepEqual(hv,JSON.parse(await readFile(new URL('./horizon-validation-results.json',import.meta.url),'utf8')));assert.equal(hv.rows.length,768);assert.equal(hv.nav.length,576);assert(hv.full.every(x=>x.recovered&&x.candidates.length===1&&x.candidates[0]===x.truth));assert(hv.training.every(x=>x.hidden===x.learned));assert.equal(hv.summary.find(x=>x.method==='learned-pair').byFamily.find(x=>x.family==='shift').exact,0);console.log('PASS Horizon Validation exact reproduction and full-information control');

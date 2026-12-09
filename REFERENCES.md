@@ -30,3 +30,10 @@ Sources establish the specific concepts described; they do not endorse the proje
 - Tanaka et al. (2019), [Recent advances in physical reservoir computing](https://doi.org/10.1016/j.neunet.2019.03.005). Alternative physical substrates.
 
 The historical singularity, planetary intelligence, Shannon, Tegmark, Lloyd, DreamCoder and SETI records were checked against available publisher or institutional listings when founding this corpus. Additional links are reading candidates; detailed source-by-source review remains part of the research.
+
+## Comparative foundations
+- [Blackwell (1953)](https://doi.org/10.1214/aoms/1177729032): decision-theoretic information order.
+- [Legg and Hutter (2007)](https://arxiv.org/abs/0712.3329): environment-relative intelligence.
+- [Chollet (2019)](https://arxiv.org/abs/1911.01547): skill-acquisition efficiency.
+- [Shojaee et al. (2025)](https://proceedings.mlr.press/v267/shojaee25a.html): scientific equation discovery.
+- [Structural realism](https://plato.stanford.edu/entries/structural-realism/) and [Panpsychism](https://plato.stanford.edu/entries/panpsychism/): different ontological commitments. These entries were checked at institutional, publisher or encyclopedia listing level, not exhaustively reviewed.

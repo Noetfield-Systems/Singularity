@@ -46,6 +46,43 @@
       "classification": "epistemic access",
       "status": "exact computational demonstrator; see current lab results",
       "limit": "No physical or cosmic inference"
+    },
+    {
+      "id": "O006",
+      "source": "https://github.com/Noetfield-Systems/LOGOS/blob/253d7b98488be5c4976bbcaca222abc6fa0cd58a/experiments/G09-results.json",
+      "published_year": 2026,
+      "claim": "Diagnostic observation can change law-transfer classification under a bounded synthetic protocol",
+      "classification": "secondary computational demonstration",
+      "status": "S008 executed; replay linked",
+      "limit": "No independent data, no physical or cosmic inference"
+    },
+    {
+      "id": "HV-E01",
+      "source": "https://proceedings.mlr.press/v267/shojaee25a.html",
+      "published_year": 2025,
+      "claim": "Benchmark for scientific equation discovery with language models",
+      "classification": "discovery evaluation",
+      "status": "publisher proceedings listing checked; not replicated here",
+      "limit": "Benchmark scope, not evidence of fundamental intelligence"
+    },
+    {
+      "id": "HV-E02",
+      "source": "https://deepmind.google/blog/alphaevolve-a-gemini-powered-coding-agent-for-designing-advanced-algorithms/",
+      "published_year": 2025,
+      "event_date": "2025-05-14",
+      "claim": "Evaluator-guided evolutionary algorithm search",
+      "classification": "algorithm discovery",
+      "status": "developer announcement checked; not independent replication",
+      "limit": "Does not establish autonomous genesis or unbounded improvement"
+    },
+    {
+      "id": "HV-E03",
+      "source": "https://github.com/Noetfield-Systems/Singularity/blob/main/experiments/HORIZON-VALIDATION.md",
+      "published_year": 2026,
+      "claim": "Feature transfer and acquisition overhead in finite Boolean tasks",
+      "classification": "instrument evolution pilot",
+      "status": "executed exploratory deterministic model",
+      "limit": "Not matched compute or external replication"
     }
   ]
 }
