@@ -23,3 +23,5 @@ See the [dated founding paper](publications/P001-beyond-the-singularity.md), [se
 | External contributions | Chosen public byline, linked issue or PR and revision | Record actual authorship and review; do not invent attribution |
 
 The public byline remains Project Founder unless another public attribution is explicitly authorized. Repository ownership is not individual authorship. CI reproduction does not constitute independent scientific peer review. No private LIMEN experiments are imported.
+
+PR #7 introduced the cognitive horizons, cognitive algebra, computational genome and observatory programs, with S007 (648 configurations of a stipulated probability model). Preserve original contribution and commit attribution; this is an exact model, not measured performance of trained agents or independently replicated science. See [PR #7](https://github.com/Noetfield-Systems/Singularity/pull/7).

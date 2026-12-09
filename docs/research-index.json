@@ -87,6 +87,12 @@
       "source": "experiments/D01/horizon.mjs",
       "data": "experiments/D01/results.json",
       "protocol": "experiments/D01/README.md"
+    },
+    {
+      "id": "S007",
+      "status": "executed-exact-model",
+      "source": "experiments/s007.mjs",
+      "data": "experiments/S007-results.json"
     }
   ],
   "dimensions": [
@@ -129,6 +135,24 @@
         "08",
         "10"
       ]
+    }
+  ],
+  "programs": [
+    {
+      "id": "horizons",
+      "file": "research-programs/horizons.md"
+    },
+    {
+      "id": "cognitive-algebra",
+      "file": "research-programs/cognitive-algebra.md"
+    },
+    {
+      "id": "genome",
+      "file": "research-programs/genome.md"
+    },
+    {
+      "id": "observatory",
+      "file": "research-programs/observatory.md"
     }
   ]
 }

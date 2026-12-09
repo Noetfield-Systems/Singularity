@@ -59,6 +59,10 @@ These are different axes, not a compulsory sequence. Planetary integration does 
 
 [Ontology, Epistemology, Intelligence Genesis and Experimental Science](docs/research-dimensions.md) organize ten directions. [Research provenance](PROVENANCE.md) · [P003: Creation, access and cognitive reach](publications/P003-creation-access-and-reach.md).
 
+## Research programs and Observatory
+
+[Research programs](research-programs/README.md) · [Cognitive horizons](research-programs/horizons.md) · [Cognitive algebra](research-programs/cognitive-algebra.md) · [Computational genome](research-programs/genome.md) · [Frontier Observatory](research-programs/observatory.md)
+
 ## Start here
 
 - [Founding essay](MANIFESTO.md) — the intellectual premise.
@@ -80,13 +84,13 @@ This is not a declaration that a technological singularity has occurred, a count
 
 Philosophical exploration is welcome. Empirical findings, mathematical deductions, analogies and hypotheses retain distinct meanings. Negative results belong in the research record.
 
-**Status:** founding research corpus, December 2026. Two deterministic finite demonstrations are implemented and executed; the wider experimental program remains proposed. No technological singularity, cosmic intelligence, or ontological theory is claimed to have been established.
+**Status:** founding research corpus, December 2026. Three deterministic finite demonstrations are implemented and executed; the wider experimental program remains proposed. No technological singularity, cosmic intelligence, or ontological theory is claimed to have been established.
 
 
 ## Founder-originated research and related projects
 [Provenance](PROVENANCE.md) · [P002: the Ocean of Information and epistemic access](publications/P002-ocean-and-access.md). [LOGOS](https://github.com/Noetfield-Systems/LOGOS) develops mathematical law discovery, frequency, recurrence, generative signatures and algorithms; Singularity studies intelligence transitions and their wider horizons. Existing studies and conjectures are preserved, with shared methods referenced rather than duplicated.
 
 
-## Reproduce both demonstrations
+## Reproduce the three demonstrations
 
 Run `node experiments/test.mjs` (Node.js 20+). [D01](experiments/D01/README.md) adds 108 exact task outcomes; S001 remains unchanged. [Research method](METHOD.md). Independent external replication is not claimed.

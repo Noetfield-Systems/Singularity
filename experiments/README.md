@@ -29,3 +29,7 @@ Report protocol, code, data, cost, independent validation and negative outcomes.
 ## D01 — Representation-bounded reachability (executed)
 
 [D01 protocol, source and raw results](D01/README.md): nine conditions × twelve tasks. A stipulated square primitive changes reach under a fixed encoded-expression size bound. Replacing the identity primitive produces losses as well as gains. No matched runtime or energy result is claimed. No S002–S006 protocol is replaced. Run `node tests/reproduce.mjs` for exact reproduction.
+
+## S007 — Cognitive diversity and correlated failure (executed exact model)
+
+648 configurations of a stipulated three-agent probability model. Independent and shared-threshold dependence, three task mixtures, four diversity costs, 27 ordered team allocations. See [interpretation](../research-programs/horizons.md), [code](s007.mjs) and [raw results](S007-results.json). No trained agents; no empirical performance claim. Run `node experiments/s007.mjs`.
