@@ -1,0 +1,79 @@
+{
+  "title": "Beyond the Singularity",
+  "version": "0.2.0",
+  "repository": "https://github.com/Noetfield-Systems/Singularity",
+  "registration": {
+    "doi": null,
+    "osf": null,
+    "status": "prepared-not-registered"
+  },
+  "research": [
+    {
+      "id": "01",
+      "title": "Singularity",
+      "file": "research/01-singularity.md",
+      "theme": "Foundations"
+    },
+    {
+      "id": "02",
+      "title": "Ocean of Information",
+      "file": "research/02-information-ocean.md",
+      "theme": "Ontology"
+    },
+    {
+      "id": "03",
+      "title": "Origins and scales of intelligence",
+      "file": "research/03-origins-and-scales.md",
+      "theme": "Foundations"
+    },
+    {
+      "id": "04",
+      "title": "Mathematical reality",
+      "file": "research/04-mathematical-reality.md",
+      "theme": "Mathematics"
+    },
+    {
+      "id": "05",
+      "title": "Consciousness and reception",
+      "file": "research/05-consciousness-and-reception.md",
+      "theme": "Consciousness"
+    },
+    {
+      "id": "06",
+      "title": "Computational genesis",
+      "file": "research/06-computational-genesis.md",
+      "theme": "Genesis"
+    },
+    {
+      "id": "07",
+      "title": "Recursive discovery",
+      "file": "research/07-recursive-discovery.md",
+      "theme": "Computation"
+    },
+    {
+      "id": "08",
+      "title": "Alternative architectures",
+      "file": "research/08-alternative-architectures.md",
+      "theme": "Computation"
+    },
+    {
+      "id": "09",
+      "title": "Planetary and cosmic horizons",
+      "file": "research/09-planetary-and-cosmic.md",
+      "theme": "Cosmos"
+    }
+  ],
+  "experiments": [
+    {
+      "id": "S001",
+      "status": "executed",
+      "source": "experiments/s001.mjs",
+      "data": "experiments/s001-results.json"
+    },
+    {
+      "id": "S002",
+      "status": "prospective-draft",
+      "protocol": "experiments/S002-protocol.md"
+    }
+  ]
+}

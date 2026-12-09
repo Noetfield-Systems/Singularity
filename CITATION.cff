@@ -1,10 +1,18 @@
 cff-version: 1.2.0
-message: "If referring to this evolving research corpus, cite the repository and exact commit or experiment."
-title: "Singularity: Beyond the Singularity"
-type: software
+message: "Please cite the specific release or commit used. Cite individual sources for their original findings."
+title: "Beyond the Singularity: The Ocean of Information and Cognitive Evolution"
 authors:
-  - name: "Noetfield Systems"
-version: "0.1.0"
-date-released: 2026-12-08
+  - name: "Singularity contributors"
+type: software
+version: "0.2.0"
+date-released: "2026-12-08"
 repository-code: "https://github.com/Noetfield-Systems/Singularity"
-abstract: "An interdisciplinary research corpus about intelligence genesis, mathematical reality, the Ocean of Information hypothesis, recursive discovery and epistemic horizons."
+url: "https://github.com/Noetfield-Systems/Singularity"
+abstract: "An open interdisciplinary research corpus examining technological singularity, the Ocean of Information conjecture, mathematical reality, origins of intelligence, recursive discovery and planetary and cosmic horizons. Includes reproducible synthetic experiments; ontological proposals remain open hypotheses."
+keywords:
+  - technological singularity
+  - philosophy of information
+  - mathematical reality
+  - intelligence origins
+  - algorithmic discovery
+  - open research

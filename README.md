@@ -32,6 +32,10 @@ These are different axes, not a compulsory sequence. Planetary integration does 
 
 **The founding conjecture:** a technological singularity, if it occurs, may be a local threshold in the development of intelligence, not the ultimate origin or limit of intelligence itself. The Ocean of Information hypothesis asks whether a deeper mathematical/informational reality already contains the possibility of structures that emerging intelligences progressively discover. Its stronger interpretation asks whether that reality is itself intelligent.
 
+![Beyond the Singularity research horizon](assets/horizon.svg)
+
+[Visit the research portal](https://beyond-the-singularity.vercel.app/) · [Research portal source](site/) · [How to cite](CITATION.cff) · [Versioned release v0.2.0](https://github.com/Noetfield-Systems/Singularity/releases/tag/v0.2.0) · [Registry plan](docs/registration.md) · [Public discussions](https://github.com/Noetfield-Systems/Singularity/issues)
+
 ## Research map
 
 | Area | Starting question |
@@ -47,6 +51,10 @@ These are different axes, not a compulsory sequence. Planetary integration does 
 | [Planetary and cosmic horizons](research/09-planetary-and-cosmic.md) | What could exist beyond a planetary intelligence? |
 | [Human–agent dynamics](research/10-human-agent-dynamics.md) | How do selection, relationships and delegation shape evolving environments? |
 
+## Publications and debate
+
+[Position paper P001](publications/P001-beyond-the-singularity.md) · [Interview analysis D001](publications/D001-altman-a16z.md) · [Forecast register](publications/forecasts.md) · [Editorial method](publications/EDITORIAL.md)
+
 ## Start here
 
 - [Founding essay](MANIFESTO.md) — the intellectual premise.
@@ -58,6 +66,10 @@ These are different axes, not a compulsory sequence. Planetary integration does 
 - [Contributing](CONTRIBUTING.md) — propose ideas, criticism, replications and new mathematical models.
 - [Research discussions](https://github.com/Noetfield-Systems/Singularity/issues) — open questions and collaboration.
 
+## Open research and participation
+
+Original code: MIT. Original research writing and figures: CC BY 4.0. See [software license](LICENSE) and [content license](LICENSE-CONTENT.md). The living record uses one canonical main branch and focused contribution branches. [Governance](GOVERNANCE.md), [agent collaboration](AGENTS.md), [argument ledger](docs/argument-ledger.md), and [community and publication strategy](docs/community.md) describe the working model.
+
 ## What this project is not
 
 This is not a declaration that a technological singularity has occurred, a countdown to AGI, a claim that cosmic intelligence has been measured, or an assertion that any current AI is conscious. It is not a commercial product or a wrapper around an existing foundation model.
@@ -66,13 +78,11 @@ Philosophical exploration is welcome. Empirical findings, mathematical deduction
 
 **Status:** founding research corpus, December 2026. Two deterministic finite demonstrations are implemented and executed; the wider experimental program remains proposed. No technological singularity, cosmic intelligence, or ontological theory is claimed to have been established.
 
-## Reproduce the research
 
-The existing [S001 experiment](experiments/README.md) distinguishes access from computation. [D01 — A changing mathematical horizon](experiments/D01/README.md) independently compares exact polynomial reach under changed primitive sets and encoded-size bounds. It records all 108 outcomes, including gained and lost capabilities. Both are finite mathematical demonstrations, not evidence of cosmic intelligence.
+## Founder-originated research and related projects
+[Provenance](PROVENANCE.md) · [P002: the Ocean of Information and epistemic access](publications/P002-ocean-and-access.md). [LOGOS](https://github.com/Noetfield-Systems/LOGOS) develops mathematical law discovery, frequency, recurrence, generative signatures and algorithms; Singularity studies intelligence transitions and their wider horizons. Existing studies and conjectures are preserved, with shared methods referenced rather than duplicated.
 
-```sh
-node experiments/test.mjs
-node tests/reproduce.mjs
-```
 
-Node.js 20+; no dependencies or model APIs. [Research method](METHOD.md) · [Code of conduct](CODE_OF_CONDUCT.md) · [Citation](CITATION.cff) · [Changelog](CHANGELOG.md).
+## Reproduce both demonstrations
+
+Run `node experiments/test.mjs` (Node.js 20+). [D01](experiments/D01/README.md) adds 108 exact task outcomes; S001 remains unchanged. [Research method](METHOD.md). Independent external replication is not claimed.

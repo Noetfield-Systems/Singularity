@@ -18,3 +18,7 @@ Status vocabulary: established mathematical result; documented empirical result;
 | H12 | State-dependent observation can alter the structures available for discovery. | Operational | Compare access and representation under defined observation channels. |
 
 H01–H04 do not imply H06–H10. Conversely, H06–H10 do not guarantee a particular architecture. Retain combinations and competing explanations. A hypothesis may be revised without erasing its earlier formulation.
+
+## Additional distinctions
+H08a: intelligence may be fundamental; H08b: subjective experience may be fundamental. These are independent ontological conjectures, not mutually entailing. H12 concerns epistemic access under observation protocols; distinguish it from H07 (physical ontology). See [P002](publications/P002-ocean-and-access.md).
+

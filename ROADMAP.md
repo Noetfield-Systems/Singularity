@@ -14,4 +14,5 @@ Run parallel investigations rather than converge on a single architecture.
 | Planetary/cosmic scale | Distributed cognition, physical limits, astrobiological hypotheses. |
 
 Initial release: founding corpus and exact finite-world demonstration S001. Further experiments are proposed, not completed. Maintain a versioned claim ledger, source provenance, code and raw results. Do not publish private research artifacts, personal information or internal organizational records without explicit authorization.
-D01 is an additional, completed finite demonstrator of representation-dependent reach; the existing proposed experiments retain their identifiers and scope. [Human–agent dynamics](research/10-human-agent-dynamics.md) extends the interdisciplinary work without replacing the independent ontology questions.
+
+D01 is an additional completed finite demonstrator of representation-dependent reach; S002–S006 retain their identifiers and scope. [Human–agent dynamics](research/10-human-agent-dynamics.md) extends the interdisciplinary work without replacing ontology.

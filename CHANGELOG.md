@@ -6,7 +6,15 @@
 - Added public contribution and correction templates.
 - Preserved the initial distinction between technological singularity and the Ocean of Information hypothesis. No private datasets or personal identifiers imported.
 
-## Complementary research increment
-- D01: exact polynomial normal-form reachability, 108 task outcomes and reproduction script.
-- Added human–agent dynamics, research method, citation metadata and community conduct.
-- Preserved S001 and all existing research files and experiment identifiers.
+## 0.2 — Open research infrastructure (2026-12-08)
+- Added explicit code/content licensing, citation metadata and registry preparation.
+- Added human/agent governance, contribution templates, an argument ledger and a prospective S002 protocol.
+- Added research portal, original diagrams and machine-readable research index.
+- Prepared versioned release workflow. External DOI and OSF registration are not claimed.
+
+
+## December 2026 research continuation (unreleased)
+Added provenance and P002 on ocean interpretations and epistemic access; retained P001 and earlier conjectures. Added portal routes for P002 and provenance, and explicit cross-reference to LOGOS. No new DOI, release tag or external registry submission claimed.
+
+## Integrated research increment
+- PR #5: D01, 108 exact task outcomes, research method, human–agent dynamics. Preserve existing publications, licenses and portal. Original contributor commits retained.

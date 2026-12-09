@@ -1,0 +1,41 @@
+name: Portal browser and signed-out verification
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  browser:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node site/build.mjs
+      - run: npm install --no-save --package-lock=false playwright@1.56.1
+      - run: npx playwright install chromium --with-deps
+      - run: node site/browser-test.mjs
+      - name: Public smoke without login
+        run: |
+          set -eu
+          base=https://beyond-the-singularity.vercel.app
+          for path in / /research/ /hypotheses/ /lab/ /arguments/ /registration/ /community/ /publications/p002/ /provenance/ /assets/horizon.svg /research-index.json /CITATION.cff; do
+            code=$(curl -L --retry 2 --max-time 25 -sS -o /tmp/singularity-response -w '%{http_code}' "$base$path")
+            echo "$code $path"
+            test "$code" = 200
+          done
+          curl -fsS "$base/" -o /tmp/singularity-home
+          grep -q 'Beyond the' /tmp/singularity-home
+          echo "PASS signed-out public routes and content"
+      - name: Public browser journeys
+        env:
+          TEST_PUBLIC_URL: https://beyond-the-singularity.vercel.app
+        run: node site/browser-test.mjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: portal-screenshots
+          path: browser-artifacts
+
