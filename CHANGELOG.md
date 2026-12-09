@@ -27,3 +27,6 @@ Added four research dimensions, contributor ledger, P003 and public D01 raw resu
 
 ## 0.4.0 — Integrated research release
 - Combines the preceding contribution histories, D01, ten directions and P003. Prior tags remain unchanged.
+
+## 0.5.0 — Scientific advancement
+Adds probabilistic horizons, ontology atlas, HV01–HV04, P004, cross-language scoring, corrected controls, claim provenance, explorer and citation consistency. Preserves S008, CA01, prior publications, results and licenses. External peer review and DOI remain unverified.

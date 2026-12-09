@@ -109,3 +109,6 @@ Run `node experiments/test.mjs` (Node.js 20+). [D01](experiments/D01/README.md) 
 ## Cognitive Periodic Table
 
 [Interactive Cognitive Algebra](https://beyond-the-singularity.vercel.app/cognitive-table/) · [CA01 exact mathematical study](experiments/CA01.md) · [source](experiments/cognitive-algebra.mjs) · [raw results](experiments/CA01-results.json).
+
+## Scientific advancement v0.5
+[Horizon theory](docs/horizon-theory.md) · [Ontology atlas](docs/ontology-atlas.md) · [P004 research note](publications/P004-horizons-and-transfer.md) · [Validation experiments](experiments/HORIZON-VALIDATION.md) · [HV-R01 prospective protocol](experiments/HV-R01-protocol.md). Run `node experiments/test.mjs` and `python3 experiments/verify-horizon.py`. All historical outcomes remain.

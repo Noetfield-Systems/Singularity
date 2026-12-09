@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "recordDate": "2026-12-08",
   "attribution": "Public project founder, Noetfield Systems; AI-assisted development",
   "claims": [
@@ -22,6 +22,120 @@
       "source": "README.md",
       "development": "publications/P001-beyond-the-singularity.md",
       "publicAnchor": "https://github.com/Noetfield-Systems/Singularity/blob/fe0600513db6816d84efdeb913544b05ee34e78b/README.md"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "OOI-01",
+      "label": "Ocean of Information",
+      "kind": "Founder conjecture",
+      "file": "publications/P002-ocean-and-access.md"
+    },
+    {
+      "id": "ST-01",
+      "label": "Singularity as an epistemic transition",
+      "kind": "Founder conjecture",
+      "file": "publications/P001-beyond-the-singularity.md"
+    },
+    {
+      "id": "HT-01",
+      "label": "Resource-bounded cognitive horizons",
+      "kind": "Subsequent formalism",
+      "file": "docs/horizon-theory.md"
+    },
+    {
+      "id": "OA-01",
+      "label": "Ontological alternatives",
+      "kind": "Philosophical inquiry",
+      "file": "docs/ontology-atlas.md"
+    },
+    {
+      "id": "HV01",
+      "label": "Feature transfer and acquisition",
+      "kind": "Exploratory model",
+      "file": "experiments/HORIZON-VALIDATION.md"
+    },
+    {
+      "id": "HV02",
+      "label": "Finite navigation",
+      "kind": "Exploratory model",
+      "file": "experiments/HORIZON-VALIDATION.md"
+    },
+    {
+      "id": "HV03",
+      "label": "Observation and inference",
+      "kind": "Finite control",
+      "file": "experiments/HORIZON-VALIDATION.md"
+    },
+    {
+      "id": "HV04",
+      "label": "Full evidence recovery",
+      "kind": "Corrective control",
+      "file": "experiments/HORIZON-VALIDATION.md"
+    },
+    {
+      "id": "P004",
+      "label": "Cognitive horizons and transfer",
+      "kind": "Open-review research note",
+      "file": "publications/P004-horizons-and-transfer.md"
+    },
+    {
+      "id": "HV-R01",
+      "label": "Independent dynamical discovery",
+      "kind": "Prospective draft",
+      "file": "experiments/HV-R01-protocol.md"
+    }
+  ],
+  "edges": [
+    {
+      "from": "OOI-01",
+      "to": "OA-01",
+      "relation": "explored by"
+    },
+    {
+      "from": "ST-01",
+      "to": "HT-01",
+      "relation": "operational extension"
+    },
+    {
+      "from": "HT-01",
+      "to": "HV01",
+      "relation": "illustrated by"
+    },
+    {
+      "from": "HT-01",
+      "to": "HV02",
+      "relation": "illustrated by"
+    },
+    {
+      "from": "HT-01",
+      "to": "HV03",
+      "relation": "information control"
+    },
+    {
+      "from": "HV01",
+      "to": "P004",
+      "relation": "reported in"
+    },
+    {
+      "from": "HV02",
+      "to": "P004",
+      "relation": "reported in"
+    },
+    {
+      "from": "HV03",
+      "to": "P004",
+      "relation": "reported in"
+    },
+    {
+      "from": "HV04",
+      "to": "P004",
+      "relation": "corrective control"
+    },
+    {
+      "from": "P004",
+      "to": "HV-R01",
+      "relation": "motivates"
     }
   ]
 }
