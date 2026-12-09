@@ -41,5 +41,11 @@ Report protocol, code, data, cost, independent validation and negative outcomes.
 
 [S008 — Access geometry in law transfer](S008-method.md) executed secondary analysis of public G09; original data and negative controls preserved.
 
+
+## CA01 — Cognitive Algebra (executed)
+
+[Mathematical protocol and results](CA01.md) · [Engine](cognitive-algebra.mjs) · [Full raw data](CA01-results.json). 20 typed finite maps, exact semantic reach and ablation, inverse certificates, synthesis and macro registration. No universal cognition claim.
+
+
 ## Horizon Validation
 [HV01–HV04](HORIZON-VALIDATION.md): 768 transfer and 576 navigation rows, 64 access conditions, 16 full-table controls. Retains negative transfer and acquisition overhead. [HV-R01](HV-R01-protocol.md) is a prospective independent study.

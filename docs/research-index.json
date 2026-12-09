@@ -134,6 +134,14 @@
       "source": "experiments/S008-access-transfer.mjs",
       "data": "experiments/S008-results.json",
       "protocol": "experiments/S008-method.md"
+    },
+    {
+      "id": "CA01",
+      "status": "executed-exact-finite-algebra",
+      "source": "experiments/cognitive-algebra.mjs",
+      "data": "experiments/CA01-results.json",
+      "protocol": "experiments/CA01.md",
+      "explorer": "/cognitive-table/"
     }
   ],
   "dimensions": [

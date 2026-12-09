@@ -1,0 +1,2057 @@
+{
+  "version": "1.0.0",
+  "scope": "Exact finite typed transformation system; supplied operational definitions, not universal cognitive primitives.",
+  "sizes": {
+    "World": 8,
+    "Observation": 4,
+    "Bit": 2,
+    "Memory": 4,
+    "Symbol": 2,
+    "Model": 16,
+    "Query": 64,
+    "Intervention": 8,
+    "ModelPair": 256,
+    "Genome": 4,
+    "Learner": 64
+  },
+  "elements": [
+    {
+      "id": "Ob",
+      "name": "Observation",
+      "family": "Perception",
+      "from": "World",
+      "to": "Observation",
+      "description": "Read the two low bits; the third bit remains hidden.",
+      "table": [
+        0,
+        1,
+        2,
+        3,
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "Di",
+      "name": "Distinction",
+      "family": "Perception",
+      "from": "Observation",
+      "to": "Bit",
+      "description": "Return whether the two observed bits differ.",
+      "table": [
+        0,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "id": "Re",
+      "name": "Relation",
+      "family": "Perception",
+      "from": "Observation",
+      "to": "Observation",
+      "description": "Encode the first bit and the XOR relation between both bits.",
+      "table": [
+        0,
+        3,
+        2,
+        1
+      ]
+    },
+    {
+      "id": "Pa",
+      "name": "Pattern",
+      "family": "Perception",
+      "from": "Observation",
+      "to": "Bit",
+      "description": "Detect the joint presence of both observed bits.",
+      "table": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "Me",
+      "name": "Memory",
+      "family": "Representation",
+      "from": "Observation",
+      "to": "Memory",
+      "description": "Write the observed pair into a finite memory record.",
+      "table": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "As",
+      "name": "Association",
+      "family": "Representation",
+      "from": "Memory",
+      "to": "Observation",
+      "description": "Retrieve the stored pair with its cues exchanged.",
+      "table": [
+        0,
+        2,
+        1,
+        3
+      ]
+    },
+    {
+      "id": "Ab",
+      "name": "Abstraction",
+      "family": "Representation",
+      "from": "Observation",
+      "to": "Bit",
+      "description": "Project onto the first observed bit; discard the second.",
+      "table": [
+        0,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "Sy",
+      "name": "Symbolization",
+      "family": "Representation",
+      "from": "Bit",
+      "to": "Symbol",
+      "description": "Encode false and true as distinct symbols.",
+      "table": [
+        1,
+        0
+      ]
+    },
+    {
+      "id": "Pr",
+      "name": "Prediction",
+      "family": "Inference",
+      "from": "Query",
+      "to": "Bit",
+      "description": "Predict an output from a supplied truth-table model and input.",
+      "table": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "In",
+      "name": "Inference",
+      "family": "Inference",
+      "from": "Observation",
+      "to": "Bit",
+      "description": "Apply the finite disjunction inference rule.",
+      "table": [
+        0,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "Ca",
+      "name": "Causation",
+      "family": "Inference",
+      "from": "Intervention",
+      "to": "Bit",
+      "description": "Evaluate Y=X XOR U after an explicit do(X=a); input encodes U, old X, and a.",
+      "table": [
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "id": "Si",
+      "name": "Simulation",
+      "family": "Inference",
+      "from": "Query",
+      "to": "Bit",
+      "description": "Evaluate a single deterministic transition of the supplied model.",
+      "table": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "Co",
+      "name": "Composition",
+      "family": "Discovery",
+      "from": "ModelPair",
+      "to": "Model",
+      "description": "Combine two four-entry Boolean models pointwise with AND.",
+      "table": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        2,
+        2,
+        0,
+        0,
+        2,
+        2,
+        0,
+        0,
+        2,
+        2,
+        0,
+        0,
+        2,
+        2,
+        0,
+        1,
+        2,
+        3,
+        0,
+        1,
+        2,
+        3,
+        0,
+        1,
+        2,
+        3,
+        0,
+        1,
+        2,
+        3,
+        0,
+        0,
+        0,
+        0,
+        4,
+        4,
+        4,
+        4,
+        0,
+        0,
+        0,
+        0,
+        4,
+        4,
+        4,
+        4,
+        0,
+        1,
+        0,
+        1,
+        4,
+        5,
+        4,
+        5,
+        0,
+        1,
+        0,
+        1,
+        4,
+        5,
+        4,
+        5,
+        0,
+        0,
+        2,
+        2,
+        4,
+        4,
+        6,
+        6,
+        0,
+        0,
+        2,
+        2,
+        4,
+        4,
+        6,
+        6,
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        8,
+        9,
+        8,
+        9,
+        8,
+        9,
+        8,
+        9,
+        0,
+        0,
+        2,
+        2,
+        0,
+        0,
+        2,
+        2,
+        8,
+        8,
+        10,
+        10,
+        8,
+        8,
+        10,
+        10,
+        0,
+        1,
+        2,
+        3,
+        0,
+        1,
+        2,
+        3,
+        8,
+        9,
+        10,
+        11,
+        8,
+        9,
+        10,
+        11,
+        0,
+        0,
+        0,
+        0,
+        4,
+        4,
+        4,
+        4,
+        8,
+        8,
+        8,
+        8,
+        12,
+        12,
+        12,
+        12,
+        0,
+        1,
+        0,
+        1,
+        4,
+        5,
+        4,
+        5,
+        8,
+        9,
+        8,
+        9,
+        12,
+        13,
+        12,
+        13,
+        0,
+        0,
+        2,
+        2,
+        4,
+        4,
+        6,
+        6,
+        8,
+        8,
+        10,
+        10,
+        12,
+        12,
+        14,
+        14,
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ]
+    },
+    {
+      "id": "Tr",
+      "name": "Transformation",
+      "family": "Discovery",
+      "from": "Observation",
+      "to": "Observation",
+      "description": "Exchange the two observed coordinates.",
+      "table": [
+        0,
+        2,
+        1,
+        3
+      ]
+    },
+    {
+      "id": "Ge",
+      "name": "Generalization",
+      "family": "Discovery",
+      "from": "Memory",
+      "to": "Model",
+      "description": "Choose the first affine model consistent with endpoint labels 00 and 11.",
+      "table": [
+        0,
+        3,
+        10,
+        9
+      ]
+    },
+    {
+      "id": "Cr",
+      "name": "Creation",
+      "family": "Discovery",
+      "from": "Genome",
+      "to": "Model",
+      "description": "Instantiate a Boolean model from a declared four-template genotype.",
+      "table": [
+        0,
+        6,
+        8,
+        14
+      ]
+    },
+    {
+      "id": "Ev",
+      "name": "Evaluation",
+      "family": "Evolution",
+      "from": "Model",
+      "to": "Bit",
+      "description": "Check the complete truth table against the fixed XOR target.",
+      "table": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "Ad",
+      "name": "Adaptation",
+      "family": "Evolution",
+      "from": "Model",
+      "to": "Model",
+      "description": "Correct the first differing truth-table entry against the fixed target 6.",
+      "table": [
+        2,
+        0,
+        6,
+        2,
+        6,
+        4,
+        6,
+        6,
+        10,
+        8,
+        14,
+        10,
+        14,
+        12,
+        6,
+        14
+      ]
+    },
+    {
+      "id": "Md",
+      "name": "Meta-discovery",
+      "family": "Evolution",
+      "from": "Model",
+      "to": "Genome",
+      "description": "Select the closest template by Hamming distance with fixed tie-breaking.",
+      "table": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        3,
+        3
+      ]
+    },
+    {
+      "id": "Gn",
+      "name": "Genesis",
+      "family": "Evolution",
+      "from": "Genome",
+      "to": "Learner",
+      "description": "Instantiate a learner record containing genotype and initial model.",
+      "table": [
+        0,
+        22,
+        40,
+        62
+      ]
+    }
+  ],
+  "ablation": [
+    {
+      "id": "Ob",
+      "from": "World",
+      "to": "Observation",
+      "table": [
+        0,
+        1,
+        2,
+        3,
+        0,
+        1,
+        2,
+        3
+      ],
+      "replacement": null,
+      "replacementCost": null,
+      "alternativeChecks": 0,
+      "invertible": false,
+      "inverseTable": null,
+      "generatedInverse": null
+    },
+    {
+      "id": "Di",
+      "from": "Observation",
+      "to": "Bit",
+      "table": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "replacement": [
+        "Re",
+        "Tr",
+        "Ab"
+      ],
+      "replacementCost": 3,
+      "alternativeChecks": 68,
+      "invertible": false,
+      "inverseTable": null,
+      "generatedInverse": null
+    },
+    {
+      "id": "Re",
+      "from": "Observation",
+      "to": "Observation",
+      "table": [
+        0,
+        3,
+        2,
+        1
+      ],
+      "replacement": null,
+      "replacementCost": null,
+      "alternativeChecks": 33,
+      "invertible": true,
+      "inverseTable": [
+        0,
+        3,
+        2,
+        1
+      ],
+      "generatedInverse": [
+        "Re"
+      ]
+    },
+    {
+      "id": "Pa",
+      "from": "Observation",
+      "to": "Bit",
+      "table": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "replacement": null,
+      "replacementCost": null,
+      "alternativeChecks": 65,
+      "invertible": false,
+      "inverseTable": null,
+      "generatedInverse": null
+    },
+    {
+      "id": "Me",
+      "from": "Observation",
+      "to": "Memory",
+      "table": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "replacement": null,
+      "replacementCost": null,
+      "alternativeChecks": 43,
+      "invertible": true,
+      "inverseTable": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "generatedInverse": [
+        "As",
+        "Tr"
+      ]
+    },
+    {
+      "id": "As",
+      "from": "Memory",
+      "to": "Observation",
+      "table": [
+        0,
+        2,
+        1,
+        3
+      ],
+      "replacement": null,
+      "replacementCost": null,
+      "alternativeChecks": 18,
+      "invertible": true,
+      "inverseTable": [
+        0,
+        2,
+        1,
+        3
+      ],
+      "generatedInverse": [
+        "Tr",
+        "Me"
+      ]
+    },
+    {
+      "id": "Ab",
+      "from": "Observation",
+      "to": "Bit",
+      "table": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "replacement": [
+        "Tr",
+        "Re",
+        "Di"
+      ],
+      "replacementCost": 3,
+      "alternativeChecks": 68,
+      "invertible": false,
+      "inverseTable": null,
+      "generatedInverse": null
+    },
+    {
+      "id": "Sy",
+      "from": "Bit",
+      "to": "Symbol",
+      "table": [
+        1,
+        0
+      ],
+      "replacement": null,
+      "replacementCost": null,
+      "alternativeChecks": 0,
+      "invertible": true,
+      "inverseTable": [
+        1,
+        0
+      ],
+      "generatedInverse": null
+    },
+    {
+      "id": "Pr",
+      "from": "Query",
+      "to": "Bit",
+      "table": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "replacement": [
+        "Si"
+      ],
+      "replacementCost": 1,
+      "alternativeChecks": 2,
+      "invertible": false,
+      "inverseTable": null,
+      "generatedInverse": null
+    },
+    {
+      "id": "In",
+      "from": "Observation",
+      "to": "Bit",
+      "table": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "replacement": null,
+      "replacementCost": null,
+      "alternativeChecks": 67,
+      "invertible": false,
+      "inverseTable": null,
+      "generatedInverse": null
+    },
+    {
+      "id": "Ca",
+      "from": "Intervention",
+      "to": "Bit",
+      "table": [
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0
+      ],
+      "replacement": null,
+      "replacementCost": null,
+      "alternativeChecks": 0,
+      "invertible": false,
+      "inverseTable": null,
+      "generatedInverse": null
+    },
+    {
+      "id": "Si",
+      "from": "Query",
+      "to": "Bit",
+      "table": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "replacement": [
+        "Pr"
+      ],
+      "replacementCost": 1,
+      "alternativeChecks": 2,
+      "invertible": false,
+      "inverseTable": null,
+      "generatedInverse": null
+    },
+    {
+      "id": "Co",
+      "from": "ModelPair",
+      "to": "Model",
+      "table": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        2,
+        2,
+        0,
+        0,
+        2,
+        2,
+        0,
+        0,
+        2,
+        2,
+        0,
+        0,
+        2,
+        2,
+        0,
+        1,
+        2,
+        3,
+        0,
+        1,
+        2,
+        3,
+        0,
+        1,
+        2,
+        3,
+        0,
+        1,
+        2,
+        3,
+        0,
+        0,
+        0,
+        0,
+        4,
+        4,
+        4,
+        4,
+        0,
+        0,
+        0,
+        0,
+        4,
+        4,
+        4,
+        4,
+        0,
+        1,
+        0,
+        1,
+        4,
+        5,
+        4,
+        5,
+        0,
+        1,
+        0,
+        1,
+        4,
+        5,
+        4,
+        5,
+        0,
+        0,
+        2,
+        2,
+        4,
+        4,
+        6,
+        6,
+        0,
+        0,
+        2,
+        2,
+        4,
+        4,
+        6,
+        6,
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        8,
+        9,
+        8,
+        9,
+        8,
+        9,
+        8,
+        9,
+        0,
+        0,
+        2,
+        2,
+        0,
+        0,
+        2,
+        2,
+        8,
+        8,
+        10,
+        10,
+        8,
+        8,
+        10,
+        10,
+        0,
+        1,
+        2,
+        3,
+        0,
+        1,
+        2,
+        3,
+        8,
+        9,
+        10,
+        11,
+        8,
+        9,
+        10,
+        11,
+        0,
+        0,
+        0,
+        0,
+        4,
+        4,
+        4,
+        4,
+        8,
+        8,
+        8,
+        8,
+        12,
+        12,
+        12,
+        12,
+        0,
+        1,
+        0,
+        1,
+        4,
+        5,
+        4,
+        5,
+        8,
+        9,
+        8,
+        9,
+        12,
+        13,
+        12,
+        13,
+        0,
+        0,
+        2,
+        2,
+        4,
+        4,
+        6,
+        6,
+        8,
+        8,
+        10,
+        10,
+        12,
+        12,
+        14,
+        14,
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "replacement": null,
+      "replacementCost": null,
+      "alternativeChecks": 0,
+      "invertible": false,
+      "inverseTable": null,
+      "generatedInverse": null
+    },
+    {
+      "id": "Tr",
+      "from": "Observation",
+      "to": "Observation",
+      "table": [
+        0,
+        2,
+        1,
+        3
+      ],
+      "replacement": [
+        "Me",
+        "As"
+      ],
+      "replacementCost": 2,
+      "alternativeChecks": 54,
+      "invertible": true,
+      "inverseTable": [
+        0,
+        2,
+        1,
+        3
+      ],
+      "generatedInverse": [
+        "Tr"
+      ]
+    },
+    {
+      "id": "Ge",
+      "from": "Memory",
+      "to": "Model",
+      "table": [
+        0,
+        3,
+        10,
+        9
+      ],
+      "replacement": null,
+      "replacementCost": null,
+      "alternativeChecks": 44,
+      "invertible": false,
+      "inverseTable": null,
+      "generatedInverse": null
+    },
+    {
+      "id": "Cr",
+      "from": "Genome",
+      "to": "Model",
+      "table": [
+        0,
+        6,
+        8,
+        14
+      ],
+      "replacement": null,
+      "replacementCost": null,
+      "alternativeChecks": 1,
+      "invertible": false,
+      "inverseTable": null,
+      "generatedInverse": null
+    },
+    {
+      "id": "Ev",
+      "from": "Model",
+      "to": "Bit",
+      "table": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "replacement": null,
+      "replacementCost": null,
+      "alternativeChecks": 20,
+      "invertible": false,
+      "inverseTable": null,
+      "generatedInverse": null
+    },
+    {
+      "id": "Ad",
+      "from": "Model",
+      "to": "Model",
+      "table": [
+        2,
+        0,
+        6,
+        2,
+        6,
+        4,
+        6,
+        6,
+        10,
+        8,
+        14,
+        10,
+        14,
+        12,
+        6,
+        14
+      ],
+      "replacement": null,
+      "replacementCost": null,
+      "alternativeChecks": 8,
+      "invertible": false,
+      "inverseTable": null,
+      "generatedInverse": null
+    },
+    {
+      "id": "Md",
+      "from": "Model",
+      "to": "Genome",
+      "table": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        3,
+        3
+      ],
+      "replacement": null,
+      "replacementCost": null,
+      "alternativeChecks": 11,
+      "invertible": false,
+      "inverseTable": null,
+      "generatedInverse": null
+    },
+    {
+      "id": "Gn",
+      "from": "Genome",
+      "to": "Learner",
+      "table": [
+        0,
+        22,
+        40,
+        62
+      ],
+      "replacement": null,
+      "replacementCost": null,
+      "alternativeChecks": 13,
+      "invertible": false,
+      "inverseTable": null,
+      "generatedInverse": null
+    }
+  ],
+  "equivalence": [
+    {
+      "a": "Di",
+      "b": "Pa",
+      "comparable": true,
+      "equal": false,
+      "witness": {
+        "input": 1,
+        "left": 1,
+        "right": 0
+      }
+    },
+    {
+      "a": "Di",
+      "b": "Ab",
+      "comparable": true,
+      "equal": false,
+      "witness": {
+        "input": 2,
+        "left": 1,
+        "right": 0
+      }
+    },
+    {
+      "a": "Di",
+      "b": "In",
+      "comparable": true,
+      "equal": false,
+      "witness": {
+        "input": 3,
+        "left": 0,
+        "right": 1
+      }
+    },
+    {
+      "a": "Re",
+      "b": "Tr",
+      "comparable": true,
+      "equal": false,
+      "witness": {
+        "input": 1,
+        "left": 3,
+        "right": 2
+      }
+    },
+    {
+      "a": "Pa",
+      "b": "Ab",
+      "comparable": true,
+      "equal": false,
+      "witness": {
+        "input": 1,
+        "left": 0,
+        "right": 1
+      }
+    },
+    {
+      "a": "Pa",
+      "b": "In",
+      "comparable": true,
+      "equal": false,
+      "witness": {
+        "input": 1,
+        "left": 0,
+        "right": 1
+      }
+    },
+    {
+      "a": "Ab",
+      "b": "In",
+      "comparable": true,
+      "equal": false,
+      "witness": {
+        "input": 2,
+        "left": 0,
+        "right": 1
+      }
+    },
+    {
+      "a": "Pr",
+      "b": "Si",
+      "comparable": true,
+      "equal": true,
+      "witness": null
+    }
+  ],
+  "order": [
+    {
+      "a": "Re",
+      "b": "Tr",
+      "comparable": true,
+      "equal": false,
+      "witness": {
+        "input": 1,
+        "left": 3,
+        "right": 2
+      }
+    }
+  ],
+  "reach": [
+    {
+      "bound": 0,
+      "maps": 11,
+      "checks": 0
+    },
+    {
+      "bound": 1,
+      "maps": 30,
+      "checks": 20
+    },
+    {
+      "bound": 2,
+      "maps": 71,
+      "checks": 71
+    },
+    {
+      "bound": 3,
+      "maps": 126,
+      "checks": 159
+    },
+    {
+      "bound": 4,
+      "maps": 190,
+      "checks": 263
+    }
+  ],
+  "synthesis": [
+    {
+      "id": "xor",
+      "train": [
+        0,
+        3
+      ],
+      "target": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "checks": 74,
+      "eligible": 8,
+      "matches": [
+        {
+          "path": [
+            "Di"
+          ],
+          "table": [
+            0,
+            1,
+            1,
+            0
+          ]
+        },
+        {
+          "path": [
+            "Re",
+            "Pa"
+          ],
+          "table": [
+            0,
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "path": [
+            "Me",
+            "Ge",
+            "Ev"
+          ],
+          "table": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "path": [
+            "Tr",
+            "Re",
+            "Pa"
+          ],
+          "table": [
+            0,
+            0,
+            1,
+            0
+          ]
+        }
+      ],
+      "selected": {
+        "from": "Observation",
+        "to": "Bit",
+        "table": [
+          0,
+          1,
+          1,
+          0
+        ],
+        "path": [
+          "Di"
+        ],
+        "cost": 1
+      },
+      "heldOut": [
+        {
+          "input": 1,
+          "expected": 1,
+          "actual": 1
+        },
+        {
+          "input": 2,
+          "expected": 1,
+          "actual": 1
+        }
+      ],
+      "exact": true
+    },
+    {
+      "id": "xor",
+      "train": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "target": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "checks": 74,
+      "eligible": 8,
+      "matches": [
+        {
+          "path": [
+            "Di"
+          ],
+          "table": [
+            0,
+            1,
+            1,
+            0
+          ]
+        }
+      ],
+      "selected": {
+        "from": "Observation",
+        "to": "Bit",
+        "table": [
+          0,
+          1,
+          1,
+          0
+        ],
+        "path": [
+          "Di"
+        ],
+        "cost": 1
+      },
+      "heldOut": [],
+      "exact": true
+    },
+    {
+      "id": "second",
+      "train": [
+        0,
+        3
+      ],
+      "target": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "checks": 74,
+      "eligible": 8,
+      "matches": [
+        {
+          "path": [
+            "Pa"
+          ],
+          "table": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "path": [
+            "Ab"
+          ],
+          "table": [
+            0,
+            1,
+            0,
+            1
+          ]
+        },
+        {
+          "path": [
+            "In"
+          ],
+          "table": [
+            0,
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "path": [
+            "Re",
+            "Di"
+          ],
+          "table": [
+            0,
+            0,
+            1,
+            1
+          ]
+        }
+      ],
+      "selected": {
+        "from": "Observation",
+        "to": "Bit",
+        "table": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "path": [
+          "Pa"
+        ],
+        "cost": 1
+      },
+      "heldOut": [
+        {
+          "input": 1,
+          "expected": 0,
+          "actual": 0
+        },
+        {
+          "input": 2,
+          "expected": 1,
+          "actual": 0
+        }
+      ],
+      "exact": false
+    },
+    {
+      "id": "second",
+      "train": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "target": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "checks": 74,
+      "eligible": 8,
+      "matches": [
+        {
+          "path": [
+            "Re",
+            "Di"
+          ],
+          "table": [
+            0,
+            0,
+            1,
+            1
+          ]
+        }
+      ],
+      "selected": {
+        "from": "Observation",
+        "to": "Bit",
+        "table": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "path": [
+          "Re",
+          "Di"
+        ],
+        "cost": 2
+      },
+      "heldOut": [],
+      "exact": true
+    },
+    {
+      "id": "not-first",
+      "train": [
+        0,
+        3
+      ],
+      "target": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "checks": 74,
+      "eligible": 8,
+      "matches": [],
+      "selected": null,
+      "heldOut": [
+        {
+          "input": 1,
+          "expected": 0,
+          "actual": null
+        },
+        {
+          "input": 2,
+          "expected": 1,
+          "actual": null
+        }
+      ],
+      "exact": false
+    },
+    {
+      "id": "not-first",
+      "train": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "target": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "checks": 74,
+      "eligible": 8,
+      "matches": [],
+      "selected": null,
+      "heldOut": [],
+      "exact": false
+    },
+    {
+      "id": "nor",
+      "train": [
+        0,
+        3
+      ],
+      "target": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "checks": 74,
+      "eligible": 8,
+      "matches": [],
+      "selected": null,
+      "heldOut": [
+        {
+          "input": 1,
+          "expected": 0,
+          "actual": null
+        },
+        {
+          "input": 2,
+          "expected": 0,
+          "actual": null
+        }
+      ],
+      "exact": false
+    },
+    {
+      "id": "nor",
+      "train": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "target": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "checks": 74,
+      "eligible": 8,
+      "matches": [],
+      "selected": null,
+      "heldOut": [],
+      "exact": false
+    }
+  ],
+  "macro": {
+    "id": "M1",
+    "name": "Discovered composite M1",
+    "from": "Observation",
+    "to": "Bit",
+    "table": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "definition": [
+      "Re",
+      "Di"
+    ],
+    "path": [
+      "M1"
+    ],
+    "cost": 1,
+    "expandedCost": 2,
+    "baseOneCall": 8,
+    "extendedOneCall": 9,
+    "baseClosure": 190
+  },
+  "summary": {
+    "elements": 20,
+    "typedMaps": 190,
+    "generatedChecks": 263,
+    "derivable": 5,
+    "invertible": 5,
+    "nonCommuting": 1,
+    "synthesisExact": 3,
+    "synthesisTrials": 8
+  }
+}
