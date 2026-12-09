@@ -50,6 +50,10 @@ These are different axes, not a compulsory sequence. Planetary integration does 
 | [Alternative architectures](research/08-alternative-architectures.md) | Which computational substrates and developmental rules could produce different intelligence? |
 | [Planetary and cosmic horizons](research/09-planetary-and-cosmic.md) | What could exist beyond a planetary intelligence? |
 
+## Publications and debate
+
+[Position paper P001](publications/P001-beyond-the-singularity.md) · [Interview analysis D001](publications/D001-altman-a16z.md) · [Forecast register](publications/forecasts.md) · [Editorial method](publications/EDITORIAL.md)
+
 ## Start here
 
 - [Founding essay](MANIFESTO.md) — the intellectual premise.
