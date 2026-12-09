@@ -25,3 +25,6 @@ S005: compare inheritance, plasticity and independent developmental histories.
 S006: test learning-rule discovery with independent held-out task families.
 
 Report protocol, code, data, cost, independent validation and negative outcomes. Existing private laboratory results are not imported into this public repository.
+## S007 — Cognitive diversity and correlated failure (executed exact model)
+
+648 configurations of a stipulated three-agent probability model. Independent and shared-threshold dependence, three task mixtures, four diversity costs, 27 ordered team allocations. See [interpretation](../research-programs/horizons.md), [code](s007.mjs) and [raw results](S007-results.json). No trained agents; no empirical performance claim. Run `node experiments/s007.mjs`.
