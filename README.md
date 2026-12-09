@@ -32,6 +32,10 @@ These are different axes, not a compulsory sequence. Planetary integration does 
 
 **The founding conjecture:** a technological singularity, if it occurs, may be a local threshold in the development of intelligence, not the ultimate origin or limit of intelligence itself. The Ocean of Information hypothesis asks whether a deeper mathematical/informational reality already contains the possibility of structures that emerging intelligences progressively discover. Its stronger interpretation asks whether that reality is itself intelligent.
 
+![Beyond the Singularity research horizon](assets/horizon.svg)
+
+[Research portal source](site/) · [How to cite](CITATION.cff) · [Registry plan](docs/registration.md) · [Public discussions](https://github.com/Noetfield-Systems/Singularity/issues)
+
 ## Research map
 
 | Area | Starting question |
@@ -56,6 +60,10 @@ These are different axes, not a compulsory sequence. Planetary integration does 
 - [Research roadmap](ROADMAP.md) — parallel philosophical and computational directions.
 - [Contributing](CONTRIBUTING.md) — propose ideas, criticism, replications and new mathematical models.
 - [Research discussions](https://github.com/Noetfield-Systems/Singularity/issues) — open questions and collaboration.
+
+## Open research and participation
+
+Original code: MIT. Original research writing and figures: CC BY 4.0. See [software license](LICENSE) and [content license](LICENSE-CONTENT.md). The living record uses one canonical main branch and focused contribution branches. [Governance](GOVERNANCE.md), [agent collaboration](AGENTS.md), [argument ledger](docs/argument-ledger.md), and [community and publication strategy](docs/community.md) describe the working model.
 
 ## What this project is not
 

@@ -5,3 +5,9 @@
 - Added S001 exact finite-world demonstration, raw data and regression assertions.
 - Added public contribution and correction templates.
 - Preserved the initial distinction between technological singularity and the Ocean of Information hypothesis. No private datasets or personal identifiers imported.
+
+## 0.2 — Open research infrastructure (2026-12-08)
+- Added explicit code/content licensing, citation metadata and registry preparation.
+- Added human/agent governance, contribution templates, an argument ledger and a prospective S002 protocol.
+- Added research portal, original diagrams and machine-readable research index.
+- Prepared versioned release workflow. External DOI and OSF registration are not claimed.

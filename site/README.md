@@ -1,0 +1,3 @@
+# Research portal
+
+Run `node site/build.mjs` from the repository root. Output in `dist/`. This dependency-free static portal renders the canonical Markdown corpus, provides searchable research pathways, a hypothesis and argument index, experiment links and public contribution links. No accounts, tracking, backend or paid runtime. Original diagrams are in the assets directory. Vercel config is included. Public hosting must be verified separately.

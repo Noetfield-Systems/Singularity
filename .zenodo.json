@@ -1,0 +1,26 @@
+{
+  "title": "Beyond the Singularity: The Ocean of Information and Cognitive Evolution",
+  "description": "Versioned interdisciplinary research corpus and reproducible synthetic experiments. The Ocean of Information and fundamental intelligence are proposed hypotheses, not established discoveries. Original code: MIT; original research prose and figures: CC BY 4.0. Consult component notices for mixed licensing.",
+  "creators": [
+    {
+      "name": "Singularity contributors"
+    }
+  ],
+  "upload_type": "publication",
+  "publication_type": "report",
+  "keywords": [
+    "technological singularity",
+    "philosophy of information",
+    "intelligence",
+    "algorithmic discovery",
+    "open research"
+  ],
+  "access_right": "open",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/Noetfield-Systems/Singularity",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+name: Open research portal and release
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node experiments/test.mjs
+      - run: node site/test.mjs
+      - uses: actions/upload-artifact@v4
+        with:
+          name: research-portal
+          path: dist
+  release:
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    needs: verify
+    permissions:
+      contents: write
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - name: Publish fixed version if absent
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if gh release view v0.2.0 --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+            echo "v0.2.0 already exists; preserve immutable tag"
+          else
+            gh release create v0.2.0 --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --title "Beyond the Singularity — Open Research v0.2.0" --notes "Founding corpus, open research governance, citation metadata, original diagrams, research portal and S001 reproducibility. External DOI and OSF registration are not yet verified."
+          fi
