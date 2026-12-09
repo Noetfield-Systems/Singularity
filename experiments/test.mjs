@@ -25,3 +25,6 @@ const {ecology}=await import('./ce01.mjs');const ce=ecology();assert.deepEqual(c
 
 const {nextHorizons}=await import('./S009-S010.mjs');assert.deepEqual(nextHorizons(),JSON.parse(await readFile(new URL('./S009-S010-results.json',import.meta.url),'utf8')));console.log('PASS S009–S010 complete raw replay');
 
+
+const corrected=nextHorizons();assert(corrected.access.every(r=>r.truth>=0&&r.truth<256&&r.predicted>=0&&r.predicted<256));assert(corrected.collective.every(r=>r.truth>=0&&r.truth<256));
+

@@ -1,8 +1,9 @@
 import{pathToFileURL}from'node:url';
 function nextHorizons(){
  const rng=seed=>{let s=seed>>>0;return()=>{s=(Math.imul(s,1664525)+1013904223)>>>0;return s/4294967296}};
- const mean=a=>a.reduce((s,v)=>s+v,0)/a.length,bit=(m,x)=>(m>>x)&1,parity=x=>((x&1)^((x>>1)&1)^((x>>2)&1)),affine=Array.from({length:16},(_,a)=>Array.from({length:8},(_,x)=>(parity((a&7)&x)^((a>>3)&1))<<x).reduce((s,v)=>s|v,0)),pair=[...new Set(affine.flatMap(m=>[[0,1],[0,2],[1,2]].map(([i,j])=>m^Array.from({length:8},(_,x)=>Number((x&(1<<i))&&(x&(1<<j)))<<x).reduce((s,v)=>s|v,0))))],hyp=[...new Set([...affine,...pair])].sort((a,b)=>a-b);
+ const mean=a=>a.reduce((s,v)=>s+v,0)/a.length,bit=(m,x)=>(m>>x)&1,parity=x=>((x&1)^((x>>1)&1)^((x>>2)&1)),affine=Array.from({length:16},(_,a)=>Array.from({length:8},(_,x)=>(parity((a&7)&x)^((a>>3)&1))<<x).reduce((s,v)=>s|v,0)),pair=[...new Set(affine.flatMap(m=>[[0,1],[0,2],[1,2]].map(([i,j])=>m^Array.from({length:8},(_,x)=>Number(Boolean((x&(1<<i))&&(x&(1<<j))))<<x).reduce((s,v)=>s|v,0))))],hyp=[...new Set([...affine,...pair])].sort((a,b)=>a-b);
  // Correct pair masks: boolean normalization of conjunction before bit placement.
+ if(!hyp.every(m=>Number.isInteger(m)&&m>=0&&m<256)||pair.some(m=>affine.includes(m)))throw Error('Invalid truth-table mask');
  const nonAffine=Array.from({length:256},(_,m)=>m).filter(m=>!hyp.includes(m));
  const tasks=[];for(let seed=1;seed<=48;seed++){let r=rng(seed+3500);for(const family of ["affine","pair","unseen"]){let a=family==="affine"?affine:family==="pair"?pair:nonAffine;let truth=a[Math.floor(r()*a.length)];let noise=Array.from({length:8},()=>r());tasks.push({seed,family,truth,noise})}}
  const access=[];
@@ -20,4 +21,5 @@ function nextHorizons(){
  return{schema:"singularity.active-ecology.v1",hypothesisCount:hyp.length,access,accessSummary,collective,collectiveSummary,limits:["Synthetic truth tables with supplied finite hypotheses, same-author tasks, fixed noise realizations. Pair family includes supplied affine-plus-pair masks; unseen outside dictionary. Active entropy maximizes label information, not necessarily held-out decision value.","Held-out points are unqueried but depend on policy; exact full mask reported as additional common target. Search work counts candidate scoring only, not physical compute.","Collective has identical six labels in aggregate, disjoint local partitions; central sees all six. Two transmitted 8-bit masks, fixed identity and framing excluded. No claim of equal runtime or actual planetary cognition."]};
 }
 export{nextHorizons};if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href)console.log(JSON.stringify(nextHorizons(),null,2));
+
 

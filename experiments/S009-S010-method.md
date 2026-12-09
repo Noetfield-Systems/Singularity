@@ -6,3 +6,7 @@ S010 extends S004-P1 and CE01 with actual finite solver procedures (affine enume
 
 [Raw outcomes](S009-S010-results.json) · [Code](S009-S010.mjs). For theory see [horizons](../docs/horizon-theory.md). G10 LOGOS independently shows that in-support agreement cannot certify law identity; see [public G10 study](https://github.com/Noetfield-Systems/LOGOS/blob/b380ff8f281d758bf253de2db27914c46de55502/experiments/next-lab-method.md). This is a research connection, not independent validation of G10. No cosmic or consciousness claim.
 
+
+## Corrected mask generation
+Original exploratory archive is retained at [exact prior commit](https://github.com/Noetfield-Systems/Singularity/tree/f1ee51b3366893db96742f3a9872953305f076b9/experiments). The conjunction previously returned a nonzero bitmask instead of a Boolean; that introduced invalid truth tables. Corrected Boolean normalization and explicit domain assertions precede the new replay. Only the corrected results should be used; previous numbers are superseded, not erased. Hypothesis count 64.
+
