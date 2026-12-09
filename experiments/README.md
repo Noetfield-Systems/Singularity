@@ -58,3 +58,7 @@ Report protocol, code, data, cost, independent validation and negative outcomes.
 
 [S009–S010 active observation and noisy cognitive ecology](S009-S010-method.md) executed; all prior experiments preserved.
 
+
+
+[S011 model expansion and uncertainty](S011-method.md) executed.
+
