@@ -1,0 +1,4684 @@
+{
+  "id": "CE01",
+  "synthetic": true,
+  "targetCount": 256,
+  "rows": [
+    {
+      "condition": "intact",
+      "assignment": [
+        0,
+        1,
+        2
+      ],
+      "topology": "none",
+      "budget": 0,
+      "used": 0,
+      "receiverMask": 2,
+      "poolMask": 7,
+      "receiverReach": 4,
+      "pooledReach": 256,
+      "soloUnion": 8,
+      "synergy": 0,
+      "lostSolo": 4,
+      "unreachableFromPool": 0,
+      "routingGap": 252,
+      "parity": false,
+      "schedule": []
+    },
+    {
+      "condition": "intact",
+      "assignment": [
+        0,
+        1,
+        2
+      ],
+      "topology": "none",
+      "budget": 1,
+      "used": 0,
+      "receiverMask": 2,
+      "poolMask": 7,
+      "receiverReach": 4,
+      "pooledReach": 256,
+      "soloUnion": 8,
+      "synergy": 0,
+      "lostSolo": 4,
+      "unreachableFromPool": 0,
+      "routingGap": 252,
+      "parity": false,
+      "schedule": []
+    },
+    {
+      "condition": "intact",
+      "assignment": [
+        0,
+        1,
+        2
+      ],
+      "topology": "none",
+      "budget": 2,
+      "used": 0,
+      "receiverMask": 2,
+      "poolMask": 7,
+      "receiverReach": 4,
+      "pooledReach": 256,
+      "soloUnion": 8,
+      "synergy": 0,
+      "lostSolo": 4,
+      "unreachableFromPool": 0,
+      "routingGap": 252,
+      "parity": false,
+      "schedule": []
+    },
+    {
+      "condition": "intact",
+      "assignment": [
+        0,
+        1,
+        2
+      ],
+      "topology": "none",
+      "budget": 3,
+      "used": 0,
+      "receiverMask": 2,
+      "poolMask": 7,
+      "receiverReach": 4,
+      "pooledReach": 256,
+      "soloUnion": 8,
+      "synergy": 0,
+      "lostSolo": 4,
+      "unreachableFromPool": 0,
+      "routingGap": 252,
+      "parity": false,
+      "schedule": []
+    },
+    {
+      "condition": "intact",
+      "assignment": [
+        0,
+        1,
+        2
+      ],
+      "topology": "none",
+      "budget": 4,
+      "used": 0,
+      "receiverMask": 2,
+      "poolMask": 7,
+      "receiverReach": 4,
+      "pooledReach": 256,
+      "soloUnion": 8,
+      "synergy": 0,
+      "lostSolo": 4,
+      "unreachableFromPool": 0,
+      "routingGap": 252,
+      "parity": false,
+      "schedule": []
+    },
+    {
+      "condition": "intact",
+      "assignment": [
+        0,
+        1,
+        2
+      ],
+      "topology": "direct",
+      "budget": 0,
+      "used": 0,
+      "receiverMask": 2,
+      "poolMask": 7,
+      "receiverReach": 4,
+      "pooledReach": 256,
+      "soloUnion": 8,
+      "synergy": 0,
+      "lostSolo": 4,
+      "unreachableFromPool": 0,
+      "routingGap": 252,
+      "parity": false,
+      "schedule": []
+    },
+    {
+      "condition": "intact",
+      "assignment": [
+        0,
+        1,
+        2
+      ],
+      "topology": "direct",
+      "budget": 1,
+      "used": 1,
+      "receiverMask": 3,
+      "poolMask": 7,
+      "receiverReach": 16,
+      "pooledReach": 256,
+      "soloUnion": 8,
+      "synergy": 10,
+      "lostSolo": 2,
+      "unreachableFromPool": 0,
+      "routingGap": 240,
+      "parity": false,
+      "schedule": [
+        {
+          "from": 0,
+          "to": 1,
+          "bit": 0
+        }
+      ]
+    },
+    {
+      "condition": "intact",
+      "assignment": [
+        0,
+        1,
+        2
+      ],
+      "topology": "direct",
+      "budget": 2,
+      "used": 2,
+      "receiverMask": 7,
+      "poolMask": 7,
+      "receiverReach": 256,
+      "pooledReach": 256,
+      "soloUnion": 8,
+      "synergy": 248,
+      "lostSolo": 0,
+      "unreachableFromPool": 0,
+      "routingGap": 0,
+      "parity": true,
+      "schedule": [
+        {
+          "from": 0,
+          "to": 1,
+          "bit": 0
+        },
+        {
+          "from": 2,
+          "to": 1,
+          "bit": 2
+        }
+      ]
+    },
+    {
+      "condition": "intact",
+      "assignment": [
+        0,
+        1,
+        2
+      ],
+      "topology": "direct",
+      "budget": 3,
+      "used": 2,
+      "receiverMask": 7,
+      "poolMask": 7,
+      "receiverReach": 256,
+      "pooledReach": 256,
+      "soloUnion": 8,
+      "synergy": 248,
+      "lostSolo": 0,
+      "unreachableFromPool": 0,
+      "routingGap": 0,
+      "parity": true,
+      "schedule": [
+        {
+          "from": 0,
+          "to": 1,
+          "bit": 0
+        },
+        {
+          "from": 2,
+          "to": 1,
+          "bit": 2
+        }
+      ]
+    },
+    {
+      "condition": "intact",
+      "assignment": [
+        0,
+        1,
+        2
+      ],
+      "topology": "direct",
+      "budget": 4,
+      "used": 2,
+      "receiverMask": 7,
+      "poolMask": 7,
+      "receiverReach": 256,
+      "pooledReach": 256,
+      "soloUnion": 8,
+      "synergy": 248,
+      "lostSolo": 0,
+      "unreachableFromPool": 0,
+      "routingGap": 0,
+      "parity": true,
+      "schedule": [
+        {
+          "from": 0,
+          "to": 1,
+          "bit": 0
+        },
+        {
+          "from": 2,
+          "to": 1,
+          "bit": 2
+        }
+      ]
+    },
+    {
+      "condition": "intact",
+      "assignment": [
+        0,
+        1,
+        2
+      ],
+      "topology": "relay",
+      "budget": 0,
+      "used": 0,
+      "receiverMask": 2,
+      "poolMask": 7,
+      "receiverReach": 4,
+      "pooledReach": 256,
+      "soloUnion": 8,
+      "synergy": 0,
+      "lostSolo": 4,
+      "unreachableFromPool": 0,
+      "routingGap": 252,
+      "parity": false,
+      "schedule": []
+    },
+    {
+      "condition": "intact",
+      "assignment": [
+        0,
+        1,
+        2
+      ],
+      "topology": "relay",
+      "budget": 1,
+      "used": 1,
+      "receiverMask": 6,
+      "poolMask": 7,
+      "receiverReach": 16,
+      "pooledReach": 256,
+      "soloUnion": 8,
+      "synergy": 10,
+      "lostSolo": 2,
+      "unreachableFromPool": 0,
+      "routingGap": 240,
+      "parity": false,
+      "schedule": [
+        {
+          "from": 2,
+          "to": 1,
+          "bit": 2
+        }
+      ]
+    },
+    {
+      "condition": "intact",
+      "assignment": [
+        0,
+        1,
+        2
+      ],
+      "topology": "relay",
+      "budget": 2,
+      "used": 1,
+      "receiverMask": 6,
+      "poolMask": 7,
+      "receiverReach": 16,
+      "pooledReach": 256,
+      "soloUnion": 8,
+      "synergy": 10,
+      "lostSolo": 2,
+      "unreachableFromPool": 0,
+      "routingGap": 240,
+      "parity": false,
+      "schedule": [
+        {
+          "from": 2,
+          "to": 1,
+          "bit": 2
+        }
+      ]
+    },
+    {
+      "condition": "intact",
+      "assignment": [
+        0,
+        1,
+        2
+      ],
+      "topology": "relay",
+      "budget": 3,
+      "used": 3,
+      "receiverMask": 7,
+      "poolMask": 7,
+      "receiverReach": 256,
+      "pooledReach": 256,
+      "soloUnion": 8,
+      "synergy": 248,
+      "lostSolo": 0,
+      "unreachableFromPool": 0,
+      "routingGap": 0,
+      "parity": true,
+      "schedule": [
+        {
+          "from": 0,
+          "to": 2,
+          "bit": 0
+        },
+        {
+          "from": 2,
+          "to": 1,
+          "bit": 0
+        },
+        {
+          "from": 2,
+          "to": 1,
+          "bit": 2
+        }
+      ]
+    },
+    {
+      "condition": "intact",
+      "assignment": [
+        0,
+        1,
+        2
+      ],
+      "topology": "relay",
+      "budget": 4,
+      "used": 3,
+      "receiverMask": 7,
+      "poolMask": 7,
+      "receiverReach": 256,
+      "pooledReach": 256,
+      "soloUnion": 8,
+      "synergy": 248,
+      "lostSolo": 0,
+      "unreachableFromPool": 0,
+      "routingGap": 0,
+      "parity": true,
+      "schedule": [
+        {
+          "from": 0,
+          "to": 2,
+          "bit": 0
+        },
+        {
+          "from": 2,
+          "to": 1,
+          "bit": 0
+        },
+        {
+          "from": 2,
+          "to": 1,
+          "bit": 2
+        }
+      ]
+    },
+    {
+      "condition": "intact",
+      "assignment": [
+        0,
+        1,
+        2
+      ],
+      "topology": "full",
+      "budget": 0,
+      "used": 0,
+      "receiverMask": 2,
+      "poolMask": 7,
+      "receiverReach": 4,
+      "pooledReach": 256,
+      "soloUnion": 8,
+      "synergy": 0,
+      "lostSolo": 4,
+      "unreachableFromPool": 0,
+      "routingGap": 252,
+      "parity": false,
+      "schedule": []
+    },
+    {
+      "condition": "intact",
+      "assignment": [
+        0,
+        1,
+        2
+      ],
+      "topology": "full",
+      "budget": 1,
+      "used": 1,
+      "receiverMask": 3,
+      "poolMask": 7,
+      "receiverReach": 16,
+      "pooledReach": 256,
+      "soloUnion": 8,
+      "synergy": 10,
+      "lostSolo": 2,
+      "unreachableFromPool": 0,
+      "routingGap": 240,
+      "parity": false,
+      "schedule": [
+        {
+          "from": 0,
+          "to": 1,
+          "bit": 0
+        }
+      ]
+    },
+    {
+      "condition": "intact",
+      "assignment": [
+        0,
+        1,
+        2
+      ],
+      "topology": "full",
+      "budget": 2,
+      "used": 2,
+      "receiverMask": 7,
+      "poolMask": 7,
+      "receiverReach": 256,
+      "pooledReach": 256,
+      "soloUnion": 8,
+      "synergy": 248,
+      "lostSolo": 0,
+      "unreachableFromPool": 0,
+      "routingGap": 0,
+      "parity": true,
+      "schedule": [
+        {
+          "from": 0,
+          "to": 1,
+          "bit": 0
+        },
+        {
+          "from": 2,
+          "to": 1,
+          "bit": 2
+        }
+      ]
+    },
+    {
+      "condition": "intact",
+      "assignment": [
+        0,
+        1,
+        2
+      ],
+      "topology": "full",
+      "budget": 3,
+      "used": 2,
+      "receiverMask": 7,
+      "poolMask": 7,
+      "receiverReach": 256,
+      "pooledReach": 256,
+      "soloUnion": 8,
+      "synergy": 248,
+      "lostSolo": 0,
+      "unreachableFromPool": 0,
+      "routingGap": 0,
+      "parity": true,
+      "schedule": [
+        {
+          "from": 0,
+          "to": 1,
+          "bit": 0
+        },
+        {
+          "from": 2,
+          "to": 1,
+          "bit": 2
+        }
+      ]
+    },
+    {
+      "condition": "intact",
+      "assignment": [
+        0,
+        1,
+        2
+      ],
+      "topology": "full",
+      "budget": 4,
+      "used": 2,
+      "receiverMask": 7,
+      "poolMask": 7,
+      "receiverReach": 256,
+      "pooledReach": 256,
+      "soloUnion": 8,
+      "synergy": 248,
+      "lostSolo": 0,
+      "unreachableFromPool": 0,
+      "routingGap": 0,
+      "parity": true,
+      "schedule": [
+        {
+          "from": 0,
+          "to": 1,
+          "bit": 0
+        },
+        {
+          "from": 2,
+          "to": 1,
+          "bit": 2
+        }
+      ]
+    },
+    {
+      "condition": "redundant",
+      "assignment": [
+        0,
+        1,
+        0
+      ],
+      "topology": "none",
+      "budget": 0,
+      "used": 0,
+      "receiverMask": 2,
+      "poolMask": 3,
+      "receiverReach": 4,
+      "pooledReach": 16,
+      "soloUnion": 6,
+      "synergy": 0,
+      "lostSolo": 2,
+      "unreachableFromPool": 240,
+      "routingGap": 12,
+      "parity": false,
+      "schedule": []
+    },
+    {
+      "condition": "redundant",
+      "assignment": [
+        0,
+        1,
+        0
+      ],
+      "topology": "none",
+      "budget": 1,
+      "used": 0,
+      "receiverMask": 2,
+      "poolMask": 3,
+      "receiverReach": 4,
+      "pooledReach": 16,
+      "soloUnion": 6,
+      "synergy": 0,
+      "lostSolo": 2,
+      "unreachableFromPool": 240,
+      "routingGap": 12,
+      "parity": false,
+      "schedule": []
+    },
+    {
+      "condition": "redundant",
+      "assignment": [
+        0,
+        1,
+        0
+      ],
+      "topology": "none",
+      "budget": 2,
+      "used": 0,
+      "receiverMask": 2,
+      "poolMask": 3,
+      "receiverReach": 4,
+      "pooledReach": 16,
+      "soloUnion": 6,
+      "synergy": 0,
+      "lostSolo": 2,
+      "unreachableFromPool": 240,
+      "routingGap": 12,
+      "parity": false,
+      "schedule": []
+    },
+    {
+      "condition": "redundant",
+      "assignment": [
+        0,
+        1,
+        0
+      ],
+      "topology": "none",
+      "budget": 3,
+      "used": 0,
+      "receiverMask": 2,
+      "poolMask": 3,
+      "receiverReach": 4,
+      "pooledReach": 16,
+      "soloUnion": 6,
+      "synergy": 0,
+      "lostSolo": 2,
+      "unreachableFromPool": 240,
+      "routingGap": 12,
+      "parity": false,
+      "schedule": []
+    },
+    {
+      "condition": "redundant",
+      "assignment": [
+        0,
+        1,
+        0
+      ],
+      "topology": "none",
+      "budget": 4,
+      "used": 0,
+      "receiverMask": 2,
+      "poolMask": 3,
+      "receiverReach": 4,
+      "pooledReach": 16,
+      "soloUnion": 6,
+      "synergy": 0,
+      "lostSolo": 2,
+      "unreachableFromPool": 240,
+      "routingGap": 12,
+      "parity": false,
+      "schedule": []
+    },
+    {
+      "condition": "redundant",
+      "assignment": [
+        0,
+        1,
+        0
+      ],
+      "topology": "direct",
+      "budget": 0,
+      "used": 0,
+      "receiverMask": 2,
+      "poolMask": 3,
+      "receiverReach": 4,
+      "pooledReach": 16,
+      "soloUnion": 6,
+      "synergy": 0,
+      "lostSolo": 2,
+      "unreachableFromPool": 240,
+      "routingGap": 12,
+      "parity": false,
+      "schedule": []
+    },
+    {
+      "condition": "redundant",
+      "assignment": [
+        0,
+        1,
+        0
+      ],
+      "topology": "direct",
+      "budget": 1,
+      "used": 1,
+      "receiverMask": 3,
+      "poolMask": 3,
+      "receiverReach": 16,
+      "pooledReach": 16,
+      "soloUnion": 6,
+      "synergy": 10,
+      "lostSolo": 0,
+      "unreachableFromPool": 240,
+      "routingGap": 0,
+      "parity": false,
+      "schedule": [
+        {
+          "from": 0,
+          "to": 1,
+          "bit": 0
+        }
+      ]
+    },
+    {
+      "condition": "redundant",
+      "assignment": [
+        0,
+        1,
+        0
+      ],
+      "topology": "direct",
+      "budget": 2,
+      "used": 1,
+      "receiverMask": 3,
+      "poolMask": 3,
+      "receiverReach": 16,
+      "pooledReach": 16,
+      "soloUnion": 6,
+      "synergy": 10,
+      "lostSolo": 0,
+      "unreachableFromPool": 240,
+      "routingGap": 0,
+      "parity": false,
+      "schedule": [
+        {
+          "from": 0,
+          "to": 1,
+          "bit": 0
+        }
+      ]
+    },
+    {
+      "condition": "redundant",
+      "assignment": [
+        0,
+        1,
+        0
+      ],
+      "topology": "direct",
+      "budget": 3,
+      "used": 1,
+      "receiverMask": 3,
+      "poolMask": 3,
+      "receiverReach": 16,
+      "pooledReach": 16,
+      "soloUnion": 6,
+      "synergy": 10,
+      "lostSolo": 0,
+      "unreachableFromPool": 240,
+      "routingGap": 0,
+      "parity": false,
+      "schedule": [
+        {
+          "from": 0,
+          "to": 1,
+          "bit": 0
+        }
+      ]
+    },
+    {
+      "condition": "redundant",
+      "assignment": [
+        0,
+        1,
+        0
+      ],
+      "topology": "direct",
+      "budget": 4,
+      "used": 1,
+      "receiverMask": 3,
+      "poolMask": 3,
+      "receiverReach": 16,
+      "pooledReach": 16,
+      "soloUnion": 6,
+      "synergy": 10,
+      "lostSolo": 0,
+      "unreachableFromPool": 240,
+      "routingGap": 0,
+      "parity": false,
+      "schedule": [
+        {
+          "from": 0,
+          "to": 1,
+          "bit": 0
+        }
+      ]
+    },
+    {
+      "condition": "redundant",
+      "assignment": [
+        0,
+        1,
+        0
+      ],
+      "topology": "relay",
+      "budget": 0,
+      "used": 0,
+      "receiverMask": 2,
+      "poolMask": 3,
+      "receiverReach": 4,
+      "pooledReach": 16,
+      "soloUnion": 6,
+      "synergy": 0,
+      "lostSolo": 2,
+      "unreachableFromPool": 240,
+      "routingGap": 12,
+      "parity": false,
+      "schedule": []
+    },
+    {
+      "condition": "redundant",
+      "assignment": [
+        0,
+        1,
+        0
+      ],
+      "topology": "relay",
+      "budget": 1,
+      "used": 1,
+      "receiverMask": 3,
+      "poolMask": 3,
+      "receiverReach": 16,
+      "pooledReach": 16,
+      "soloUnion": 6,
+      "synergy": 10,
+      "lostSolo": 0,
+      "unreachableFromPool": 240,
+      "routingGap": 0,
+      "parity": false,
+      "schedule": [
+        {
+          "from": 2,
+          "to": 1,
+          "bit": 0
+        }
+      ]
+    },
+    {
+      "condition": "redundant",
+      "assignment": [
+        0,
+        1,
+        0
+      ],
+      "topology": "relay",
+      "budget": 2,
+      "used": 1,
+      "receiverMask": 3,
+      "poolMask": 3,
+      "receiverReach": 16,
+      "pooledReach": 16,
+      "soloUnion": 6,
+      "synergy": 10,
+      "lostSolo": 0,
+      "unreachableFromPool": 240,
+      "routingGap": 0,
+      "parity": false,
+      "schedule": [
+        {
+          "from": 2,
+          "to": 1,
+          "bit": 0
+        }
+      ]
+    },
+    {
+      "condition": "redundant",
+      "assignment": [
+        0,
+        1,
+        0
+      ],
+      "topology": "relay",
+      "budget": 3,
+      "used": 1,
+      "receiverMask": 3,
+      "poolMask": 3,
+      "receiverReach": 16,
+      "pooledReach": 16,
+      "soloUnion": 6,
+      "synergy": 10,
+      "lostSolo": 0,
+      "unreachableFromPool": 240,
+      "routingGap": 0,
+      "parity": false,
+      "schedule": [
+        {
+          "from": 2,
+          "to": 1,
+          "bit": 0
+        }
+      ]
+    },
+    {
+      "condition": "redundant",
+      "assignment": [
+        0,
+        1,
+        0
+      ],
+      "topology": "relay",
+      "budget": 4,
+      "used": 1,
+      "receiverMask": 3,
+      "poolMask": 3,
+      "receiverReach": 16,
+      "pooledReach": 16,
+      "soloUnion": 6,
+      "synergy": 10,
+      "lostSolo": 0,
+      "unreachableFromPool": 240,
+      "routingGap": 0,
+      "parity": false,
+      "schedule": [
+        {
+          "from": 2,
+          "to": 1,
+          "bit": 0
+        }
+      ]
+    },
+    {
+      "condition": "redundant",
+      "assignment": [
+        0,
+        1,
+        0
+      ],
+      "topology": "full",
+      "budget": 0,
+      "used": 0,
+      "receiverMask": 2,
+      "poolMask": 3,
+      "receiverReach": 4,
+      "pooledReach": 16,
+      "soloUnion": 6,
+      "synergy": 0,
+      "lostSolo": 2,
+      "unreachableFromPool": 240,
+      "routingGap": 12,
+      "parity": false,
+      "schedule": []
+    },
+    {
+      "condition": "redundant",
+      "assignment": [
+        0,
+        1,
+        0
+      ],
+      "topology": "full",
+      "budget": 1,
+      "used": 1,
+      "receiverMask": 3,
+      "poolMask": 3,
+      "receiverReach": 16,
+      "pooledReach": 16,
+      "soloUnion": 6,
+      "synergy": 10,
+      "lostSolo": 0,
+      "unreachableFromPool": 240,
+      "routingGap": 0,
+      "parity": false,
+      "schedule": [
+        {
+          "from": 0,
+          "to": 1,
+          "bit": 0
+        }
+      ]
+    },
+    {
+      "condition": "redundant",
+      "assignment": [
+        0,
+        1,
+        0
+      ],
+      "topology": "full",
+      "budget": 2,
+      "used": 1,
+      "receiverMask": 3,
+      "poolMask": 3,
+      "receiverReach": 16,
+      "pooledReach": 16,
+      "soloUnion": 6,
+      "synergy": 10,
+      "lostSolo": 0,
+      "unreachableFromPool": 240,
+      "routingGap": 0,
+      "parity": false,
+      "schedule": [
+        {
+          "from": 0,
+          "to": 1,
+          "bit": 0
+        }
+      ]
+    },
+    {
+      "condition": "redundant",
+      "assignment": [
+        0,
+        1,
+        0
+      ],
+      "topology": "full",
+      "budget": 3,
+      "used": 1,
+      "receiverMask": 3,
+      "poolMask": 3,
+      "receiverReach": 16,
+      "pooledReach": 16,
+      "soloUnion": 6,
+      "synergy": 10,
+      "lostSolo": 0,
+      "unreachableFromPool": 240,
+      "routingGap": 0,
+      "parity": false,
+      "schedule": [
+        {
+          "from": 0,
+          "to": 1,
+          "bit": 0
+        }
+      ]
+    },
+    {
+      "condition": "redundant",
+      "assignment": [
+        0,
+        1,
+        0
+      ],
+      "topology": "full",
+      "budget": 4,
+      "used": 1,
+      "receiverMask": 3,
+      "poolMask": 3,
+      "receiverReach": 16,
+      "pooledReach": 16,
+      "soloUnion": 6,
+      "synergy": 10,
+      "lostSolo": 0,
+      "unreachableFromPool": 240,
+      "routingGap": 0,
+      "parity": false,
+      "schedule": [
+        {
+          "from": 0,
+          "to": 1,
+          "bit": 0
+        }
+      ]
+    },
+    {
+      "condition": "uniform",
+      "assignment": [
+        1,
+        1,
+        1
+      ],
+      "topology": "none",
+      "budget": 0,
+      "used": 0,
+      "receiverMask": 2,
+      "poolMask": 2,
+      "receiverReach": 4,
+      "pooledReach": 4,
+      "soloUnion": 4,
+      "synergy": 0,
+      "lostSolo": 0,
+      "unreachableFromPool": 252,
+      "routingGap": 0,
+      "parity": false,
+      "schedule": []
+    },
+    {
+      "condition": "uniform",
+      "assignment": [
+        1,
+        1,
+        1
+      ],
+      "topology": "none",
+      "budget": 1,
+      "used": 0,
+      "receiverMask": 2,
+      "poolMask": 2,
+      "receiverReach": 4,
+      "pooledReach": 4,
+      "soloUnion": 4,
+      "synergy": 0,
+      "lostSolo": 0,
+      "unreachableFromPool": 252,
+      "routingGap": 0,
+      "parity": false,
+      "schedule": []
+    },
+    {
+      "condition": "uniform",
+      "assignment": [
+        1,
+        1,
+        1
+      ],
+      "topology": "none",
+      "budget": 2,
+      "used": 0,
+      "receiverMask": 2,
+      "poolMask": 2,
+      "receiverReach": 4,
+      "pooledReach": 4,
+      "soloUnion": 4,
+      "synergy": 0,
+      "lostSolo": 0,
+      "unreachableFromPool": 252,
+      "routingGap": 0,
+      "parity": false,
+      "schedule": []
+    },
+    {
+      "condition": "uniform",
+      "assignment": [
+        1,
+        1,
+        1
+      ],
+      "topology": "none",
+      "budget": 3,
+      "used": 0,
+      "receiverMask": 2,
+      "poolMask": 2,
+      "receiverReach": 4,
+      "pooledReach": 4,
+      "soloUnion": 4,
+      "synergy": 0,
+      "lostSolo": 0,
+      "unreachableFromPool": 252,
+      "routingGap": 0,
+      "parity": false,
+      "schedule": []
+    },
+    {
+      "condition": "uniform",
+      "assignment": [
+        1,
+        1,
+        1
+      ],
+      "topology": "none",
+      "budget": 4,
+      "used": 0,
+      "receiverMask": 2,
+      "poolMask": 2,
+      "receiverReach": 4,
+      "pooledReach": 4,
+      "soloUnion": 4,
+      "synergy": 0,
+      "lostSolo": 0,
+      "unreachableFromPool": 252,
+      "routingGap": 0,
+      "parity": false,
+      "schedule": []
+    },
+    {
+      "condition": "uniform",
+      "assignment": [
+        1,
+        1,
+        1
+      ],
+      "topology": "direct",
+      "budget": 0,
+      "used": 0,
+      "receiverMask": 2,
+      "poolMask": 2,
+      "receiverReach": 4,
+      "pooledReach": 4,
+      "soloUnion": 4,
+      "synergy": 0,
+      "lostSolo": 0,
+      "unreachableFromPool": 252,
+      "routingGap": 0,
+      "parity": false,
+      "schedule": []
+    },
+    {
+      "condition": "uniform",
+      "assignment": [
+        1,
+        1,
+        1
+      ],
+      "topology": "direct",
+      "budget": 1,
+      "used": 0,
+      "receiverMask": 2,
+      "poolMask": 2,
+      "receiverReach": 4,
+      "pooledReach": 4,
+      "soloUnion": 4,
+      "synergy": 0,
+      "lostSolo": 0,
+      "unreachableFromPool": 252,
+      "routingGap": 0,
+      "parity": false,
+      "schedule": []
+    },
+    {
+      "condition": "uniform",
+      "assignment": [
+        1,
+        1,
+        1
+      ],
+      "topology": "direct",
+      "budget": 2,
+      "used": 0,
+      "receiverMask": 2,
+      "poolMask": 2,
+      "receiverReach": 4,
+      "pooledReach": 4,
+      "soloUnion": 4,
+      "synergy": 0,
+      "lostSolo": 0,
+      "unreachableFromPool": 252,
+      "routingGap": 0,
+      "parity": false,
+      "schedule": []
+    },
+    {
+      "condition": "uniform",
+      "assignment": [
+        1,
+        1,
+        1
+      ],
+      "topology": "direct",
+      "budget": 3,
+      "used": 0,
+      "receiverMask": 2,
+      "poolMask": 2,
+      "receiverReach": 4,
+      "pooledReach": 4,
+      "soloUnion": 4,
+      "synergy": 0,
+      "lostSolo": 0,
+      "unreachableFromPool": 252,
+      "routingGap": 0,
+      "parity": false,
+      "schedule": []
+    },
+    {
+      "condition": "uniform",
+      "assignment": [
+        1,
+        1,
+        1
+      ],
+      "topology": "direct",
+      "budget": 4,
+      "used": 0,
+      "receiverMask": 2,
+      "poolMask": 2,
+      "receiverReach": 4,
+      "pooledReach": 4,
+      "soloUnion": 4,
+      "synergy": 0,
+      "lostSolo": 0,
+      "unreachableFromPool": 252,
+      "routingGap": 0,
+      "parity": false,
+      "schedule": []
+    },
+    {
+      "condition": "uniform",
+      "assignment": [
+        1,
+        1,
+        1
+      ],
+      "topology": "relay",
+      "budget": 0,
+      "used": 0,
+      "receiverMask": 2,
+      "poolMask": 2,
+      "receiverReach": 4,
+      "pooledReach": 4,
+      "soloUnion": 4,
+      "synergy": 0,
+      "lostSolo": 0,
+      "unreachableFromPool": 252,
+      "routingGap": 0,
+      "parity": false,
+      "schedule": []
+    },
+    {
+      "condition": "uniform",
+      "assignment": [
+        1,
+        1,
+        1
+      ],
+      "topology": "relay",
+      "budget": 1,
+      "used": 0,
+      "receiverMask": 2,
+      "poolMask": 2,
+      "receiverReach": 4,
+      "pooledReach": 4,
+      "soloUnion": 4,
+      "synergy": 0,
+      "lostSolo": 0,
+      "unreachableFromPool": 252,
+      "routingGap": 0,
+      "parity": false,
+      "schedule": []
+    },
+    {
+      "condition": "uniform",
+      "assignment": [
+        1,
+        1,
+        1
+      ],
+      "topology": "relay",
+      "budget": 2,
+      "used": 0,
+      "receiverMask": 2,
+      "poolMask": 2,
+      "receiverReach": 4,
+      "pooledReach": 4,
+      "soloUnion": 4,
+      "synergy": 0,
+      "lostSolo": 0,
+      "unreachableFromPool": 252,
+      "routingGap": 0,
+      "parity": false,
+      "schedule": []
+    },
+    {
+      "condition": "uniform",
+      "assignment": [
+        1,
+        1,
+        1
+      ],
+      "topology": "relay",
+      "budget": 3,
+      "used": 0,
+      "receiverMask": 2,
+      "poolMask": 2,
+      "receiverReach": 4,
+      "pooledReach": 4,
+      "soloUnion": 4,
+      "synergy": 0,
+      "lostSolo": 0,
+      "unreachableFromPool": 252,
+      "routingGap": 0,
+      "parity": false,
+      "schedule": []
+    },
+    {
+      "condition": "uniform",
+      "assignment": [
+        1,
+        1,
+        1
+      ],
+      "topology": "relay",
+      "budget": 4,
+      "used": 0,
+      "receiverMask": 2,
+      "poolMask": 2,
+      "receiverReach": 4,
+      "pooledReach": 4,
+      "soloUnion": 4,
+      "synergy": 0,
+      "lostSolo": 0,
+      "unreachableFromPool": 252,
+      "routingGap": 0,
+      "parity": false,
+      "schedule": []
+    },
+    {
+      "condition": "uniform",
+      "assignment": [
+        1,
+        1,
+        1
+      ],
+      "topology": "full",
+      "budget": 0,
+      "used": 0,
+      "receiverMask": 2,
+      "poolMask": 2,
+      "receiverReach": 4,
+      "pooledReach": 4,
+      "soloUnion": 4,
+      "synergy": 0,
+      "lostSolo": 0,
+      "unreachableFromPool": 252,
+      "routingGap": 0,
+      "parity": false,
+      "schedule": []
+    },
+    {
+      "condition": "uniform",
+      "assignment": [
+        1,
+        1,
+        1
+      ],
+      "topology": "full",
+      "budget": 1,
+      "used": 0,
+      "receiverMask": 2,
+      "poolMask": 2,
+      "receiverReach": 4,
+      "pooledReach": 4,
+      "soloUnion": 4,
+      "synergy": 0,
+      "lostSolo": 0,
+      "unreachableFromPool": 252,
+      "routingGap": 0,
+      "parity": false,
+      "schedule": []
+    },
+    {
+      "condition": "uniform",
+      "assignment": [
+        1,
+        1,
+        1
+      ],
+      "topology": "full",
+      "budget": 2,
+      "used": 0,
+      "receiverMask": 2,
+      "poolMask": 2,
+      "receiverReach": 4,
+      "pooledReach": 4,
+      "soloUnion": 4,
+      "synergy": 0,
+      "lostSolo": 0,
+      "unreachableFromPool": 252,
+      "routingGap": 0,
+      "parity": false,
+      "schedule": []
+    },
+    {
+      "condition": "uniform",
+      "assignment": [
+        1,
+        1,
+        1
+      ],
+      "topology": "full",
+      "budget": 3,
+      "used": 0,
+      "receiverMask": 2,
+      "poolMask": 2,
+      "receiverReach": 4,
+      "pooledReach": 4,
+      "soloUnion": 4,
+      "synergy": 0,
+      "lostSolo": 0,
+      "unreachableFromPool": 252,
+      "routingGap": 0,
+      "parity": false,
+      "schedule": []
+    },
+    {
+      "condition": "uniform",
+      "assignment": [
+        1,
+        1,
+        1
+      ],
+      "topology": "full",
+      "budget": 4,
+      "used": 0,
+      "receiverMask": 2,
+      "poolMask": 2,
+      "receiverReach": 4,
+      "pooledReach": 4,
+      "soloUnion": 4,
+      "synergy": 0,
+      "lostSolo": 0,
+      "unreachableFromPool": 252,
+      "routingGap": 0,
+      "parity": false,
+      "schedule": []
+    },
+    {
+      "condition": "A-lost",
+      "assignment": [
+        null,
+        1,
+        2
+      ],
+      "topology": "none",
+      "budget": 0,
+      "used": 0,
+      "receiverMask": 2,
+      "poolMask": 6,
+      "receiverReach": 4,
+      "pooledReach": 16,
+      "soloUnion": 6,
+      "synergy": 0,
+      "lostSolo": 2,
+      "unreachableFromPool": 240,
+      "routingGap": 12,
+      "parity": false,
+      "schedule": []
+    },
+    {
+      "condition": "A-lost",
+      "assignment": [
+        null,
+        1,
+        2
+      ],
+      "topology": "none",
+      "budget": 1,
+      "used": 0,
+      "receiverMask": 2,
+      "poolMask": 6,
+      "receiverReach": 4,
+      "pooledReach": 16,
+      "soloUnion": 6,
+      "synergy": 0,
+      "lostSolo": 2,
+      "unreachableFromPool": 240,
+      "routingGap": 12,
+      "parity": false,
+      "schedule": []
+    },
+    {
+      "condition": "A-lost",
+      "assignment": [
+        null,
+        1,
+        2
+      ],
+      "topology": "none",
+      "budget": 2,
+      "used": 0,
+      "receiverMask": 2,
+      "poolMask": 6,
+      "receiverReach": 4,
+      "pooledReach": 16,
+      "soloUnion": 6,
+      "synergy": 0,
+      "lostSolo": 2,
+      "unreachableFromPool": 240,
+      "routingGap": 12,
+      "parity": false,
+      "schedule": []
+    },
+    {
+      "condition": "A-lost",
+      "assignment": [
+        null,
+        1,
+        2
+      ],
+      "topology": "none",
+      "budget": 3,
+      "used": 0,
+      "receiverMask": 2,
+      "poolMask": 6,
+      "receiverReach": 4,
+      "pooledReach": 16,
+      "soloUnion": 6,
+      "synergy": 0,
+      "lostSolo": 2,
+      "unreachableFromPool": 240,
+      "routingGap": 12,
+      "parity": false,
+      "schedule": []
+    },
+    {
+      "condition": "A-lost",
+      "assignment": [
+        null,
+        1,
+        2
+      ],
+      "topology": "none",
+      "budget": 4,
+      "used": 0,
+      "receiverMask": 2,
+      "poolMask": 6,
+      "receiverReach": 4,
+      "pooledReach": 16,
+      "soloUnion": 6,
+      "synergy": 0,
+      "lostSolo": 2,
+      "unreachableFromPool": 240,
+      "routingGap": 12,
+      "parity": false,
+      "schedule": []
+    },
+    {
+      "condition": "A-lost",
+      "assignment": [
+        null,
+        1,
+        2
+      ],
+      "topology": "direct",
+      "budget": 0,
+      "used": 0,
+      "receiverMask": 2,
+      "poolMask": 6,
+      "receiverReach": 4,
+      "pooledReach": 16,
+      "soloUnion": 6,
+      "synergy": 0,
+      "lostSolo": 2,
+      "unreachableFromPool": 240,
+      "routingGap": 12,
+      "parity": false,
+      "schedule": []
+    },
+    {
+      "condition": "A-lost",
+      "assignment": [
+        null,
+        1,
+        2
+      ],
+      "topology": "direct",
+      "budget": 1,
+      "used": 1,
+      "receiverMask": 6,
+      "poolMask": 6,
+      "receiverReach": 16,
+      "pooledReach": 16,
+      "soloUnion": 6,
+      "synergy": 10,
+      "lostSolo": 0,
+      "unreachableFromPool": 240,
+      "routingGap": 0,
+      "parity": false,
+      "schedule": [
+        {
+          "from": 2,
+          "to": 1,
+          "bit": 2
+        }
+      ]
+    },
+    {
+      "condition": "A-lost",
+      "assignment": [
+        null,
+        1,
+        2
+      ],
+      "topology": "direct",
+      "budget": 2,
+      "used": 1,
+      "receiverMask": 6,
+      "poolMask": 6,
+      "receiverReach": 16,
+      "pooledReach": 16,
+      "soloUnion": 6,
+      "synergy": 10,
+      "lostSolo": 0,
+      "unreachableFromPool": 240,
+      "routingGap": 0,
+      "parity": false,
+      "schedule": [
+        {
+          "from": 2,
+          "to": 1,
+          "bit": 2
+        }
+      ]
+    },
+    {
+      "condition": "A-lost",
+      "assignment": [
+        null,
+        1,
+        2
+      ],
+      "topology": "direct",
+      "budget": 3,
+      "used": 1,
+      "receiverMask": 6,
+      "poolMask": 6,
+      "receiverReach": 16,
+      "pooledReach": 16,
+      "soloUnion": 6,
+      "synergy": 10,
+      "lostSolo": 0,
+      "unreachableFromPool": 240,
+      "routingGap": 0,
+      "parity": false,
+      "schedule": [
+        {
+          "from": 2,
+          "to": 1,
+          "bit": 2
+        }
+      ]
+    },
+    {
+      "condition": "A-lost",
+      "assignment": [
+        null,
+        1,
+        2
+      ],
+      "topology": "direct",
+      "budget": 4,
+      "used": 1,
+      "receiverMask": 6,
+      "poolMask": 6,
+      "receiverReach": 16,
+      "pooledReach": 16,
+      "soloUnion": 6,
+      "synergy": 10,
+      "lostSolo": 0,
+      "unreachableFromPool": 240,
+      "routingGap": 0,
+      "parity": false,
+      "schedule": [
+        {
+          "from": 2,
+          "to": 1,
+          "bit": 2
+        }
+      ]
+    },
+    {
+      "condition": "A-lost",
+      "assignment": [
+        null,
+        1,
+        2
+      ],
+      "topology": "relay",
+      "budget": 0,
+      "used": 0,
+      "receiverMask": 2,
+      "poolMask": 6,
+      "receiverReach": 4,
+      "pooledReach": 16,
+      "soloUnion": 6,
+      "synergy": 0,
+      "lostSolo": 2,
+      "unreachableFromPool": 240,
+      "routingGap": 12,
+      "parity": false,
+      "schedule": []
+    },
+    {
+      "condition": "A-lost",
+      "assignment": [
+        null,
+        1,
+        2
+      ],
+      "topology": "relay",
+      "budget": 1,
+      "used": 1,
+      "receiverMask": 6,
+      "poolMask": 6,
+      "receiverReach": 16,
+      "pooledReach": 16,
+      "soloUnion": 6,
+      "synergy": 10,
+      "lostSolo": 0,
+      "unreachableFromPool": 240,
+      "routingGap": 0,
+      "parity": false,
+      "schedule": [
+        {
+          "from": 2,
+          "to": 1,
+          "bit": 2
+        }
+      ]
+    },
+    {
+      "condition": "A-lost",
+      "assignment": [
+        null,
+        1,
+        2
+      ],
+      "topology": "relay",
+      "budget": 2,
+      "used": 1,
+      "receiverMask": 6,
+      "poolMask": 6,
+      "receiverReach": 16,
+      "pooledReach": 16,
+      "soloUnion": 6,
+      "synergy": 10,
+      "lostSolo": 0,
+      "unreachableFromPool": 240,
+      "routingGap": 0,
+      "parity": false,
+      "schedule": [
+        {
+          "from": 2,
+          "to": 1,
+          "bit": 2
+        }
+      ]
+    },
+    {
+      "condition": "A-lost",
+      "assignment": [
+        null,
+        1,
+        2
+      ],
+      "topology": "relay",
+      "budget": 3,
+      "used": 1,
+      "receiverMask": 6,
+      "poolMask": 6,
+      "receiverReach": 16,
+      "pooledReach": 16,
+      "soloUnion": 6,
+      "synergy": 10,
+      "lostSolo": 0,
+      "unreachableFromPool": 240,
+      "routingGap": 0,
+      "parity": false,
+      "schedule": [
+        {
+          "from": 2,
+          "to": 1,
+          "bit": 2
+        }
+      ]
+    },
+    {
+      "condition": "A-lost",
+      "assignment": [
+        null,
+        1,
+        2
+      ],
+      "topology": "relay",
+      "budget": 4,
+      "used": 1,
+      "receiverMask": 6,
+      "poolMask": 6,
+      "receiverReach": 16,
+      "pooledReach": 16,
+      "soloUnion": 6,
+      "synergy": 10,
+      "lostSolo": 0,
+      "unreachableFromPool": 240,
+      "routingGap": 0,
+      "parity": false,
+      "schedule": [
+        {
+          "from": 2,
+          "to": 1,
+          "bit": 2
+        }
+      ]
+    },
+    {
+      "condition": "A-lost",
+      "assignment": [
+        null,
+        1,
+        2
+      ],
+      "topology": "full",
+      "budget": 0,
+      "used": 0,
+      "receiverMask": 2,
+      "poolMask": 6,
+      "receiverReach": 4,
+      "pooledReach": 16,
+      "soloUnion": 6,
+      "synergy": 0,
+      "lostSolo": 2,
+      "unreachableFromPool": 240,
+      "routingGap": 12,
+      "parity": false,
+      "schedule": []
+    },
+    {
+      "condition": "A-lost",
+      "assignment": [
+        null,
+        1,
+        2
+      ],
+      "topology": "full",
+      "budget": 1,
+      "used": 1,
+      "receiverMask": 6,
+      "poolMask": 6,
+      "receiverReach": 16,
+      "pooledReach": 16,
+      "soloUnion": 6,
+      "synergy": 10,
+      "lostSolo": 0,
+      "unreachableFromPool": 240,
+      "routingGap": 0,
+      "parity": false,
+      "schedule": [
+        {
+          "from": 2,
+          "to": 1,
+          "bit": 2
+        }
+      ]
+    },
+    {
+      "condition": "A-lost",
+      "assignment": [
+        null,
+        1,
+        2
+      ],
+      "topology": "full",
+      "budget": 2,
+      "used": 1,
+      "receiverMask": 6,
+      "poolMask": 6,
+      "receiverReach": 16,
+      "pooledReach": 16,
+      "soloUnion": 6,
+      "synergy": 10,
+      "lostSolo": 0,
+      "unreachableFromPool": 240,
+      "routingGap": 0,
+      "parity": false,
+      "schedule": [
+        {
+          "from": 2,
+          "to": 1,
+          "bit": 2
+        }
+      ]
+    },
+    {
+      "condition": "A-lost",
+      "assignment": [
+        null,
+        1,
+        2
+      ],
+      "topology": "full",
+      "budget": 3,
+      "used": 1,
+      "receiverMask": 6,
+      "poolMask": 6,
+      "receiverReach": 16,
+      "pooledReach": 16,
+      "soloUnion": 6,
+      "synergy": 10,
+      "lostSolo": 0,
+      "unreachableFromPool": 240,
+      "routingGap": 0,
+      "parity": false,
+      "schedule": [
+        {
+          "from": 2,
+          "to": 1,
+          "bit": 2
+        }
+      ]
+    },
+    {
+      "condition": "A-lost",
+      "assignment": [
+        null,
+        1,
+        2
+      ],
+      "topology": "full",
+      "budget": 4,
+      "used": 1,
+      "receiverMask": 6,
+      "poolMask": 6,
+      "receiverReach": 16,
+      "pooledReach": 16,
+      "soloUnion": 6,
+      "synergy": 10,
+      "lostSolo": 0,
+      "unreachableFromPool": 240,
+      "routingGap": 0,
+      "parity": false,
+      "schedule": [
+        {
+          "from": 2,
+          "to": 1,
+          "bit": 2
+        }
+      ]
+    },
+    {
+      "condition": "A-cloned-B",
+      "assignment": [
+        1,
+        1,
+        2
+      ],
+      "topology": "none",
+      "budget": 0,
+      "used": 0,
+      "receiverMask": 2,
+      "poolMask": 6,
+      "receiverReach": 4,
+      "pooledReach": 16,
+      "soloUnion": 6,
+      "synergy": 0,
+      "lostSolo": 2,
+      "unreachableFromPool": 240,
+      "routingGap": 12,
+      "parity": false,
+      "schedule": []
+    },
+    {
+      "condition": "A-cloned-B",
+      "assignment": [
+        1,
+        1,
+        2
+      ],
+      "topology": "none",
+      "budget": 1,
+      "used": 0,
+      "receiverMask": 2,
+      "poolMask": 6,
+      "receiverReach": 4,
+      "pooledReach": 16,
+      "soloUnion": 6,
+      "synergy": 0,
+      "lostSolo": 2,
+      "unreachableFromPool": 240,
+      "routingGap": 12,
+      "parity": false,
+      "schedule": []
+    },
+    {
+      "condition": "A-cloned-B",
+      "assignment": [
+        1,
+        1,
+        2
+      ],
+      "topology": "none",
+      "budget": 2,
+      "used": 0,
+      "receiverMask": 2,
+      "poolMask": 6,
+      "receiverReach": 4,
+      "pooledReach": 16,
+      "soloUnion": 6,
+      "synergy": 0,
+      "lostSolo": 2,
+      "unreachableFromPool": 240,
+      "routingGap": 12,
+      "parity": false,
+      "schedule": []
+    },
+    {
+      "condition": "A-cloned-B",
+      "assignment": [
+        1,
+        1,
+        2
+      ],
+      "topology": "none",
+      "budget": 3,
+      "used": 0,
+      "receiverMask": 2,
+      "poolMask": 6,
+      "receiverReach": 4,
+      "pooledReach": 16,
+      "soloUnion": 6,
+      "synergy": 0,
+      "lostSolo": 2,
+      "unreachableFromPool": 240,
+      "routingGap": 12,
+      "parity": false,
+      "schedule": []
+    },
+    {
+      "condition": "A-cloned-B",
+      "assignment": [
+        1,
+        1,
+        2
+      ],
+      "topology": "none",
+      "budget": 4,
+      "used": 0,
+      "receiverMask": 2,
+      "poolMask": 6,
+      "receiverReach": 4,
+      "pooledReach": 16,
+      "soloUnion": 6,
+      "synergy": 0,
+      "lostSolo": 2,
+      "unreachableFromPool": 240,
+      "routingGap": 12,
+      "parity": false,
+      "schedule": []
+    },
+    {
+      "condition": "A-cloned-B",
+      "assignment": [
+        1,
+        1,
+        2
+      ],
+      "topology": "direct",
+      "budget": 0,
+      "used": 0,
+      "receiverMask": 2,
+      "poolMask": 6,
+      "receiverReach": 4,
+      "pooledReach": 16,
+      "soloUnion": 6,
+      "synergy": 0,
+      "lostSolo": 2,
+      "unreachableFromPool": 240,
+      "routingGap": 12,
+      "parity": false,
+      "schedule": []
+    },
+    {
+      "condition": "A-cloned-B",
+      "assignment": [
+        1,
+        1,
+        2
+      ],
+      "topology": "direct",
+      "budget": 1,
+      "used": 1,
+      "receiverMask": 6,
+      "poolMask": 6,
+      "receiverReach": 16,
+      "pooledReach": 16,
+      "soloUnion": 6,
+      "synergy": 10,
+      "lostSolo": 0,
+      "unreachableFromPool": 240,
+      "routingGap": 0,
+      "parity": false,
+      "schedule": [
+        {
+          "from": 2,
+          "to": 1,
+          "bit": 2
+        }
+      ]
+    },
+    {
+      "condition": "A-cloned-B",
+      "assignment": [
+        1,
+        1,
+        2
+      ],
+      "topology": "direct",
+      "budget": 2,
+      "used": 1,
+      "receiverMask": 6,
+      "poolMask": 6,
+      "receiverReach": 16,
+      "pooledReach": 16,
+      "soloUnion": 6,
+      "synergy": 10,
+      "lostSolo": 0,
+      "unreachableFromPool": 240,
+      "routingGap": 0,
+      "parity": false,
+      "schedule": [
+        {
+          "from": 2,
+          "to": 1,
+          "bit": 2
+        }
+      ]
+    },
+    {
+      "condition": "A-cloned-B",
+      "assignment": [
+        1,
+        1,
+        2
+      ],
+      "topology": "direct",
+      "budget": 3,
+      "used": 1,
+      "receiverMask": 6,
+      "poolMask": 6,
+      "receiverReach": 16,
+      "pooledReach": 16,
+      "soloUnion": 6,
+      "synergy": 10,
+      "lostSolo": 0,
+      "unreachableFromPool": 240,
+      "routingGap": 0,
+      "parity": false,
+      "schedule": [
+        {
+          "from": 2,
+          "to": 1,
+          "bit": 2
+        }
+      ]
+    },
+    {
+      "condition": "A-cloned-B",
+      "assignment": [
+        1,
+        1,
+        2
+      ],
+      "topology": "direct",
+      "budget": 4,
+      "used": 1,
+      "receiverMask": 6,
+      "poolMask": 6,
+      "receiverReach": 16,
+      "pooledReach": 16,
+      "soloUnion": 6,
+      "synergy": 10,
+      "lostSolo": 0,
+      "unreachableFromPool": 240,
+      "routingGap": 0,
+      "parity": false,
+      "schedule": [
+        {
+          "from": 2,
+          "to": 1,
+          "bit": 2
+        }
+      ]
+    },
+    {
+      "condition": "A-cloned-B",
+      "assignment": [
+        1,
+        1,
+        2
+      ],
+      "topology": "relay",
+      "budget": 0,
+      "used": 0,
+      "receiverMask": 2,
+      "poolMask": 6,
+      "receiverReach": 4,
+      "pooledReach": 16,
+      "soloUnion": 6,
+      "synergy": 0,
+      "lostSolo": 2,
+      "unreachableFromPool": 240,
+      "routingGap": 12,
+      "parity": false,
+      "schedule": []
+    },
+    {
+      "condition": "A-cloned-B",
+      "assignment": [
+        1,
+        1,
+        2
+      ],
+      "topology": "relay",
+      "budget": 1,
+      "used": 1,
+      "receiverMask": 6,
+      "poolMask": 6,
+      "receiverReach": 16,
+      "pooledReach": 16,
+      "soloUnion": 6,
+      "synergy": 10,
+      "lostSolo": 0,
+      "unreachableFromPool": 240,
+      "routingGap": 0,
+      "parity": false,
+      "schedule": [
+        {
+          "from": 2,
+          "to": 1,
+          "bit": 2
+        }
+      ]
+    },
+    {
+      "condition": "A-cloned-B",
+      "assignment": [
+        1,
+        1,
+        2
+      ],
+      "topology": "relay",
+      "budget": 2,
+      "used": 1,
+      "receiverMask": 6,
+      "poolMask": 6,
+      "receiverReach": 16,
+      "pooledReach": 16,
+      "soloUnion": 6,
+      "synergy": 10,
+      "lostSolo": 0,
+      "unreachableFromPool": 240,
+      "routingGap": 0,
+      "parity": false,
+      "schedule": [
+        {
+          "from": 2,
+          "to": 1,
+          "bit": 2
+        }
+      ]
+    },
+    {
+      "condition": "A-cloned-B",
+      "assignment": [
+        1,
+        1,
+        2
+      ],
+      "topology": "relay",
+      "budget": 3,
+      "used": 1,
+      "receiverMask": 6,
+      "poolMask": 6,
+      "receiverReach": 16,
+      "pooledReach": 16,
+      "soloUnion": 6,
+      "synergy": 10,
+      "lostSolo": 0,
+      "unreachableFromPool": 240,
+      "routingGap": 0,
+      "parity": false,
+      "schedule": [
+        {
+          "from": 2,
+          "to": 1,
+          "bit": 2
+        }
+      ]
+    },
+    {
+      "condition": "A-cloned-B",
+      "assignment": [
+        1,
+        1,
+        2
+      ],
+      "topology": "relay",
+      "budget": 4,
+      "used": 1,
+      "receiverMask": 6,
+      "poolMask": 6,
+      "receiverReach": 16,
+      "pooledReach": 16,
+      "soloUnion": 6,
+      "synergy": 10,
+      "lostSolo": 0,
+      "unreachableFromPool": 240,
+      "routingGap": 0,
+      "parity": false,
+      "schedule": [
+        {
+          "from": 2,
+          "to": 1,
+          "bit": 2
+        }
+      ]
+    },
+    {
+      "condition": "A-cloned-B",
+      "assignment": [
+        1,
+        1,
+        2
+      ],
+      "topology": "full",
+      "budget": 0,
+      "used": 0,
+      "receiverMask": 2,
+      "poolMask": 6,
+      "receiverReach": 4,
+      "pooledReach": 16,
+      "soloUnion": 6,
+      "synergy": 0,
+      "lostSolo": 2,
+      "unreachableFromPool": 240,
+      "routingGap": 12,
+      "parity": false,
+      "schedule": []
+    },
+    {
+      "condition": "A-cloned-B",
+      "assignment": [
+        1,
+        1,
+        2
+      ],
+      "topology": "full",
+      "budget": 1,
+      "used": 1,
+      "receiverMask": 6,
+      "poolMask": 6,
+      "receiverReach": 16,
+      "pooledReach": 16,
+      "soloUnion": 6,
+      "synergy": 10,
+      "lostSolo": 0,
+      "unreachableFromPool": 240,
+      "routingGap": 0,
+      "parity": false,
+      "schedule": [
+        {
+          "from": 2,
+          "to": 1,
+          "bit": 2
+        }
+      ]
+    },
+    {
+      "condition": "A-cloned-B",
+      "assignment": [
+        1,
+        1,
+        2
+      ],
+      "topology": "full",
+      "budget": 2,
+      "used": 1,
+      "receiverMask": 6,
+      "poolMask": 6,
+      "receiverReach": 16,
+      "pooledReach": 16,
+      "soloUnion": 6,
+      "synergy": 10,
+      "lostSolo": 0,
+      "unreachableFromPool": 240,
+      "routingGap": 0,
+      "parity": false,
+      "schedule": [
+        {
+          "from": 2,
+          "to": 1,
+          "bit": 2
+        }
+      ]
+    },
+    {
+      "condition": "A-cloned-B",
+      "assignment": [
+        1,
+        1,
+        2
+      ],
+      "topology": "full",
+      "budget": 3,
+      "used": 1,
+      "receiverMask": 6,
+      "poolMask": 6,
+      "receiverReach": 16,
+      "pooledReach": 16,
+      "soloUnion": 6,
+      "synergy": 10,
+      "lostSolo": 0,
+      "unreachableFromPool": 240,
+      "routingGap": 0,
+      "parity": false,
+      "schedule": [
+        {
+          "from": 2,
+          "to": 1,
+          "bit": 2
+        }
+      ]
+    },
+    {
+      "condition": "A-cloned-B",
+      "assignment": [
+        1,
+        1,
+        2
+      ],
+      "topology": "full",
+      "budget": 4,
+      "used": 1,
+      "receiverMask": 6,
+      "poolMask": 6,
+      "receiverReach": 16,
+      "pooledReach": 16,
+      "soloUnion": 6,
+      "synergy": 10,
+      "lostSolo": 0,
+      "unreachableFromPool": 240,
+      "routingGap": 0,
+      "parity": false,
+      "schedule": [
+        {
+          "from": 2,
+          "to": 1,
+          "bit": 2
+        }
+      ]
+    },
+    {
+      "condition": "A-restored",
+      "assignment": [
+        0,
+        1,
+        2
+      ],
+      "topology": "none",
+      "budget": 0,
+      "used": 0,
+      "receiverMask": 2,
+      "poolMask": 7,
+      "receiverReach": 4,
+      "pooledReach": 256,
+      "soloUnion": 8,
+      "synergy": 0,
+      "lostSolo": 4,
+      "unreachableFromPool": 0,
+      "routingGap": 252,
+      "parity": false,
+      "schedule": []
+    },
+    {
+      "condition": "A-restored",
+      "assignment": [
+        0,
+        1,
+        2
+      ],
+      "topology": "none",
+      "budget": 1,
+      "used": 0,
+      "receiverMask": 2,
+      "poolMask": 7,
+      "receiverReach": 4,
+      "pooledReach": 256,
+      "soloUnion": 8,
+      "synergy": 0,
+      "lostSolo": 4,
+      "unreachableFromPool": 0,
+      "routingGap": 252,
+      "parity": false,
+      "schedule": []
+    },
+    {
+      "condition": "A-restored",
+      "assignment": [
+        0,
+        1,
+        2
+      ],
+      "topology": "none",
+      "budget": 2,
+      "used": 0,
+      "receiverMask": 2,
+      "poolMask": 7,
+      "receiverReach": 4,
+      "pooledReach": 256,
+      "soloUnion": 8,
+      "synergy": 0,
+      "lostSolo": 4,
+      "unreachableFromPool": 0,
+      "routingGap": 252,
+      "parity": false,
+      "schedule": []
+    },
+    {
+      "condition": "A-restored",
+      "assignment": [
+        0,
+        1,
+        2
+      ],
+      "topology": "none",
+      "budget": 3,
+      "used": 0,
+      "receiverMask": 2,
+      "poolMask": 7,
+      "receiverReach": 4,
+      "pooledReach": 256,
+      "soloUnion": 8,
+      "synergy": 0,
+      "lostSolo": 4,
+      "unreachableFromPool": 0,
+      "routingGap": 252,
+      "parity": false,
+      "schedule": []
+    },
+    {
+      "condition": "A-restored",
+      "assignment": [
+        0,
+        1,
+        2
+      ],
+      "topology": "none",
+      "budget": 4,
+      "used": 0,
+      "receiverMask": 2,
+      "poolMask": 7,
+      "receiverReach": 4,
+      "pooledReach": 256,
+      "soloUnion": 8,
+      "synergy": 0,
+      "lostSolo": 4,
+      "unreachableFromPool": 0,
+      "routingGap": 252,
+      "parity": false,
+      "schedule": []
+    },
+    {
+      "condition": "A-restored",
+      "assignment": [
+        0,
+        1,
+        2
+      ],
+      "topology": "direct",
+      "budget": 0,
+      "used": 0,
+      "receiverMask": 2,
+      "poolMask": 7,
+      "receiverReach": 4,
+      "pooledReach": 256,
+      "soloUnion": 8,
+      "synergy": 0,
+      "lostSolo": 4,
+      "unreachableFromPool": 0,
+      "routingGap": 252,
+      "parity": false,
+      "schedule": []
+    },
+    {
+      "condition": "A-restored",
+      "assignment": [
+        0,
+        1,
+        2
+      ],
+      "topology": "direct",
+      "budget": 1,
+      "used": 1,
+      "receiverMask": 3,
+      "poolMask": 7,
+      "receiverReach": 16,
+      "pooledReach": 256,
+      "soloUnion": 8,
+      "synergy": 10,
+      "lostSolo": 2,
+      "unreachableFromPool": 0,
+      "routingGap": 240,
+      "parity": false,
+      "schedule": [
+        {
+          "from": 0,
+          "to": 1,
+          "bit": 0
+        }
+      ]
+    },
+    {
+      "condition": "A-restored",
+      "assignment": [
+        0,
+        1,
+        2
+      ],
+      "topology": "direct",
+      "budget": 2,
+      "used": 2,
+      "receiverMask": 7,
+      "poolMask": 7,
+      "receiverReach": 256,
+      "pooledReach": 256,
+      "soloUnion": 8,
+      "synergy": 248,
+      "lostSolo": 0,
+      "unreachableFromPool": 0,
+      "routingGap": 0,
+      "parity": true,
+      "schedule": [
+        {
+          "from": 0,
+          "to": 1,
+          "bit": 0
+        },
+        {
+          "from": 2,
+          "to": 1,
+          "bit": 2
+        }
+      ]
+    },
+    {
+      "condition": "A-restored",
+      "assignment": [
+        0,
+        1,
+        2
+      ],
+      "topology": "direct",
+      "budget": 3,
+      "used": 2,
+      "receiverMask": 7,
+      "poolMask": 7,
+      "receiverReach": 256,
+      "pooledReach": 256,
+      "soloUnion": 8,
+      "synergy": 248,
+      "lostSolo": 0,
+      "unreachableFromPool": 0,
+      "routingGap": 0,
+      "parity": true,
+      "schedule": [
+        {
+          "from": 0,
+          "to": 1,
+          "bit": 0
+        },
+        {
+          "from": 2,
+          "to": 1,
+          "bit": 2
+        }
+      ]
+    },
+    {
+      "condition": "A-restored",
+      "assignment": [
+        0,
+        1,
+        2
+      ],
+      "topology": "direct",
+      "budget": 4,
+      "used": 2,
+      "receiverMask": 7,
+      "poolMask": 7,
+      "receiverReach": 256,
+      "pooledReach": 256,
+      "soloUnion": 8,
+      "synergy": 248,
+      "lostSolo": 0,
+      "unreachableFromPool": 0,
+      "routingGap": 0,
+      "parity": true,
+      "schedule": [
+        {
+          "from": 0,
+          "to": 1,
+          "bit": 0
+        },
+        {
+          "from": 2,
+          "to": 1,
+          "bit": 2
+        }
+      ]
+    },
+    {
+      "condition": "A-restored",
+      "assignment": [
+        0,
+        1,
+        2
+      ],
+      "topology": "relay",
+      "budget": 0,
+      "used": 0,
+      "receiverMask": 2,
+      "poolMask": 7,
+      "receiverReach": 4,
+      "pooledReach": 256,
+      "soloUnion": 8,
+      "synergy": 0,
+      "lostSolo": 4,
+      "unreachableFromPool": 0,
+      "routingGap": 252,
+      "parity": false,
+      "schedule": []
+    },
+    {
+      "condition": "A-restored",
+      "assignment": [
+        0,
+        1,
+        2
+      ],
+      "topology": "relay",
+      "budget": 1,
+      "used": 1,
+      "receiverMask": 6,
+      "poolMask": 7,
+      "receiverReach": 16,
+      "pooledReach": 256,
+      "soloUnion": 8,
+      "synergy": 10,
+      "lostSolo": 2,
+      "unreachableFromPool": 0,
+      "routingGap": 240,
+      "parity": false,
+      "schedule": [
+        {
+          "from": 2,
+          "to": 1,
+          "bit": 2
+        }
+      ]
+    },
+    {
+      "condition": "A-restored",
+      "assignment": [
+        0,
+        1,
+        2
+      ],
+      "topology": "relay",
+      "budget": 2,
+      "used": 1,
+      "receiverMask": 6,
+      "poolMask": 7,
+      "receiverReach": 16,
+      "pooledReach": 256,
+      "soloUnion": 8,
+      "synergy": 10,
+      "lostSolo": 2,
+      "unreachableFromPool": 0,
+      "routingGap": 240,
+      "parity": false,
+      "schedule": [
+        {
+          "from": 2,
+          "to": 1,
+          "bit": 2
+        }
+      ]
+    },
+    {
+      "condition": "A-restored",
+      "assignment": [
+        0,
+        1,
+        2
+      ],
+      "topology": "relay",
+      "budget": 3,
+      "used": 3,
+      "receiverMask": 7,
+      "poolMask": 7,
+      "receiverReach": 256,
+      "pooledReach": 256,
+      "soloUnion": 8,
+      "synergy": 248,
+      "lostSolo": 0,
+      "unreachableFromPool": 0,
+      "routingGap": 0,
+      "parity": true,
+      "schedule": [
+        {
+          "from": 0,
+          "to": 2,
+          "bit": 0
+        },
+        {
+          "from": 2,
+          "to": 1,
+          "bit": 0
+        },
+        {
+          "from": 2,
+          "to": 1,
+          "bit": 2
+        }
+      ]
+    },
+    {
+      "condition": "A-restored",
+      "assignment": [
+        0,
+        1,
+        2
+      ],
+      "topology": "relay",
+      "budget": 4,
+      "used": 3,
+      "receiverMask": 7,
+      "poolMask": 7,
+      "receiverReach": 256,
+      "pooledReach": 256,
+      "soloUnion": 8,
+      "synergy": 248,
+      "lostSolo": 0,
+      "unreachableFromPool": 0,
+      "routingGap": 0,
+      "parity": true,
+      "schedule": [
+        {
+          "from": 0,
+          "to": 2,
+          "bit": 0
+        },
+        {
+          "from": 2,
+          "to": 1,
+          "bit": 0
+        },
+        {
+          "from": 2,
+          "to": 1,
+          "bit": 2
+        }
+      ]
+    },
+    {
+      "condition": "A-restored",
+      "assignment": [
+        0,
+        1,
+        2
+      ],
+      "topology": "full",
+      "budget": 0,
+      "used": 0,
+      "receiverMask": 2,
+      "poolMask": 7,
+      "receiverReach": 4,
+      "pooledReach": 256,
+      "soloUnion": 8,
+      "synergy": 0,
+      "lostSolo": 4,
+      "unreachableFromPool": 0,
+      "routingGap": 252,
+      "parity": false,
+      "schedule": []
+    },
+    {
+      "condition": "A-restored",
+      "assignment": [
+        0,
+        1,
+        2
+      ],
+      "topology": "full",
+      "budget": 1,
+      "used": 1,
+      "receiverMask": 3,
+      "poolMask": 7,
+      "receiverReach": 16,
+      "pooledReach": 256,
+      "soloUnion": 8,
+      "synergy": 10,
+      "lostSolo": 2,
+      "unreachableFromPool": 0,
+      "routingGap": 240,
+      "parity": false,
+      "schedule": [
+        {
+          "from": 0,
+          "to": 1,
+          "bit": 0
+        }
+      ]
+    },
+    {
+      "condition": "A-restored",
+      "assignment": [
+        0,
+        1,
+        2
+      ],
+      "topology": "full",
+      "budget": 2,
+      "used": 2,
+      "receiverMask": 7,
+      "poolMask": 7,
+      "receiverReach": 256,
+      "pooledReach": 256,
+      "soloUnion": 8,
+      "synergy": 248,
+      "lostSolo": 0,
+      "unreachableFromPool": 0,
+      "routingGap": 0,
+      "parity": true,
+      "schedule": [
+        {
+          "from": 0,
+          "to": 1,
+          "bit": 0
+        },
+        {
+          "from": 2,
+          "to": 1,
+          "bit": 2
+        }
+      ]
+    },
+    {
+      "condition": "A-restored",
+      "assignment": [
+        0,
+        1,
+        2
+      ],
+      "topology": "full",
+      "budget": 3,
+      "used": 2,
+      "receiverMask": 7,
+      "poolMask": 7,
+      "receiverReach": 256,
+      "pooledReach": 256,
+      "soloUnion": 8,
+      "synergy": 248,
+      "lostSolo": 0,
+      "unreachableFromPool": 0,
+      "routingGap": 0,
+      "parity": true,
+      "schedule": [
+        {
+          "from": 0,
+          "to": 1,
+          "bit": 0
+        },
+        {
+          "from": 2,
+          "to": 1,
+          "bit": 2
+        }
+      ]
+    },
+    {
+      "condition": "A-restored",
+      "assignment": [
+        0,
+        1,
+        2
+      ],
+      "topology": "full",
+      "budget": 4,
+      "used": 2,
+      "receiverMask": 7,
+      "poolMask": 7,
+      "receiverReach": 256,
+      "pooledReach": 256,
+      "soloUnion": 8,
+      "synergy": 248,
+      "lostSolo": 0,
+      "unreachableFromPool": 0,
+      "routingGap": 0,
+      "parity": true,
+      "schedule": [
+        {
+          "from": 0,
+          "to": 1,
+          "bit": 0
+        },
+        {
+          "from": 2,
+          "to": 1,
+          "bit": 2
+        }
+      ]
+    },
+    {
+      "condition": "C-lost",
+      "assignment": [
+        0,
+        1,
+        null
+      ],
+      "topology": "none",
+      "budget": 0,
+      "used": 0,
+      "receiverMask": 2,
+      "poolMask": 3,
+      "receiverReach": 4,
+      "pooledReach": 16,
+      "soloUnion": 6,
+      "synergy": 0,
+      "lostSolo": 2,
+      "unreachableFromPool": 240,
+      "routingGap": 12,
+      "parity": false,
+      "schedule": []
+    },
+    {
+      "condition": "C-lost",
+      "assignment": [
+        0,
+        1,
+        null
+      ],
+      "topology": "none",
+      "budget": 1,
+      "used": 0,
+      "receiverMask": 2,
+      "poolMask": 3,
+      "receiverReach": 4,
+      "pooledReach": 16,
+      "soloUnion": 6,
+      "synergy": 0,
+      "lostSolo": 2,
+      "unreachableFromPool": 240,
+      "routingGap": 12,
+      "parity": false,
+      "schedule": []
+    },
+    {
+      "condition": "C-lost",
+      "assignment": [
+        0,
+        1,
+        null
+      ],
+      "topology": "none",
+      "budget": 2,
+      "used": 0,
+      "receiverMask": 2,
+      "poolMask": 3,
+      "receiverReach": 4,
+      "pooledReach": 16,
+      "soloUnion": 6,
+      "synergy": 0,
+      "lostSolo": 2,
+      "unreachableFromPool": 240,
+      "routingGap": 12,
+      "parity": false,
+      "schedule": []
+    },
+    {
+      "condition": "C-lost",
+      "assignment": [
+        0,
+        1,
+        null
+      ],
+      "topology": "none",
+      "budget": 3,
+      "used": 0,
+      "receiverMask": 2,
+      "poolMask": 3,
+      "receiverReach": 4,
+      "pooledReach": 16,
+      "soloUnion": 6,
+      "synergy": 0,
+      "lostSolo": 2,
+      "unreachableFromPool": 240,
+      "routingGap": 12,
+      "parity": false,
+      "schedule": []
+    },
+    {
+      "condition": "C-lost",
+      "assignment": [
+        0,
+        1,
+        null
+      ],
+      "topology": "none",
+      "budget": 4,
+      "used": 0,
+      "receiverMask": 2,
+      "poolMask": 3,
+      "receiverReach": 4,
+      "pooledReach": 16,
+      "soloUnion": 6,
+      "synergy": 0,
+      "lostSolo": 2,
+      "unreachableFromPool": 240,
+      "routingGap": 12,
+      "parity": false,
+      "schedule": []
+    },
+    {
+      "condition": "C-lost",
+      "assignment": [
+        0,
+        1,
+        null
+      ],
+      "topology": "direct",
+      "budget": 0,
+      "used": 0,
+      "receiverMask": 2,
+      "poolMask": 3,
+      "receiverReach": 4,
+      "pooledReach": 16,
+      "soloUnion": 6,
+      "synergy": 0,
+      "lostSolo": 2,
+      "unreachableFromPool": 240,
+      "routingGap": 12,
+      "parity": false,
+      "schedule": []
+    },
+    {
+      "condition": "C-lost",
+      "assignment": [
+        0,
+        1,
+        null
+      ],
+      "topology": "direct",
+      "budget": 1,
+      "used": 1,
+      "receiverMask": 3,
+      "poolMask": 3,
+      "receiverReach": 16,
+      "pooledReach": 16,
+      "soloUnion": 6,
+      "synergy": 10,
+      "lostSolo": 0,
+      "unreachableFromPool": 240,
+      "routingGap": 0,
+      "parity": false,
+      "schedule": [
+        {
+          "from": 0,
+          "to": 1,
+          "bit": 0
+        }
+      ]
+    },
+    {
+      "condition": "C-lost",
+      "assignment": [
+        0,
+        1,
+        null
+      ],
+      "topology": "direct",
+      "budget": 2,
+      "used": 1,
+      "receiverMask": 3,
+      "poolMask": 3,
+      "receiverReach": 16,
+      "pooledReach": 16,
+      "soloUnion": 6,
+      "synergy": 10,
+      "lostSolo": 0,
+      "unreachableFromPool": 240,
+      "routingGap": 0,
+      "parity": false,
+      "schedule": [
+        {
+          "from": 0,
+          "to": 1,
+          "bit": 0
+        }
+      ]
+    },
+    {
+      "condition": "C-lost",
+      "assignment": [
+        0,
+        1,
+        null
+      ],
+      "topology": "direct",
+      "budget": 3,
+      "used": 1,
+      "receiverMask": 3,
+      "poolMask": 3,
+      "receiverReach": 16,
+      "pooledReach": 16,
+      "soloUnion": 6,
+      "synergy": 10,
+      "lostSolo": 0,
+      "unreachableFromPool": 240,
+      "routingGap": 0,
+      "parity": false,
+      "schedule": [
+        {
+          "from": 0,
+          "to": 1,
+          "bit": 0
+        }
+      ]
+    },
+    {
+      "condition": "C-lost",
+      "assignment": [
+        0,
+        1,
+        null
+      ],
+      "topology": "direct",
+      "budget": 4,
+      "used": 1,
+      "receiverMask": 3,
+      "poolMask": 3,
+      "receiverReach": 16,
+      "pooledReach": 16,
+      "soloUnion": 6,
+      "synergy": 10,
+      "lostSolo": 0,
+      "unreachableFromPool": 240,
+      "routingGap": 0,
+      "parity": false,
+      "schedule": [
+        {
+          "from": 0,
+          "to": 1,
+          "bit": 0
+        }
+      ]
+    },
+    {
+      "condition": "C-lost",
+      "assignment": [
+        0,
+        1,
+        null
+      ],
+      "topology": "relay",
+      "budget": 0,
+      "used": 0,
+      "receiverMask": 2,
+      "poolMask": 3,
+      "receiverReach": 4,
+      "pooledReach": 16,
+      "soloUnion": 6,
+      "synergy": 0,
+      "lostSolo": 2,
+      "unreachableFromPool": 240,
+      "routingGap": 12,
+      "parity": false,
+      "schedule": []
+    },
+    {
+      "condition": "C-lost",
+      "assignment": [
+        0,
+        1,
+        null
+      ],
+      "topology": "relay",
+      "budget": 1,
+      "used": 0,
+      "receiverMask": 2,
+      "poolMask": 3,
+      "receiverReach": 4,
+      "pooledReach": 16,
+      "soloUnion": 6,
+      "synergy": 0,
+      "lostSolo": 2,
+      "unreachableFromPool": 240,
+      "routingGap": 12,
+      "parity": false,
+      "schedule": []
+    },
+    {
+      "condition": "C-lost",
+      "assignment": [
+        0,
+        1,
+        null
+      ],
+      "topology": "relay",
+      "budget": 2,
+      "used": 0,
+      "receiverMask": 2,
+      "poolMask": 3,
+      "receiverReach": 4,
+      "pooledReach": 16,
+      "soloUnion": 6,
+      "synergy": 0,
+      "lostSolo": 2,
+      "unreachableFromPool": 240,
+      "routingGap": 12,
+      "parity": false,
+      "schedule": []
+    },
+    {
+      "condition": "C-lost",
+      "assignment": [
+        0,
+        1,
+        null
+      ],
+      "topology": "relay",
+      "budget": 3,
+      "used": 0,
+      "receiverMask": 2,
+      "poolMask": 3,
+      "receiverReach": 4,
+      "pooledReach": 16,
+      "soloUnion": 6,
+      "synergy": 0,
+      "lostSolo": 2,
+      "unreachableFromPool": 240,
+      "routingGap": 12,
+      "parity": false,
+      "schedule": []
+    },
+    {
+      "condition": "C-lost",
+      "assignment": [
+        0,
+        1,
+        null
+      ],
+      "topology": "relay",
+      "budget": 4,
+      "used": 0,
+      "receiverMask": 2,
+      "poolMask": 3,
+      "receiverReach": 4,
+      "pooledReach": 16,
+      "soloUnion": 6,
+      "synergy": 0,
+      "lostSolo": 2,
+      "unreachableFromPool": 240,
+      "routingGap": 12,
+      "parity": false,
+      "schedule": []
+    },
+    {
+      "condition": "C-lost",
+      "assignment": [
+        0,
+        1,
+        null
+      ],
+      "topology": "full",
+      "budget": 0,
+      "used": 0,
+      "receiverMask": 2,
+      "poolMask": 3,
+      "receiverReach": 4,
+      "pooledReach": 16,
+      "soloUnion": 6,
+      "synergy": 0,
+      "lostSolo": 2,
+      "unreachableFromPool": 240,
+      "routingGap": 12,
+      "parity": false,
+      "schedule": []
+    },
+    {
+      "condition": "C-lost",
+      "assignment": [
+        0,
+        1,
+        null
+      ],
+      "topology": "full",
+      "budget": 1,
+      "used": 1,
+      "receiverMask": 3,
+      "poolMask": 3,
+      "receiverReach": 16,
+      "pooledReach": 16,
+      "soloUnion": 6,
+      "synergy": 10,
+      "lostSolo": 0,
+      "unreachableFromPool": 240,
+      "routingGap": 0,
+      "parity": false,
+      "schedule": [
+        {
+          "from": 0,
+          "to": 1,
+          "bit": 0
+        }
+      ]
+    },
+    {
+      "condition": "C-lost",
+      "assignment": [
+        0,
+        1,
+        null
+      ],
+      "topology": "full",
+      "budget": 2,
+      "used": 1,
+      "receiverMask": 3,
+      "poolMask": 3,
+      "receiverReach": 16,
+      "pooledReach": 16,
+      "soloUnion": 6,
+      "synergy": 10,
+      "lostSolo": 0,
+      "unreachableFromPool": 240,
+      "routingGap": 0,
+      "parity": false,
+      "schedule": [
+        {
+          "from": 0,
+          "to": 1,
+          "bit": 0
+        }
+      ]
+    },
+    {
+      "condition": "C-lost",
+      "assignment": [
+        0,
+        1,
+        null
+      ],
+      "topology": "full",
+      "budget": 3,
+      "used": 1,
+      "receiverMask": 3,
+      "poolMask": 3,
+      "receiverReach": 16,
+      "pooledReach": 16,
+      "soloUnion": 6,
+      "synergy": 10,
+      "lostSolo": 0,
+      "unreachableFromPool": 240,
+      "routingGap": 0,
+      "parity": false,
+      "schedule": [
+        {
+          "from": 0,
+          "to": 1,
+          "bit": 0
+        }
+      ]
+    },
+    {
+      "condition": "C-lost",
+      "assignment": [
+        0,
+        1,
+        null
+      ],
+      "topology": "full",
+      "budget": 4,
+      "used": 1,
+      "receiverMask": 3,
+      "poolMask": 3,
+      "receiverReach": 16,
+      "pooledReach": 16,
+      "soloUnion": 6,
+      "synergy": 10,
+      "lostSolo": 0,
+      "unreachableFromPool": 240,
+      "routingGap": 0,
+      "parity": false,
+      "schedule": [
+        {
+          "from": 0,
+          "to": 1,
+          "bit": 0
+        }
+      ]
+    },
+    {
+      "condition": "C-cloned-B",
+      "assignment": [
+        0,
+        1,
+        1
+      ],
+      "topology": "none",
+      "budget": 0,
+      "used": 0,
+      "receiverMask": 2,
+      "poolMask": 3,
+      "receiverReach": 4,
+      "pooledReach": 16,
+      "soloUnion": 6,
+      "synergy": 0,
+      "lostSolo": 2,
+      "unreachableFromPool": 240,
+      "routingGap": 12,
+      "parity": false,
+      "schedule": []
+    },
+    {
+      "condition": "C-cloned-B",
+      "assignment": [
+        0,
+        1,
+        1
+      ],
+      "topology": "none",
+      "budget": 1,
+      "used": 0,
+      "receiverMask": 2,
+      "poolMask": 3,
+      "receiverReach": 4,
+      "pooledReach": 16,
+      "soloUnion": 6,
+      "synergy": 0,
+      "lostSolo": 2,
+      "unreachableFromPool": 240,
+      "routingGap": 12,
+      "parity": false,
+      "schedule": []
+    },
+    {
+      "condition": "C-cloned-B",
+      "assignment": [
+        0,
+        1,
+        1
+      ],
+      "topology": "none",
+      "budget": 2,
+      "used": 0,
+      "receiverMask": 2,
+      "poolMask": 3,
+      "receiverReach": 4,
+      "pooledReach": 16,
+      "soloUnion": 6,
+      "synergy": 0,
+      "lostSolo": 2,
+      "unreachableFromPool": 240,
+      "routingGap": 12,
+      "parity": false,
+      "schedule": []
+    },
+    {
+      "condition": "C-cloned-B",
+      "assignment": [
+        0,
+        1,
+        1
+      ],
+      "topology": "none",
+      "budget": 3,
+      "used": 0,
+      "receiverMask": 2,
+      "poolMask": 3,
+      "receiverReach": 4,
+      "pooledReach": 16,
+      "soloUnion": 6,
+      "synergy": 0,
+      "lostSolo": 2,
+      "unreachableFromPool": 240,
+      "routingGap": 12,
+      "parity": false,
+      "schedule": []
+    },
+    {
+      "condition": "C-cloned-B",
+      "assignment": [
+        0,
+        1,
+        1
+      ],
+      "topology": "none",
+      "budget": 4,
+      "used": 0,
+      "receiverMask": 2,
+      "poolMask": 3,
+      "receiverReach": 4,
+      "pooledReach": 16,
+      "soloUnion": 6,
+      "synergy": 0,
+      "lostSolo": 2,
+      "unreachableFromPool": 240,
+      "routingGap": 12,
+      "parity": false,
+      "schedule": []
+    },
+    {
+      "condition": "C-cloned-B",
+      "assignment": [
+        0,
+        1,
+        1
+      ],
+      "topology": "direct",
+      "budget": 0,
+      "used": 0,
+      "receiverMask": 2,
+      "poolMask": 3,
+      "receiverReach": 4,
+      "pooledReach": 16,
+      "soloUnion": 6,
+      "synergy": 0,
+      "lostSolo": 2,
+      "unreachableFromPool": 240,
+      "routingGap": 12,
+      "parity": false,
+      "schedule": []
+    },
+    {
+      "condition": "C-cloned-B",
+      "assignment": [
+        0,
+        1,
+        1
+      ],
+      "topology": "direct",
+      "budget": 1,
+      "used": 1,
+      "receiverMask": 3,
+      "poolMask": 3,
+      "receiverReach": 16,
+      "pooledReach": 16,
+      "soloUnion": 6,
+      "synergy": 10,
+      "lostSolo": 0,
+      "unreachableFromPool": 240,
+      "routingGap": 0,
+      "parity": false,
+      "schedule": [
+        {
+          "from": 0,
+          "to": 1,
+          "bit": 0
+        }
+      ]
+    },
+    {
+      "condition": "C-cloned-B",
+      "assignment": [
+        0,
+        1,
+        1
+      ],
+      "topology": "direct",
+      "budget": 2,
+      "used": 1,
+      "receiverMask": 3,
+      "poolMask": 3,
+      "receiverReach": 16,
+      "pooledReach": 16,
+      "soloUnion": 6,
+      "synergy": 10,
+      "lostSolo": 0,
+      "unreachableFromPool": 240,
+      "routingGap": 0,
+      "parity": false,
+      "schedule": [
+        {
+          "from": 0,
+          "to": 1,
+          "bit": 0
+        }
+      ]
+    },
+    {
+      "condition": "C-cloned-B",
+      "assignment": [
+        0,
+        1,
+        1
+      ],
+      "topology": "direct",
+      "budget": 3,
+      "used": 1,
+      "receiverMask": 3,
+      "poolMask": 3,
+      "receiverReach": 16,
+      "pooledReach": 16,
+      "soloUnion": 6,
+      "synergy": 10,
+      "lostSolo": 0,
+      "unreachableFromPool": 240,
+      "routingGap": 0,
+      "parity": false,
+      "schedule": [
+        {
+          "from": 0,
+          "to": 1,
+          "bit": 0
+        }
+      ]
+    },
+    {
+      "condition": "C-cloned-B",
+      "assignment": [
+        0,
+        1,
+        1
+      ],
+      "topology": "direct",
+      "budget": 4,
+      "used": 1,
+      "receiverMask": 3,
+      "poolMask": 3,
+      "receiverReach": 16,
+      "pooledReach": 16,
+      "soloUnion": 6,
+      "synergy": 10,
+      "lostSolo": 0,
+      "unreachableFromPool": 240,
+      "routingGap": 0,
+      "parity": false,
+      "schedule": [
+        {
+          "from": 0,
+          "to": 1,
+          "bit": 0
+        }
+      ]
+    },
+    {
+      "condition": "C-cloned-B",
+      "assignment": [
+        0,
+        1,
+        1
+      ],
+      "topology": "relay",
+      "budget": 0,
+      "used": 0,
+      "receiverMask": 2,
+      "poolMask": 3,
+      "receiverReach": 4,
+      "pooledReach": 16,
+      "soloUnion": 6,
+      "synergy": 0,
+      "lostSolo": 2,
+      "unreachableFromPool": 240,
+      "routingGap": 12,
+      "parity": false,
+      "schedule": []
+    },
+    {
+      "condition": "C-cloned-B",
+      "assignment": [
+        0,
+        1,
+        1
+      ],
+      "topology": "relay",
+      "budget": 1,
+      "used": 0,
+      "receiverMask": 2,
+      "poolMask": 3,
+      "receiverReach": 4,
+      "pooledReach": 16,
+      "soloUnion": 6,
+      "synergy": 0,
+      "lostSolo": 2,
+      "unreachableFromPool": 240,
+      "routingGap": 12,
+      "parity": false,
+      "schedule": []
+    },
+    {
+      "condition": "C-cloned-B",
+      "assignment": [
+        0,
+        1,
+        1
+      ],
+      "topology": "relay",
+      "budget": 2,
+      "used": 2,
+      "receiverMask": 3,
+      "poolMask": 3,
+      "receiverReach": 16,
+      "pooledReach": 16,
+      "soloUnion": 6,
+      "synergy": 10,
+      "lostSolo": 0,
+      "unreachableFromPool": 240,
+      "routingGap": 0,
+      "parity": false,
+      "schedule": [
+        {
+          "from": 0,
+          "to": 2,
+          "bit": 0
+        },
+        {
+          "from": 2,
+          "to": 1,
+          "bit": 0
+        }
+      ]
+    },
+    {
+      "condition": "C-cloned-B",
+      "assignment": [
+        0,
+        1,
+        1
+      ],
+      "topology": "relay",
+      "budget": 3,
+      "used": 2,
+      "receiverMask": 3,
+      "poolMask": 3,
+      "receiverReach": 16,
+      "pooledReach": 16,
+      "soloUnion": 6,
+      "synergy": 10,
+      "lostSolo": 0,
+      "unreachableFromPool": 240,
+      "routingGap": 0,
+      "parity": false,
+      "schedule": [
+        {
+          "from": 0,
+          "to": 2,
+          "bit": 0
+        },
+        {
+          "from": 2,
+          "to": 1,
+          "bit": 0
+        }
+      ]
+    },
+    {
+      "condition": "C-cloned-B",
+      "assignment": [
+        0,
+        1,
+        1
+      ],
+      "topology": "relay",
+      "budget": 4,
+      "used": 2,
+      "receiverMask": 3,
+      "poolMask": 3,
+      "receiverReach": 16,
+      "pooledReach": 16,
+      "soloUnion": 6,
+      "synergy": 10,
+      "lostSolo": 0,
+      "unreachableFromPool": 240,
+      "routingGap": 0,
+      "parity": false,
+      "schedule": [
+        {
+          "from": 0,
+          "to": 2,
+          "bit": 0
+        },
+        {
+          "from": 2,
+          "to": 1,
+          "bit": 0
+        }
+      ]
+    },
+    {
+      "condition": "C-cloned-B",
+      "assignment": [
+        0,
+        1,
+        1
+      ],
+      "topology": "full",
+      "budget": 0,
+      "used": 0,
+      "receiverMask": 2,
+      "poolMask": 3,
+      "receiverReach": 4,
+      "pooledReach": 16,
+      "soloUnion": 6,
+      "synergy": 0,
+      "lostSolo": 2,
+      "unreachableFromPool": 240,
+      "routingGap": 12,
+      "parity": false,
+      "schedule": []
+    },
+    {
+      "condition": "C-cloned-B",
+      "assignment": [
+        0,
+        1,
+        1
+      ],
+      "topology": "full",
+      "budget": 1,
+      "used": 1,
+      "receiverMask": 3,
+      "poolMask": 3,
+      "receiverReach": 16,
+      "pooledReach": 16,
+      "soloUnion": 6,
+      "synergy": 10,
+      "lostSolo": 0,
+      "unreachableFromPool": 240,
+      "routingGap": 0,
+      "parity": false,
+      "schedule": [
+        {
+          "from": 0,
+          "to": 1,
+          "bit": 0
+        }
+      ]
+    },
+    {
+      "condition": "C-cloned-B",
+      "assignment": [
+        0,
+        1,
+        1
+      ],
+      "topology": "full",
+      "budget": 2,
+      "used": 1,
+      "receiverMask": 3,
+      "poolMask": 3,
+      "receiverReach": 16,
+      "pooledReach": 16,
+      "soloUnion": 6,
+      "synergy": 10,
+      "lostSolo": 0,
+      "unreachableFromPool": 240,
+      "routingGap": 0,
+      "parity": false,
+      "schedule": [
+        {
+          "from": 0,
+          "to": 1,
+          "bit": 0
+        }
+      ]
+    },
+    {
+      "condition": "C-cloned-B",
+      "assignment": [
+        0,
+        1,
+        1
+      ],
+      "topology": "full",
+      "budget": 3,
+      "used": 1,
+      "receiverMask": 3,
+      "poolMask": 3,
+      "receiverReach": 16,
+      "pooledReach": 16,
+      "soloUnion": 6,
+      "synergy": 10,
+      "lostSolo": 0,
+      "unreachableFromPool": 240,
+      "routingGap": 0,
+      "parity": false,
+      "schedule": [
+        {
+          "from": 0,
+          "to": 1,
+          "bit": 0
+        }
+      ]
+    },
+    {
+      "condition": "C-cloned-B",
+      "assignment": [
+        0,
+        1,
+        1
+      ],
+      "topology": "full",
+      "budget": 4,
+      "used": 1,
+      "receiverMask": 3,
+      "poolMask": 3,
+      "receiverReach": 16,
+      "pooledReach": 16,
+      "soloUnion": 6,
+      "synergy": 10,
+      "lostSolo": 0,
+      "unreachableFromPool": 240,
+      "routingGap": 0,
+      "parity": false,
+      "schedule": [
+        {
+          "from": 0,
+          "to": 1,
+          "bit": 0
+        }
+      ]
+    },
+    {
+      "condition": "C-restored",
+      "assignment": [
+        0,
+        1,
+        2
+      ],
+      "topology": "none",
+      "budget": 0,
+      "used": 0,
+      "receiverMask": 2,
+      "poolMask": 7,
+      "receiverReach": 4,
+      "pooledReach": 256,
+      "soloUnion": 8,
+      "synergy": 0,
+      "lostSolo": 4,
+      "unreachableFromPool": 0,
+      "routingGap": 252,
+      "parity": false,
+      "schedule": []
+    },
+    {
+      "condition": "C-restored",
+      "assignment": [
+        0,
+        1,
+        2
+      ],
+      "topology": "none",
+      "budget": 1,
+      "used": 0,
+      "receiverMask": 2,
+      "poolMask": 7,
+      "receiverReach": 4,
+      "pooledReach": 256,
+      "soloUnion": 8,
+      "synergy": 0,
+      "lostSolo": 4,
+      "unreachableFromPool": 0,
+      "routingGap": 252,
+      "parity": false,
+      "schedule": []
+    },
+    {
+      "condition": "C-restored",
+      "assignment": [
+        0,
+        1,
+        2
+      ],
+      "topology": "none",
+      "budget": 2,
+      "used": 0,
+      "receiverMask": 2,
+      "poolMask": 7,
+      "receiverReach": 4,
+      "pooledReach": 256,
+      "soloUnion": 8,
+      "synergy": 0,
+      "lostSolo": 4,
+      "unreachableFromPool": 0,
+      "routingGap": 252,
+      "parity": false,
+      "schedule": []
+    },
+    {
+      "condition": "C-restored",
+      "assignment": [
+        0,
+        1,
+        2
+      ],
+      "topology": "none",
+      "budget": 3,
+      "used": 0,
+      "receiverMask": 2,
+      "poolMask": 7,
+      "receiverReach": 4,
+      "pooledReach": 256,
+      "soloUnion": 8,
+      "synergy": 0,
+      "lostSolo": 4,
+      "unreachableFromPool": 0,
+      "routingGap": 252,
+      "parity": false,
+      "schedule": []
+    },
+    {
+      "condition": "C-restored",
+      "assignment": [
+        0,
+        1,
+        2
+      ],
+      "topology": "none",
+      "budget": 4,
+      "used": 0,
+      "receiverMask": 2,
+      "poolMask": 7,
+      "receiverReach": 4,
+      "pooledReach": 256,
+      "soloUnion": 8,
+      "synergy": 0,
+      "lostSolo": 4,
+      "unreachableFromPool": 0,
+      "routingGap": 252,
+      "parity": false,
+      "schedule": []
+    },
+    {
+      "condition": "C-restored",
+      "assignment": [
+        0,
+        1,
+        2
+      ],
+      "topology": "direct",
+      "budget": 0,
+      "used": 0,
+      "receiverMask": 2,
+      "poolMask": 7,
+      "receiverReach": 4,
+      "pooledReach": 256,
+      "soloUnion": 8,
+      "synergy": 0,
+      "lostSolo": 4,
+      "unreachableFromPool": 0,
+      "routingGap": 252,
+      "parity": false,
+      "schedule": []
+    },
+    {
+      "condition": "C-restored",
+      "assignment": [
+        0,
+        1,
+        2
+      ],
+      "topology": "direct",
+      "budget": 1,
+      "used": 1,
+      "receiverMask": 3,
+      "poolMask": 7,
+      "receiverReach": 16,
+      "pooledReach": 256,
+      "soloUnion": 8,
+      "synergy": 10,
+      "lostSolo": 2,
+      "unreachableFromPool": 0,
+      "routingGap": 240,
+      "parity": false,
+      "schedule": [
+        {
+          "from": 0,
+          "to": 1,
+          "bit": 0
+        }
+      ]
+    },
+    {
+      "condition": "C-restored",
+      "assignment": [
+        0,
+        1,
+        2
+      ],
+      "topology": "direct",
+      "budget": 2,
+      "used": 2,
+      "receiverMask": 7,
+      "poolMask": 7,
+      "receiverReach": 256,
+      "pooledReach": 256,
+      "soloUnion": 8,
+      "synergy": 248,
+      "lostSolo": 0,
+      "unreachableFromPool": 0,
+      "routingGap": 0,
+      "parity": true,
+      "schedule": [
+        {
+          "from": 0,
+          "to": 1,
+          "bit": 0
+        },
+        {
+          "from": 2,
+          "to": 1,
+          "bit": 2
+        }
+      ]
+    },
+    {
+      "condition": "C-restored",
+      "assignment": [
+        0,
+        1,
+        2
+      ],
+      "topology": "direct",
+      "budget": 3,
+      "used": 2,
+      "receiverMask": 7,
+      "poolMask": 7,
+      "receiverReach": 256,
+      "pooledReach": 256,
+      "soloUnion": 8,
+      "synergy": 248,
+      "lostSolo": 0,
+      "unreachableFromPool": 0,
+      "routingGap": 0,
+      "parity": true,
+      "schedule": [
+        {
+          "from": 0,
+          "to": 1,
+          "bit": 0
+        },
+        {
+          "from": 2,
+          "to": 1,
+          "bit": 2
+        }
+      ]
+    },
+    {
+      "condition": "C-restored",
+      "assignment": [
+        0,
+        1,
+        2
+      ],
+      "topology": "direct",
+      "budget": 4,
+      "used": 2,
+      "receiverMask": 7,
+      "poolMask": 7,
+      "receiverReach": 256,
+      "pooledReach": 256,
+      "soloUnion": 8,
+      "synergy": 248,
+      "lostSolo": 0,
+      "unreachableFromPool": 0,
+      "routingGap": 0,
+      "parity": true,
+      "schedule": [
+        {
+          "from": 0,
+          "to": 1,
+          "bit": 0
+        },
+        {
+          "from": 2,
+          "to": 1,
+          "bit": 2
+        }
+      ]
+    },
+    {
+      "condition": "C-restored",
+      "assignment": [
+        0,
+        1,
+        2
+      ],
+      "topology": "relay",
+      "budget": 0,
+      "used": 0,
+      "receiverMask": 2,
+      "poolMask": 7,
+      "receiverReach": 4,
+      "pooledReach": 256,
+      "soloUnion": 8,
+      "synergy": 0,
+      "lostSolo": 4,
+      "unreachableFromPool": 0,
+      "routingGap": 252,
+      "parity": false,
+      "schedule": []
+    },
+    {
+      "condition": "C-restored",
+      "assignment": [
+        0,
+        1,
+        2
+      ],
+      "topology": "relay",
+      "budget": 1,
+      "used": 1,
+      "receiverMask": 6,
+      "poolMask": 7,
+      "receiverReach": 16,
+      "pooledReach": 256,
+      "soloUnion": 8,
+      "synergy": 10,
+      "lostSolo": 2,
+      "unreachableFromPool": 0,
+      "routingGap": 240,
+      "parity": false,
+      "schedule": [
+        {
+          "from": 2,
+          "to": 1,
+          "bit": 2
+        }
+      ]
+    },
+    {
+      "condition": "C-restored",
+      "assignment": [
+        0,
+        1,
+        2
+      ],
+      "topology": "relay",
+      "budget": 2,
+      "used": 1,
+      "receiverMask": 6,
+      "poolMask": 7,
+      "receiverReach": 16,
+      "pooledReach": 256,
+      "soloUnion": 8,
+      "synergy": 10,
+      "lostSolo": 2,
+      "unreachableFromPool": 0,
+      "routingGap": 240,
+      "parity": false,
+      "schedule": [
+        {
+          "from": 2,
+          "to": 1,
+          "bit": 2
+        }
+      ]
+    },
+    {
+      "condition": "C-restored",
+      "assignment": [
+        0,
+        1,
+        2
+      ],
+      "topology": "relay",
+      "budget": 3,
+      "used": 3,
+      "receiverMask": 7,
+      "poolMask": 7,
+      "receiverReach": 256,
+      "pooledReach": 256,
+      "soloUnion": 8,
+      "synergy": 248,
+      "lostSolo": 0,
+      "unreachableFromPool": 0,
+      "routingGap": 0,
+      "parity": true,
+      "schedule": [
+        {
+          "from": 0,
+          "to": 2,
+          "bit": 0
+        },
+        {
+          "from": 2,
+          "to": 1,
+          "bit": 0
+        },
+        {
+          "from": 2,
+          "to": 1,
+          "bit": 2
+        }
+      ]
+    },
+    {
+      "condition": "C-restored",
+      "assignment": [
+        0,
+        1,
+        2
+      ],
+      "topology": "relay",
+      "budget": 4,
+      "used": 3,
+      "receiverMask": 7,
+      "poolMask": 7,
+      "receiverReach": 256,
+      "pooledReach": 256,
+      "soloUnion": 8,
+      "synergy": 248,
+      "lostSolo": 0,
+      "unreachableFromPool": 0,
+      "routingGap": 0,
+      "parity": true,
+      "schedule": [
+        {
+          "from": 0,
+          "to": 2,
+          "bit": 0
+        },
+        {
+          "from": 2,
+          "to": 1,
+          "bit": 0
+        },
+        {
+          "from": 2,
+          "to": 1,
+          "bit": 2
+        }
+      ]
+    },
+    {
+      "condition": "C-restored",
+      "assignment": [
+        0,
+        1,
+        2
+      ],
+      "topology": "full",
+      "budget": 0,
+      "used": 0,
+      "receiverMask": 2,
+      "poolMask": 7,
+      "receiverReach": 4,
+      "pooledReach": 256,
+      "soloUnion": 8,
+      "synergy": 0,
+      "lostSolo": 4,
+      "unreachableFromPool": 0,
+      "routingGap": 252,
+      "parity": false,
+      "schedule": []
+    },
+    {
+      "condition": "C-restored",
+      "assignment": [
+        0,
+        1,
+        2
+      ],
+      "topology": "full",
+      "budget": 1,
+      "used": 1,
+      "receiverMask": 3,
+      "poolMask": 7,
+      "receiverReach": 16,
+      "pooledReach": 256,
+      "soloUnion": 8,
+      "synergy": 10,
+      "lostSolo": 2,
+      "unreachableFromPool": 0,
+      "routingGap": 240,
+      "parity": false,
+      "schedule": [
+        {
+          "from": 0,
+          "to": 1,
+          "bit": 0
+        }
+      ]
+    },
+    {
+      "condition": "C-restored",
+      "assignment": [
+        0,
+        1,
+        2
+      ],
+      "topology": "full",
+      "budget": 2,
+      "used": 2,
+      "receiverMask": 7,
+      "poolMask": 7,
+      "receiverReach": 256,
+      "pooledReach": 256,
+      "soloUnion": 8,
+      "synergy": 248,
+      "lostSolo": 0,
+      "unreachableFromPool": 0,
+      "routingGap": 0,
+      "parity": true,
+      "schedule": [
+        {
+          "from": 0,
+          "to": 1,
+          "bit": 0
+        },
+        {
+          "from": 2,
+          "to": 1,
+          "bit": 2
+        }
+      ]
+    },
+    {
+      "condition": "C-restored",
+      "assignment": [
+        0,
+        1,
+        2
+      ],
+      "topology": "full",
+      "budget": 3,
+      "used": 2,
+      "receiverMask": 7,
+      "poolMask": 7,
+      "receiverReach": 256,
+      "pooledReach": 256,
+      "soloUnion": 8,
+      "synergy": 248,
+      "lostSolo": 0,
+      "unreachableFromPool": 0,
+      "routingGap": 0,
+      "parity": true,
+      "schedule": [
+        {
+          "from": 0,
+          "to": 1,
+          "bit": 0
+        },
+        {
+          "from": 2,
+          "to": 1,
+          "bit": 2
+        }
+      ]
+    },
+    {
+      "condition": "C-restored",
+      "assignment": [
+        0,
+        1,
+        2
+      ],
+      "topology": "full",
+      "budget": 4,
+      "used": 2,
+      "receiverMask": 7,
+      "poolMask": 7,
+      "receiverReach": 256,
+      "pooledReach": 256,
+      "soloUnion": 8,
+      "synergy": 248,
+      "lostSolo": 0,
+      "unreachableFromPool": 0,
+      "routingGap": 0,
+      "parity": true,
+      "schedule": [
+        {
+          "from": 0,
+          "to": 1,
+          "bit": 0
+        },
+        {
+          "from": 2,
+          "to": 1,
+          "bit": 2
+        }
+      ]
+    }
+  ],
+  "limits": [
+    "All eight three-bit worlds and all 256 Boolean functions; exact target identifiability, not discovery by trained models.",
+    "A transmission sends one already-known raw bit along a specified directed edge. Bit identity and schedule are preagreed from observation masks and topology, not world values. Each forwarded bit costs one payload bit-hop.",
+    "Fixed live receiver B. No timing channels, coding, uncertainty, packet failures, compute or communication metadata costs. Clone and restore are stipulated counterfactual observation assignments, not real biological or AI populations.",
+    "The breadth-first planner searches a finite state graph; budget counts execution payload only, not planner cost."
+  ]
+}
