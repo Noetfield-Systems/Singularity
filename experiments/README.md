@@ -25,3 +25,9 @@ S005: compare inheritance, plasticity and independent developmental histories.
 S006: test learning-rule discovery with independent held-out task families.
 
 Report protocol, code, data, cost, independent validation and negative outcomes. Existing private laboratory results are not imported into this public repository.
+
+## Horizon Lab — executed finite models
+
+[Protocols and results](HORIZON-LAB.md) · [Source](horizon-lab.mjs) · [Raw data](horizon-lab-results.json).
+
+S002 now has an exploratory exact execution of the original access-vs-computation protocol (not registered); the separate representation control remains open. HL02–HL05 are new bounded companion demonstrations: grammar lineages, collective diversity, semantic convergence, genesis trace and query-policy selection. They do not complete S003–S006 as originally proposed. Preserve all failures, including mixed-grammar superiority and distribution-shift regression.

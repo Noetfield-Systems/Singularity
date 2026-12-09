@@ -22,3 +22,7 @@ H01–H04 do not imply H06–H10. Conversely, H06–H10 do not guarantee a parti
 ## Additional distinctions
 H08a: intelligence may be fundamental; H08b: subjective experience may be fundamental. These are independent ontological conjectures, not mutually entailing. H12 concerns epistemic access under observation protocols; distinguish it from H07 (physical ontology). See [P002](publications/P002-ocean-and-access.md).
 
+
+## Extensions (proposed, existing identifiers retained)
+
+H13: Complementary cognitive repertoires may increase collective task coverage under specified constraints. Compare all homogeneous and mixed baselines; retain cases where diversity loses. H14: Distinct representations may converge on equivalent structures without exchanging outputs. Distinguish shared constraints from additional information transfer. H15: Delegated selection and feedback may change a human or agent's later environment. Separate exposure, selection, response, outcomes and environmental updates. See [program](docs/programs.md) and [lab](experiments/HORIZON-LAB.md).

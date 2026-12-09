@@ -49,6 +49,7 @@ These are different axes, not a compulsory sequence. Planetary integration does 
 | [Recursive discovery](research/07-recursive-discovery.md) | Can intelligence discover its own cognitive instruments and learning laws? |
 | [Alternative architectures](research/08-alternative-architectures.md) | Which computational substrates and developmental rules could produce different intelligence? |
 | [Planetary and cosmic horizons](research/09-planetary-and-cosmic.md) | What could exist beyond a planetary intelligence? |
+| [Human–agent dynamics](research/10-human-agent-dynamics.md) | How do cognition, delegation and relationships shape accessible environments? |
 
 ## Publications and debate
 
@@ -75,9 +76,17 @@ This is not a declaration that a technological singularity has occurred, a count
 
 Philosophical exploration is welcome. Empirical findings, mathematical deductions, analogies and hypotheses retain distinct meanings. Negative results belong in the research record.
 
-**Status:** founding research corpus, December 2026. One exact finite-world demonstration is implemented and executed; the wider experimental program remains proposed. No technological singularity, cosmic intelligence, or ontological theory is claimed to have been established.
+**Status:** founding research corpus, December 2026. S001, exploratory S002 and four companion finite-model studies have been executed; the wider research program and independent replication remain open. No technological singularity, cosmic intelligence, or ontological theory is claimed to have been established.
 
 
 ## Founder-originated research and related projects
 [Provenance](PROVENANCE.md) · [P002: the Ocean of Information and epistemic access](publications/P002-ocean-and-access.md). [LOGOS](https://github.com/Noetfield-Systems/LOGOS) develops mathematical law discovery, frequency, recurrence, generative signatures and algorithms; Singularity studies intelligence transitions and their wider horizons. Existing studies and conjectures are preserved, with shared methods referenced rather than duplicated.
 
+
+## Intelligence Horizons program
+
+**We may be approaching the frontier of our intelligence, not the frontier of intelligence itself.**
+
+[P003 — Horizons and genesis](publications/P003-horizons-and-genesis.md) · [Ten research programs](docs/programs.md) · [Cognitive algebra](docs/cognitive-algebra.md) · [Intelligence Genome](docs/intelligence-genome.md) · [Horizon Lab](experiments/HORIZON-LAB.md) · [Singularity Observatory](docs/observatory.md) · [Scientific method](docs/research-method.md).
+
+The new lab is dependency-free: `node experiments/test.mjs` reproduces S001 and every new finite outcome. The research portal provides a browser-local interactive comparison. These are mathematical and computational demonstrations, not claims of AGI, cosmic intelligence or a physical information ocean.

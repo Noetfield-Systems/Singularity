@@ -1,1 +1,12 @@
 import assert from 'node:assert/strict';import {readFile} from 'node:fs/promises';import {demo} from './s001.mjs';const r=demo();assert.deepEqual(r,JSON.parse(await readFile(new URL('./s001-results.json',import.meta.url),'utf8')));assert.deepEqual(r.rows.map(x=>x.remainingWorldEntropyBits),[3,2,2,1,0]);assert.deepEqual(r.rows.map(x=>Object.values(x.exactTargets)),[[false,false,false],[false,false,false],[false,false,false],[true,false,false],[true,true,true]]);console.log('PASS S001 exact reproduction and observational limits');
+const {horizonLab}=await import('./horizon-lab.mjs');const h=horizonLab();
+assert.deepEqual(h,JSON.parse(await readFile(new URL('./horizon-lab-results.json',import.meta.url),'utf8')));
+assert.deepEqual(h.access.map(x=>x.correct),[128,128,128,128,136,160,256,256]);
+assert(h.access.every(x=>x.correct<=x.maxCorrect&&x.checks<=256*x.budget));
+assert.deepEqual(h.reach.map(x=>x.solved),[6,7,7,8,6,8,10,15,6,8,13,16]);
+assert.equal(h.collective.find(x=>x.budgetPerMember===3&&x.team==='diverse').reachable.length,10);
+assert.equal(h.collective.find(x=>x.budgetPerMember===7&&x.team==='diverse').reachable.length,15);
+assert.equal(h.convergence.length,6);assert.equal(h.genesis.length,12);
+assert(h.genesis.every(x=>x.fullEvidenceRecovered&&x.candidates.length===4));
+assert(h.rules[1].trainingCost<h.rules[1].baselineTrainingCost&&h.rules[1].shiftCost>h.rules[1].baselineShiftCost);
+console.log('PASS Horizon Lab exact reproduction, information bounds, convergence, lineage controls and negative transfer');

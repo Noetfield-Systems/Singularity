@@ -1,0 +1,51 @@
+{
+  "as_of": "2026-12-08",
+  "scope": "initial editorial ledger; not exhaustive or a live feed",
+  "entries": [
+    {
+      "id": "O001",
+      "source": "https://ntrs.nasa.gov/citations/19940022856",
+      "published_year": 1993,
+      "claim": "Technological transition through greater-than-human intelligence",
+      "classification": "historical conjecture",
+      "status": "institutional record previously checked in repository",
+      "limit": "Not an observation of a completed singularity"
+    },
+    {
+      "id": "O002",
+      "source": "https://doi.org/10.1017/S147355042100029X",
+      "published_year": 2022,
+      "claim": "Planetary intelligence as a scale of integrated cognition",
+      "classification": "collective intelligence framework",
+      "status": "publisher listing previously checked in repository",
+      "limit": "Does not establish a unified mind"
+    },
+    {
+      "id": "O003",
+      "source": "https://doi.org/10.1145/3453483.3454080",
+      "published_year": 2021,
+      "claim": "Learning reusable symbolic abstractions and a search policy",
+      "classification": "instrument evolution",
+      "status": "published research; not independently replicated here",
+      "limit": "Bounded program-learning mechanism"
+    },
+    {
+      "id": "O004",
+      "source": "https://arxiv.org/abs/2506.13131",
+      "published_year": 2025,
+      "claim": "Evaluator-guided algorithm discovery",
+      "classification": "algorithm discovery",
+      "status": "abstract previously checked in repository",
+      "limit": "Does not establish independent genesis or unbounded improvement"
+    },
+    {
+      "id": "O005",
+      "source": "https://github.com/Noetfield-Systems/Singularity/blob/main/experiments/S002-protocol.md",
+      "published_year": 2026,
+      "claim": "Finite observation-channel ambiguity",
+      "classification": "epistemic access",
+      "status": "exact computational demonstrator; see current lab results",
+      "limit": "No physical or cosmic inference"
+    }
+  ]
+}

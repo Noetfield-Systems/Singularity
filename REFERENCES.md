@@ -30,3 +30,7 @@ Sources establish the specific concepts described; they do not endorse the proje
 - Tanaka et al. (2019), [Recent advances in physical reservoir computing](https://doi.org/10.1016/j.neunet.2019.03.005). Alternative physical substrates.
 
 The historical singularity, planetary intelligence, Shannon, Tegmark, Lloyd, DreamCoder and SETI records were checked against available publisher or institutional listings when founding this corpus. Additional links are reading candidates; detailed source-by-source review remains part of the research.
+## Cognitive diversity and information limits
+- Claude Shannon (1948), *A Mathematical Theory of Communication*. [DOI](https://doi.org/10.1002/j.1538-7305.1948.tb01338.x). Conditional information and observation limits.
+- Lu Hong & Scott Page (2004), *Groups of diverse problem solvers can outperform groups of high-ability problem solvers*. [DOI](https://doi.org/10.1073/pnas.0403723101). Conditional mathematical result on group composition, not universal superiority of diversity.
+- David Wolpert & William Macready (1997), *No Free Lunch Theorems for Optimization*. [DOI](https://doi.org/10.1109/4235.585893). Limits of universal optimization comparisons under specified averaging conditions.
